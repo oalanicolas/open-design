@@ -1,0 +1,169 @@
+/**
+ * webflow — Design Tokens
+ * Auto-generated from apps/design/src/data/designs/webflow/DESIGN.md
+ * Source of truth: upstream YAML frontmatter. Do not edit by hand.
+ * Regenerate via `node scripts/migrate-from-apps-design.mjs --apply`.
+ */
+
+:root {
+  /* Colors */
+  --color-primary: #146ef51a;
+  --color-secondary: #7a3dff;
+  --color-secondary-foreground: #080808;
+  --color-tertiary: #146ef5;
+  --color-neutral: #d8d8d8;
+  --color-background: #ffffff;
+  --color-foreground: #080808;
+  --color-surface: #ffffff;
+  --color-surface-foreground: #080808;
+  --color-card: #ffffff;
+  --color-card-foreground: #080808;
+  --color-popover: #ffffff;
+  --color-popover-foreground: #080808;
+  --color-muted-foreground: #d8d8d8;
+  --color-accent: #146ef5;
+  --color-destructive: #ed52cb;
+  --color-border: #d8d8d8;
+  --color-input: #ffffff;
+  --color-ring: #146ef5;
+  --color-success: #00d722;
+  --color-info: #146ef51a;
+  --color-chart-1: #146ef5;
+  --color-chart-2: #146ef51a;
+  --color-chart-3: #146ef5;
+  --color-chart-4: #d8d8d8;
+  --color-chart-5: #d8d8d8;
+  --color-surface-container-low: #ffffff;
+  --color-surface-container: #ffffff;
+  --color-surface-container-high: #d8d8d8;
+  --color-surface-container-highest: #d8d8d8;
+  --color-surface-bright: #146ef5;
+  --color-surface-dim: #d8d8d8;
+  --color-surface-inverse: #146ef5;
+  --color-surface-inverse-foreground: #ffffff;
+  --color-primary-deep: #146ef51a;
+  --color-primary-soft: #146ef51a;
+  --color-paper: #ffffff;
+  --color-paper-deep: #d8d8d8;
+  --color-ink: #080808;
+  --color-ink-soft: #080808;
+  --color-ink-muted: #d8d8d8;
+  --color-near-black: #080808;
+  --color-webflow-blue: #146ef5;
+  --color-blue-400: #3b89ff;
+  --color-blue-300: #006acc;
+  --color-button-hover-blue: #0055d4;
+  --color-purple: #7a3dff;
+  --color-pink: #ed52cb;
+  --color-green: #00d722;
+  --color-orange: #ff6b00;
+  --color-yellow: #ffae13;
+
+  /* Dark colors */
+  --color-dark-background: #000000;
+  --color-dark-foreground: #f7f7f7;
+  --color-dark-primary: #146ef51a;
+  --color-dark-card: #080808;
+  --color-dark-card-foreground: #f7f7f7;
+  --color-dark-muted: #121212;
+  --color-dark-muted-foreground: #b7b7b7;
+  --color-dark-border: #f7f7f71a;
+
+  /* Fonts */
+  --font-display: 'WF Visual Sans Variable', Arial, sans-serif;
+  --font-body: 'WF Visual Sans Variable', Arial, sans-serif;
+  --font-eyebrow: 'WF Visual Sans Variable', Arial, sans-serif;
+  --font-mono: 'WFVisualSans-Mono', ui-monospace, monospace;
+  --font-sans: 'WF Visual Sans Variable', Arial, sans-serif;
+
+  /* Typography */
+  --type-h1-fontfamily: WF Visual Sans Variable;
+  --type-h1-fontsize: 48px;
+  --type-h1-fontweight: 600;
+  --type-h1-lineheight: 1.1;
+  --type-h1-letterspacing: -0.04em;
+  --type-h2-fontfamily: WF Visual Sans Variable;
+  --type-h2-fontsize: 36px;
+  --type-h2-fontweight: 600;
+  --type-h2-lineheight: 1.15;
+  --type-h2-letterspacing: -0.03em;
+  --type-h3-fontfamily: WF Visual Sans Variable;
+  --type-h3-fontsize: 24px;
+  --type-h3-fontweight: 600;
+  --type-h3-lineheight: 1.25;
+  --type-h3-letterspacing: -0.02em;
+  --type-body-fontfamily: WF Visual Sans Variable;
+  --type-body-fontsize: 16px;
+  --type-body-fontweight: 400;
+  --type-body-lineheight: 1.5;
+  --type-body-letterspacing: 0em;
+  --type-label-fontfamily: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --type-label-fontsize: 12px;
+  --type-label-fontweight: 600;
+  --type-label-lineheight: 1.25;
+  --type-label-letterspacing: 0.08em;
+  --type-mono-fontfamily: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --type-mono-fontsize: 13px;
+  --type-mono-fontweight: 500;
+  --type-mono-lineheight: 1.45;
+  --type-mono-letterspacing: 0em;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 1rem;
+  --space-5: 20px;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 40px;
+  --space-xs: 4px;
+  --space-sm: 5px;
+  --space-md: 6px;
+  --space-lg: 8px;
+  --space-xl: 10px;
+  --space-2xl: 12px;
+  --space-3xl: 15px;
+  --space-4xl: 1rem;
+  --space-1-5: 6px;
+  --space-2-5: 10px;
+
+  /* Radius */
+  --radius-none: 0px;
+  --radius-sm: 2px;
+  --radius-md: 2px;
+  --radius-lg: 12px;
+  --radius-xl: 18px;
+  --radius-full: 9999px;
+  --radius-button: .5rem;
+  --radius-card: 0;
+  --radius-input: 0;
+
+  /* Shadows */
+  --shadow-xs: inset 0 0 0 0 var(--colors--background);
+  --shadow-sm: rgba(8, 8, 8, 0.08) 0px 1px 1px 0px, rgba(8, 8, 8, 0.2) 0px 1px 1px 0px, rgba(255, 255, 255, 0.12) 0px 6px 12px 0px inset, rgba(255, 255, 255, 0.2) 0px 1px 1px 0px inset;
+  --shadow-md: 0 105px 30px #0000,0 67px 27px #00000005,0 38px 23px #0000000f,0 17px 17px #0000001a,0 4px 9px #0000001f;
+  --shadow-lg: 0 0 0 1px #0000001a,0 1px 3px #0000001a;
+  --shadow-xl: inset 0 0 0 100px #00000026;
+  --shadow-2xl: 0 84px 24px #0000,0 54px 22px #00000003,0 30px 18px #0000000a,0 13px 13px #00000014,0 3px 7px #00000017;
+
+  /* Shadows inset */
+  --shadow-inset-hairline: inset 0 0 0 0 var(--colors--background);
+  --shadow-inset-ring: inset 0 0 0 100px #00000026;
+
+  /* Motion */
+  --motion-duration-faster: 150ms;
+  --motion-duration-fast: 200ms;
+  --motion-duration-normal: 300ms;
+  --motion-duration-gentle: 450ms;
+  --motion-duration-slow: 750ms;
+  --motion-duration-slower: 1000ms;
+  --motion-ease-out: cubic-bezier(0, 0, 0.2, 1);
+  --motion-ease-easy-ease: cubic-bezier(0.455,0.03,0.515,0.955);
+  --motion-ease-decelerate-mid: cubic-bezier(0.645,0.045,0.355,1);
+
+  /* Elevation */
+  --elev-raised: 0 0 0 1px #0000001a,0 1px 3px #0000001a;
+  --elev-floating: rgba(8, 8, 8, 0.08) 0px 1px 1px 0px, rgba(8, 8, 8, 0.2) 0px 1px 1px 0px, rgba(255, 255, 255, 0.12) 0px 6px 12px 0px inset, rgba(255, 255, 255, 0.2) 0px 1px 1px 0px inset;
+  --elev-modal: 0 105px 30px #0000,0 67px 27px #00000005,0 38px 23px #0000000f,0 17px 17px #0000001a,0 4px 9px #0000001f;
+}

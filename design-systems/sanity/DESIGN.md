@@ -1,7 +1,31 @@
-# Design System Inspired by Sanity
+# Sanity
 
-> Category: Backend & Data
-> Headless CMS. Red accent, content-first editorial layout.
+> Category: Backend
+>
+> Headless CMS with structured content APIs. Dark editorial system with red hero accent, technical-precise typography, developer-first surfaces.
+
+## Palette
+
+- **primary:** `#0b0b0b`
+- **secondary:** `#f36458`
+- **tertiary:** `#0052ef`
+- **neutral:** `#b9b9b9`
+- **surface:** `#ffffff`
+- **text:** `#0b0b0b`
+- **text-muted:** `#b9b9b9`
+- **border:** `#ededed`
+- **accent:** `#0052ef`
+- **success:** `#19d600`
+- **error:** `#f36458`
+- **sanity-black:** `#0b0b0b`
+- **pure-black:** `#000000`
+- **sanity-red:** `#f36458`
+- **electric-blue:** `#0052ef`
+- **near-black:** `#0b0b0b`
+- **dark-gray:** `#212121`
+- **medium-dark:** `#353535`
+
+# Design System Inspired by Sanity
 
 ## 1. Visual Theme & Atmosphere
 
@@ -358,3 +382,6 @@ Light Surface:   #ededed / #ffffff (inverted sections)
 5. **Refine spacing**: 8px base unit, 24-32px within sections, 64-120px between sections
 6. **Technical details**: Add IBM Plex Mono uppercase labels for tags and metadata
 7. **Polish**: Ensure all interactive elements hover to `#0052ef`, all buttons are pills or subtle 5px radius, borders are hairline (1px)
+
+---
+<!-- migrated from apps/design/src/data/designs/sanity/DESIGN.md -->

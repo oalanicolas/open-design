@@ -1,363 +1,245 @@
-# Design System Inspired by Slack
+# Slack
 
-> Category: Productivity & SaaS
-> Workplace communication platform. Aubergine-primary, multi-accent logo palette, light surfaces with dark sidebar, warm and approachable.
+> Category: Productivity
+>
+> AI work platform for team communication, workflows, projects, and connected enterprise work.
+
+## Palette
+
+- **primary:** `#4a154b`
+- **secondary:** `#1264a3`
+- **tertiary:** `#4a154b`
+- **neutral:** `#666666`
+- **surface:** `#f9f0ff`
+- **text:** `#4a154b`
+- **text-muted:** `#666666`
+- **border:** `#ffffff`
+- **accent:** `#4a154b`
+- **success:** `#4a154b`
+- **error:** `#1264a3`
+- **aubergine:** `#481a54`
+- **aubergine-dark:** `#4a154b`
+- **aubergine-link:** `#611f69`
+- **sidebar-blue:** `#1264a3`
+- **hover-blue:** `#3860be`
+- **lavender-surface:** `#f9f0ff`
+- **purple-border:** `#592466`
+
+# Design System Inspired by Slack
 
 ## 1. Visual Theme & Atmosphere
 
-Slack's identity is built around the idea that work should feel human and even a little fun. The canonical surface is **light** — white content areas with a deep aubergine (`#4A154B`) sidebar — the inverse of dark-first tools. This contrast is intentional: the sidebar is a calm, always-present navigation anchor, while the content area is bright and open.
+Slack's marketing website is a confident, enterprise-friendly showcase that balances Salesforce's corporate muscle with Slack's original playful personality. The design operates on a white canvas with deep aubergine purple (`#481a54`, `#4a154b`) as the signature brand color — a rich, wine-dark hue that distinguishes Slack from every blue-dominated enterprise tool. Product screenshots and animated UI demos punctuate the white space, creating a "see it in action" experience.
 
-The logo palette — blue, green, yellow, red — appears primarily in the hashtag icon and marketing contexts, not scattered through the UI. In the product itself, Slack uses a restrained, professional color system with aubergine as the sole brand anchor.
+The typography reflects Slack's acquisition by Salesforce: Salesforce-Avant-Garde handles display headings at massive scale (64px, weight 700) with negative letter-spacing (-0.768px), while Salesforce-Sans serves as the UI/body workhorse. Both fonts carry Salesforce's geometric precision but retain enough warmth to feel approachable. Uppercase button labels with positive letter-spacing (0.8px–0.96px) create a systematic, enterprise-label voice.
+
+What makes Slack distinctive is its hover behavior: buttons transition from a soft lavender (`#f9f0ff`) to deep aubergine (`#4a154b`) on hover with a `translate(3px)` shift — a playful micro-animation that retains Slack's personality within the Salesforce design language. The sidebar highlight blue (`#1264a3`) provides the secondary interactive accent, and the overall shadow system uses soft, wide-radius shadows (`0px 0px 32px` at 0.1 opacity) that create a gentle, cloud-like elevation.
 
 **Key Characteristics:**
-- Light-first content surfaces: white `#FFFFFF` and near-white `#F8F8F8`
-- Deep aubergine `#4A154B` sidebar — the brand's most recognizable UI element
-- Four logo accent colors (blue, green, yellow, red) used sparingly as highlights only
-- Larsseit for headings (marketing), system sans-serif for UI
-- Rounded but not cartoonish: 4–8px radius on most components
-- Dense but breathable: compact message rows with clear thread hierarchy
-- Warm and conversational tone — emojis, reactions, and illustrations are first-class
-
----
+- Aubergine purple (`#481a54`, `#4a154b`) as singular brand color — distinctive in an ocean of blue enterprise tools
+- Salesforce-Avant-Garde for display (up to 64px, weight 700, negative tracking)
+- Salesforce-Sans for body/UI with both positive and negative letter-spacing variants
+- Soft lavender button (`#f9f0ff`) → aubergine hover with translate(3px) animation
+- Sidebar Blue (`#1264a3`) as secondary interactive accent
+- Uppercase labels with wide tracking (0.8px–0.96px) for enterprise structure
+- Soft, wide-radius shadows (32px blur at 0.1 opacity) — cloud-like elevation
+- Purple inset ring (`rgb(97,31,105) 0px 0px 0px 1px inset`) for active states
 
 ## 2. Color Palette & Roles
 
-### Brand Primary
-| Token | Hex | Role |
-|---|---|---|
-| `--color-aubergine` | `#4A154B` | Sidebar background, primary brand color |
-| `--color-aubergine-dark` | `#350d36` | Hover states on aubergine surfaces |
-| `--color-aubergine-light` | `#611f69` | Active item highlight in sidebar |
+### Primary Brand
+- **Aubergine** (`#481a54`): Deep purple brand color — hero backgrounds, dark sections
+- **Aubergine Dark** (`#4a154b`): Button hover, slightly different shade for depth
+- **Aubergine Link** (`#611f69`): Purple link text variant
 
-### Logo Accent Colors (use sparingly — highlights, icons, marketing only)
-| Token | Hex | Name | Role |
-|---|---|---|---|
-| `--color-blue` | `#36C5F0` | Sky Blue | Channel icons, links, info states |
-| `--color-green` | `#2EB67D` | Teal Green | Online status, success states |
-| `--color-yellow` | `#ECB22E` | Gold | Away status, warnings, highlights |
-| `--color-red` | `#E01E5A` | Ruby | Notifications, errors, mentions badge |
+### Interactive
+- **Sidebar Blue** (`#1264a3`): `--sidebar-highlight-color`, active states, focus borders
+- **Hover Blue** (`#3860be`): All link hover states transition to this blue
+- **Lavender Surface** (`#f9f0ff`): Primary button background — soft, inviting purple tint
+- **Purple Border** (`#592466`): Button borders on purple context
+- **Purple Inset** (`rgb(97, 31, 105)`): Inset ring shadow for active/focus
 
-### Surface & Background
-| Token | Hex | Role |
-|---|---|---|
-| `--bg-primary` | `#FFFFFF` | Main message area, modals |
-| `--bg-secondary` | `#F8F8F8` | Thread panels, secondary surfaces |
-| `--bg-tertiary` | `#F1F1F1` | Input backgrounds, hover states |
-| `--bg-sidebar` | `#4A154B` | Left sidebar (aubergine) |
-| `--bg-sidebar-hover` | `rgba(255,255,255,0.1)` | Sidebar item hover |
-| `--bg-sidebar-active` | `rgba(255,255,255,0.2)` | Active sidebar item |
-| `--bg-message-hover` | `#F8F8F8` | Message row hover |
+### Text
+- **White** (`#ffffff`): Primary text on dark/purple surfaces
+- **Near Black** (`#1d1d1d`): Primary text on light surfaces
+- **Black** (`#000000`): Secondary, attachment color
+- **Mid Gray** (`#696969`): Muted text, secondary descriptions
 
-### Text Colors
-| Token | Hex | Role |
-|---|---|---|
-| `--text-primary` | `#1D1C1D` | Primary body text (near-black) |
-| `--text-secondary` | `#616061` | Timestamps, muted labels |
-| `--text-sidebar` | `rgba(255,255,255,0.9)` | Sidebar channel names |
-| `--text-sidebar-muted` | `rgba(255,255,255,0.6)` | Sidebar inactive items |
-| `--text-link` | `#1264A3` | Inline links in messages |
-| `--text-mention` | `#1264A3` | @mention text color |
-
-### Semantic Colors
-| Token | Hex | Role |
-|---|---|---|
-| `--color-success` | `#2EB67D` | Success toasts, positive states |
-| `--color-warning` | `#ECB22E` | Warning states |
-| `--color-danger` | `#E01E5A` | Error states, destructive actions |
-| `--color-info` | `#36C5F0` | Informational highlights |
-
-### Border & Divider
-| Token | Hex | Role |
-|---|---|---|
-| `--border-default` | `#DDDDDD` | Standard dividers, card borders |
-| `--border-subtle` | `#F1F1F1` | Subtle separators between rows |
-| `--border-focus` | `#1264A3` | Focus ring color |
-
----
+### Shadows
+- **Soft Wide** (`rgba(0,0,0,0.1) 0px 0px 32px`): Primary card elevation — cloud-like
+- **Button Lift** (`rgba(0,0,0,0.1) 0px 5px 20px`): Button default shadow
+- **Subtle** (`rgba(0,0,0,0.2) 0px 1px 10px`): Light elevation
 
 ## 3. Typography Rules
 
-### Typefaces
-| Role | Official | Web Fallback |
-|---|---|---|
-| Display / Marketing Headings | Larsseit | `'Larsseit', 'Helvetica Neue', Arial, sans-serif` |
-| UI / Body / Chrome | Slack Lato (custom) | `system-ui, -apple-system, BlinkMacSystemFont, sans-serif` |
-| Code / Monospace | — | `'Monaco', 'Menlo', 'Courier New', monospace` |
+### Font Families
+- **Display**: `Salesforce-Avant-Garde`, fallbacks: `system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Arial, Noto Sans`
+- **Body / UI**: `Salesforce-Sans`, same fallback stack
 
-> Slack uses **Larsseit** for marketing headlines and a custom Lato variant for in-product UI. For web use, `system-ui` is the safest fallback.
+### Hierarchy
 
-### Type Scale
+| Role | Font | Size | Weight | Line Height | Letter Spacing | Notes |
+|------|------|------|--------|-------------|----------------|-------|
+| Display Hero | SF-Avant-Garde | 64px (4.00rem) | 700 | 1.12 (tight) | -0.768px | Maximum impact |
+| Display Secondary | SF-Avant-Garde | 58px (3.63rem) | 600 | 1.25 (tight) | -0.464px | Sub-hero |
+| Section Heading | SF-Avant-Garde | 50px (3.13rem) | 700 | 1.12 (tight) | -0.6px | Feature sections |
+| Sub-heading | SF-Avant-Garde | 32px (2.00rem) | 700 | 1.25 (tight) | -0.256px | Card headings |
+| Card Title | SF-Avant-Garde | 24px (1.50rem) | 700 | 1.33 | -0.096px | Smaller headings |
+| Feature Label | SF-Avant-Garde | 18px (1.13rem) | 600 | 1.56 | -0.0216px | Feature emphasis |
+| Body Bold | Salesforce-Sans | 18px (1.13rem) | 700 | 1.55–1.67 | -0.072px | Strong body |
+| Body | Salesforce-Sans | 18px (1.13rem) | 400 | 1.55 | -0.0216px | Standard reading |
+| Body Light | Salesforce-Sans | 18px (1.13rem) | 300 | — | — | Light variant |
+| Button Large | SF-Avant-Garde / SF-Sans | 18px (1.13rem) | 700 | — | — | Primary CTA |
+| Button | Salesforce-Sans | 16px (1.00rem) | 700 | 1.38 | 0.2px | Standard button |
+| Nav Bold | Salesforce-Sans | 15px (0.94rem) | 700 | 1.55 | -0.0216px | Navigation |
+| Caption | Salesforce-Sans | 14px (0.88rem) | 400–700 | 1.30–1.55 | 0.1px | Metadata |
+| Uppercase Label | Salesforce-Sans | 14px (0.88rem) | 700 | 1.29 (tight) | 0.798px | `text-transform: uppercase` |
+| Uppercase Small | Salesforce-Sans | 12px (0.75rem) | 700 | 1.00 (tight) | 0.96px | `text-transform: uppercase` |
 
-| Level | Size | Weight | Line Height | Letter Spacing | Usage |
-|---|---|---|---|---|---|
-| Display XL | 48px | 800 | 1.1 | -1px | Marketing hero headlines |
-| Display L | 36px | 700 | 1.15 | -0.5px | Section heroes |
-| Heading 1 | 28px | 700 | 1.25 | normal | Modal titles, page headers |
-| Heading 2 | 22px | 700 | 1.3 | normal | Card titles, settings sections |
-| Heading 3 | 18px | 700 | 1.35 | normal | Sub-section headers |
-| Body L | 16px | 400 | 1.5 | normal | Message text, descriptions |
-| Body | 15px | 400 | 1.46667 | normal | Default UI text (Slack's base size) |
-| Body SM | 13px | 400 | 1.38462 | normal | Secondary metadata |
-| Caption | 12px | 400 | 1.33 | normal | Timestamps, hints |
-| Code | 12px | 400 | 1.5 | normal | Inline code, code blocks |
-
-### Type Rules
-- Slack's base body size is **15px** — slightly smaller than 16px for density
-- Unread channels: weight 700 — bold is the primary unread indicator
-- Timestamps: 12px `--text-secondary`, show on hover only
-- Code blocks: background `#F8F8F8`, border `1px solid #DDDDDD`, border-radius 4px
-- Never use font sizes below 12px
-- Marketing headings: letter-spacing `-1px` for large display sizes
-
----
+### Principles
+- **Dual-font Salesforce system**: Avant-Garde for display authority, Sans for body reliability. The enterprise weight of Salesforce's type system gives Slack corporate credibility.
+- **Negative tracking on display**: -0.256px to -0.768px on headings creates compressed, impactful titles.
+- **Positive tracking on labels**: +0.2px to +0.96px on uppercase labels creates the structured enterprise labeling system.
+- **Weight 700 dominant for headings**: Both fonts use bold as the primary heading weight — confident, not subtle.
 
 ## 4. Component Stylings
 
 ### Buttons
 
-```css
-/* Primary */
-.btn-primary {
-  background: #4A154B;
-  color: #FFFFFF;
-  border-radius: 4px;
-  padding: 0 16px;
-  height: 36px;
-  font-size: 15px;
-  font-weight: 700;
-  border: none;
-}
-.btn-primary:hover { background: #611f69; }
+**Primary Lavender**
+- Background: `#f9f0ff` (soft lavender)
+- Text: `#000000`
+- Padding: 10px 30px
+- Shadow: `rgba(0,0,0,0.1) 0px 5px 20px`
+- Hover: background `#4a154b` (aubergine), text white, border `2px solid #1264a3`, translate(3px)
+- Active: text `#1264a3`, inset ring `rgb(255,255,255) 0px 0px 0px 2px inset`, dotted outline `#611f69`
+- The signature button — lavender to aubergine on hover
 
-/* Secondary */
-.btn-secondary {
-  background: #FFFFFF;
-  color: #1D1C1D;
-  border: 1px solid #DDDDDD;
-  border-radius: 4px;
-  padding: 0 16px;
-  height: 36px;
-  font-size: 15px;
-  font-weight: 700;
-}
-.btn-secondary:hover { background: #F8F8F8; }
+**Pill Button (90px radius)**
+- Salesforce-Sans 16px weight 700
+- Various background treatments
+- 90px radius creates large pill shape
 
-/* Danger */
-.btn-danger {
-  background: #E01E5A;
-  color: #FFFFFF;
-  border-radius: 4px;
-}
-.btn-danger:hover { background: #B3114A; }
-```
+**Uppercase Small**
+- Salesforce-Sans 12px weight 700
+- `text-transform: uppercase`
+- Letter-spacing: 0.96px
+- 4px radius
 
-### Input Fields
-```css
-.input {
-  background: #FFFFFF;
-  border: 1px solid #DDDDDD;
-  border-radius: 4px;
-  color: #1D1C1D;
-  font-size: 15px;
-  padding: 8px 12px;
-  height: 36px;
-}
-.input:focus {
-  border-color: #1264A3;
-  box-shadow: 0 0 0 2px rgba(18,100,163,0.25);
-  outline: none;
-}
-```
+### Cards & Containers
+- Background: white
+- Radius: 16px (cards), 48px (large panels)
+- Shadow: `rgba(0,0,0,0.1) 0px 0px 32px` (soft, wide)
+- Border: `1px solid rgba(0,0,0,0.04)` (ultra-subtle)
+- Product screenshots as primary card content
 
-### Sidebar Channel Item
-```css
-.channel-item {
-  height: 28px;
-  padding: 0 16px;
-  border-radius: 6px;
-  color: rgba(255,255,255,0.7);
-  font-size: 15px;
-  font-weight: 400;
-}
-.channel-item:hover {
-  background: rgba(255,255,255,0.1);
-  color: #FFFFFF;
-}
-.channel-item.active {
-  background: rgba(255,255,255,0.2);
-  color: #FFFFFF;
-}
-.channel-item.unread {
-  color: #FFFFFF;
-  font-weight: 700;
-}
-```
-
-### Unread Badge
-```css
-.badge {
-  background: #E01E5A;
-  color: #FFFFFF;
-  border-radius: 8px;
-  font-size: 11px;
-  font-weight: 700;
-  padding: 1px 6px;
-  min-width: 18px;
-}
-```
-
-### Message Attachments / Cards
-```css
-.attachment {
-  border-left: 4px solid #DDDDDD;
-  background: #F8F8F8;
-  border-radius: 0 4px 4px 0;
-  padding: 8px 12px;
-  margin: 4px 0;
-}
-```
-
-### Reactions
-```css
-.reaction {
-  border: 1px solid #DDDDDD;
-  border-radius: 24px;
-  background: #F8F8F8;
-  padding: 2px 8px;
-  font-size: 13px;
-  cursor: pointer;
-}
-.reaction:hover { background: #F1F1F1; }
-.reaction.active {
-  background: rgba(18,100,163,0.1);
-  border-color: #1264A3;
-}
-```
-
----
+### Navigation
+- Dark aubergine header or white header
+- Salesforce-Sans 15px weight 700 for nav links
+- Slack/Salesforce logo left-aligned
+- Lavender CTA button right-aligned
+- Mobile: hamburger with 4px radius toggle
 
 ## 5. Layout Principles
 
-### Three-Column Layout
-```
-┌──────────────┬──────────────────────────────┬─────────────┐
-│   Sidebar    │        Message Area          │   Thread    │
-│   (240px)    │          (flex: 1)           │  (400px)    │
-│  #4A154B     │          #FFFFFF             │  optional   │
-└──────────────┴──────────────────────────────┴─────────────┘
-```
+### Spacing System
+- Base unit: 8px
+- Scale: 4px, 5px, 6px, 8px, 10px, 12px, 16px, 19px, 20px, 23px, 24px, 28px
 
-### Spacing System (4px base)
-| Token | Value | Usage |
-|---|---|---|
-| `--space-1` | 4px | Tight gaps |
-| `--space-2` | 8px | Component padding |
-| `--space-3` | 12px | Input padding |
-| `--space-4` | 16px | Standard padding |
-| `--space-6` | 24px | Card padding |
-| `--space-8` | 32px | Section gaps |
+### Grid & Container
+- Centered content with generous max-width
+- Product demo sections with screenshots
+- Stat counter sections with large numbers
+- Trust bar with company logos
+- Full-width aubergine footer
 
-### Sidebar Structure
-```
-[Workspace Name ▼]
-────────────────────
-Threads
-All DMs
-Drafts & Sent
-────────────────────
-▼ Channels
-  # general
-  # random
-  # design  ● (unread)
-────────────────────
-▼ Direct Messages
-  John Doe
-  Jane Smith
-```
+### Whitespace Philosophy
+- **Enterprise generosity**: Wide spacing between sections creates a professional, unhurried pace that communicates stability.
+- **Demo-forward**: Product screenshots and UI demos get generous space to breathe.
 
-### Message Composer
-- Pinned to bottom of message area
-- `border: 1px solid #DDDDDD`, `border-radius: 8px`, `margin: 0 16px 16px`
-- Toolbar: emoji, attach, format, send button
-
----
+### Border Radius Scale
+- Minimal (2px): Close buttons, small utility
+- Subtle (4px): Standard buttons, search
+- Standard (8px): List items, video containers
+- Comfortable (12px): Video, medium panels
+- Card (16px): Feature cards, navigation
+- Large (48px): Hero panels, large containers
+- Pill (90px): Primary CTA buttons
 
 ## 6. Depth & Elevation
 
-Slack uses light shadows on a light surface:
+| Level | Treatment | Use |
+|-------|-----------|-----|
+| Flat (Level 0) | No shadow | Default surfaces |
+| Soft Wide (Level 1) | `rgba(0,0,0,0.1) 0px 0px 32px` | Cards, demo panels |
+| Button (Level 2) | `rgba(0,0,0,0.1) 0px 5px 20px` | CTA buttons |
+| Subtle (Level 3) | `rgba(0,0,0,0.2) 0px 1px 10px` | Dropdowns |
+| Purple Inset | `rgb(97,31,105) 0px 0px 0px 1px inset` | Active state ring |
 
-| Level | Usage | Shadow |
-|---|---|---|
-| Flat | Message rows, sidebar items | none |
-| Low | Cards, inputs | `0 1px 3px rgba(0,0,0,0.08)` |
-| Medium | Dropdowns, popovers | `0 4px 12px rgba(0,0,0,0.12)` |
-| High | Modals, dialogs | `0 8px 24px rgba(0,0,0,0.15)` |
-| Overlay | Modal backdrops | `rgba(0,0,0,0.5)` |
-
----
+**Shadow Philosophy**: Slack uses notably wide-radius shadows (32px blur) at low opacity (0.1), creating a cloud-like floating quality. Elements don't appear elevated — they appear to gently hover, reflecting the "Slack is where work happens in the cloud" metaphor.
 
 ## 7. Do's and Don'ts
 
-### ✅ Do
-- Use aubergine `#4A154B` for the sidebar — it is Slack's most iconic UI element
-- Keep the main content area white and light
-- Use `#1D1C1D` (near-black) for all body text, not pure black
-- Bold channel names to show unread status — weight is the indicator
-- Use the four accent colors only for semantic roles (success, warning, danger, info)
-- Apply `border-left: 4px` on message attachments and embeds
-- Show timestamps on hover only
-- Use `#1264A3` for links and focus states
-- Keep sidebar items compact: 28px height, 6px border-radius
+### Do
+- Use aubergine (`#481a54` / `#4a154b`) as the primary brand color — it's Slack's identity
+- Apply the lavender-to-aubergine hover transition on primary buttons
+- Use Salesforce-Avant-Garde for display headings only, Salesforce-Sans for everything else
+- Apply uppercase + positive letter-spacing (0.8px–0.96px) for labels and small buttons
+- Use wide-radius shadows (32px blur) for cloud-like elevation
+- Include the translate(3px) hover animation on buttons
+- Use Sidebar Blue (`#1264a3`) for secondary interactive accents
 
-### ❌ Don't
-- Don't use a dark main content area — Slack is light-first
-- Don't scatter blue/green/yellow/red as decorative accents
-- Don't use pure black `#000000` for text
-- Don't use speech bubbles — messages are flat rows
-- Don't make buttons large-radius — 4px is standard
-- Don't show timestamps permanently
-- Don't use ALL CAPS for channel names
-- Don't use font sizes below 12px
-
----
+### Don't
+- Don't use standard blue as the primary brand color — aubergine is non-negotiable
+- Don't skip the hover animation (translate + color shift) on primary buttons
+- Don't use heavy/sharp shadows — Slack's elevation is soft and wide
+- Don't apply negative letter-spacing to button labels — buttons use positive tracking
+- Don't use aubergine as body text color — it's for surfaces and dark sections
+- Don't mix Avant-Garde into body text — it's display-only
 
 ## 8. Responsive Behavior
 
 ### Breakpoints
-| Breakpoint | Width | Layout |
-|---|---|---|
-| Mobile | < 768px | Single panel, sidebar as left drawer |
-| Tablet | 768–1024px | Sidebar + message area only |
-| Desktop | > 1024px | Full three-column layout |
+| Name | Width | Key Changes |
+|------|-------|-------------|
+| Mobile | <479px | Single column, hamburger nav |
+| Mobile Large | 479–768px | Slight adjustments |
+| Tablet | 768–1024px | 2-column layouts begin |
+| Desktop | 1024–1280px | Standard desktop layout |
+| Large Desktop | 1280–1440px | Expanded |
+| Ultra-wide | >1440px | Maximum width |
 
-### Mobile Adaptations
-- Sidebar: left drawer, swipe right to open
-- Bottom tab bar: Home, DMs, Activity, You
-- Thread panel: full-screen overlay
-- Composer: pinned above keyboard
-- Channel list items: 44px touch target height
-- Aubergine top header bar retained on mobile
-
----
+### Collapsing Strategy
+- Hero: 64px → 50px → scales down
+- Navigation: horizontal → hamburger (4px radius toggle)
+- Feature sections: side-by-side → stacked
+- Stats: horizontal counters → vertical
+- Buttons: maintain pill shape, full-width on mobile
 
 ## 9. Agent Prompt Guide
 
-When generating Slack-styled designs, follow this approach:
+### Quick Color Reference
+- Brand: Aubergine (`#481a54`)
+- Button: Lavender (`#f9f0ff`)
+- Button hover: Aubergine Dark (`#4a154b`)
+- Interactive: Sidebar Blue (`#1264a3`)
+- Text light: White (`#ffffff`)
+- Text dark: Near Black (`#1d1d1d`)
+- Muted: Mid Gray (`#696969`)
 
-**Color application:**
-> Set `background: #FFFFFF` as the main canvas. Use `#4A154B` (aubergine) for the sidebar. All primary text is `#1D1C1D`. Links and focus rings use `#1264A3`. The four logo colors — `#36C5F0`, `#2EB67D`, `#ECB22E`, `#E01E5A` — are semantic only: info, success, warning, danger.
+### Example Component Prompts
+- "Create a hero: white background. Headline at 64px Salesforce-Avant-Garde weight 700, line-height 1.12, letter-spacing -0.768px, black text. Lavender CTA button (#f9f0ff, 10px 30px padding, shadow rgba(0,0,0,0.1) 0px 5px 20px). On hover: aubergine (#4a154b) background, white text, translate(3px)."
+- "Design an aubergine section: #481a54 background. White text at 32px SF-Avant-Garde weight 700. Stat counters at 50px weight 700."
+- "Build uppercase label: 12px Salesforce-Sans weight 700, text-transform uppercase, letter-spacing 0.96px."
+- "Create a card: white background, 16px radius, shadow rgba(0,0,0,0.1) 0px 0px 32px. Product screenshot inside."
 
-**Typography:**
-> Use `system-ui, -apple-system, sans-serif` for all UI. Base size is 15px. Unread channels: weight 700. Body text: weight 400. Timestamps: 12px `#616061`, hover-only. Code: `Monaco, Menlo, monospace`, 12px, `#F8F8F8` background.
+### Iteration Guide
+1. Aubergine purple is the signature — every design should include it somewhere
+2. Lavender (#f9f0ff) buttons with aubergine hover = the Slack interaction
+3. Salesforce-Avant-Garde for display, Salesforce-Sans for body — strict split
+4. Uppercase + positive tracking for labels and small buttons
+5. Soft wide shadows (32px blur) for the cloud-floating quality
+6. translate(3px) on hover for playful enterprise personality
 
-**Layout:**
-> Three columns: 240px aubergine sidebar + flex white message area + optional 400px thread panel. Sidebar items: 28px height, 6px radius, bold when unread. Composer: pinned bottom, `border: 1px solid #DDDDDD`, `border-radius: 8px`.
-
-**Components:**
-> Buttons: 4px radius, 36px height, aubergine primary. Inputs: `1px solid #DDDDDD` border, `#1264A3` focus ring. Message rows: flat, no bubbles, 36px circle avatar. Reactions: pill `border: 1px solid #DDDDDD`, `border-radius: 24px`.
-
-**Tone:**
-> Slack is warm, professional, and human. Empty states use friendly illustrations. CTAs are direct: "Send message", "Get started". Error messages are clear and helpful. Never alarming.
-
-**Anti-patterns to avoid:**
-> No dark content area. No speech bubbles. No pure black text. No scattered multi-color accents. No ALL CAPS channel names. No font below 12px. No large button radius.
+---
+<!-- migrated from apps/design/src/data/designs/slack/DESIGN.md -->

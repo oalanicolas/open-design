@@ -1,0 +1,107 @@
+/**
+ * shopify-enterprise-br — Design Tokens
+ * Auto-generated from apps/design/src/data/designs/shopify-enterprise-br/DESIGN.md
+ * Source of truth: upstream YAML frontmatter. Do not edit by hand.
+ * Regenerate via `node scripts/migrate-from-apps-design.mjs --apply`.
+ */
+
+:root {
+  /* Colors */
+  --color-primary: #171e16;
+  --color-secondary: #cdf986;
+  --color-tertiary: #f0fbcc;
+  --color-neutral: #afb9ae;
+  --color-surface: #fffff6;
+  --color-text: #171e16;
+  --color-text-muted: #71717a;
+  --color-border: #d4d4d8;
+  --color-error: #e51c00;
+  --color-success: #22c357;
+  --color-shopify-green-50: #95bf47;
+  --color-shopify-green-10: #e5fbba;
+  --color-shopify-green-90: #374d0f;
+  --color-hero-dark-green: #171e16;
+  --color-enterprise-blog: #1e271d;
+  --color-enterprise-white-50: #fffff6;
+  --color-card-yellow-green: #f0fbcc;
+  --color-badge-lime: #cdf986;
+  --color-control-button: #f4fddc;
+  --color-lime-30: #d0f224;
+  --color-lime-70: #799102;
+  --color-aloe-30: #4bfe85;
+  --color-mandarin-50: #ed6c31;
+  --color-lavender-50: #6052da;
+  --color-currant-50: #405edd;
+  --color-dragonfruit-70: #7c0b86;
+  --color-shade-05: #fafafa;
+  --color-shade-10: #f4f4f5;
+  --color-shade-20: #e4e4e7;
+  --color-shade-70: #3f3f46;
+  --color-shade-90: #18181b;
+  --color-green-button-hover: #a9db57;
+  --color-green-button-active: #7cac2e;
+  --color-link-hover: #454d44;
+  --color-link-active: #435d40;
+  --color-outline-focus: #751be9;
+
+  /* Typography */
+  --type-h1-fontfamily: Faktum, Helvetica, Arial, sans-serif;
+  --type-h1-fontsize: 3.25rem;
+  --type-h1-fontweight: 400;
+  --type-h1-lineheight: 3.75rem;
+  --type-h1-letterspacing: -0.02em;
+  --type-h2-fontfamily: Faktum, Helvetica, Arial, sans-serif;
+  --type-h2-fontsize: 2.5rem;
+  --type-h2-fontweight: 400;
+  --type-h2-lineheight: 3rem;
+  --type-h2-letterspacing: -0.02em;
+  --type-h3-fontfamily: Faktum, Helvetica, Arial, sans-serif;
+  --type-h3-fontsize: 2rem;
+  --type-h3-fontweight: 400;
+  --type-h3-lineheight: 2.5rem;
+  --type-h3-letterspacing: -0.02em;
+  --type-h4-fontfamily: Faktum, Helvetica, Arial, sans-serif;
+  --type-h4-fontsize: 1.75rem;
+  --type-h4-fontweight: 400;
+  --type-h4-lineheight: 2.25rem;
+  --type-h4-letterspacing: -0.02em;
+  --type-body-lg-fontfamily: Faktum, Helvetica, Arial, sans-serif;
+  --type-body-lg-fontsize: 1.125rem;
+  --type-body-lg-fontweight: 300;
+  --type-body-lg-lineheight: 1.575rem;
+  --type-body-lg-letterspacing: 0em;
+  --type-body-md-fontfamily: Faktum, Helvetica, Arial, sans-serif;
+  --type-body-md-fontsize: 1rem;
+  --type-body-md-fontweight: 300;
+  --type-body-md-lineheight: 1.4rem;
+  --type-body-md-letterspacing: -0.006em;
+  --type-body-sm-fontfamily: Faktum, Helvetica, Arial, sans-serif;
+  --type-body-sm-fontsize: 0.875rem;
+  --type-body-sm-fontweight: 300;
+  --type-body-sm-lineheight: 1.1375rem;
+  --type-body-sm-letterspacing: 0em;
+  --type-label-fontfamily: Faktum, Helvetica, Arial, sans-serif;
+  --type-label-fontsize: 0.875rem;
+  --type-label-fontweight: 450;
+  --type-label-lineheight: 1.1375rem;
+  --type-label-letterspacing: 0em;
+  --type-mono-fontfamily: IBMPlexMono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --type-mono-fontsize: 1rem;
+  --type-mono-fontweight: 400;
+  --type-mono-lineheight: 1.5rem;
+  --type-mono-letterspacing: 0em;
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+
+  /* Radius */
+  --radius-none: 0px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-full: 9999px;
+}

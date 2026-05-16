@@ -1,0 +1,166 @@
+/**
+ * nubank — Design Tokens
+ * Auto-generated from apps/design/src/data/designs/nubank/DESIGN.md
+ * Source of truth: upstream YAML frontmatter. Do not edit by hand.
+ * Regenerate via `node scripts/migrate-from-apps-design.mjs --apply`.
+ */
+
+:root {
+  /* Colors */
+  --color-primary: #820AD1;
+  --color-secondary: #3E1874;
+  --color-secondary-foreground: #000000;
+  --color-tertiary: #D2A5FF;
+  --color-neutral: #777777;
+  --color-background: #FFFFFF;
+  --color-foreground: #000000;
+  --color-surface: #FFFFFF;
+  --color-surface-foreground: #000000;
+  --color-card: #FFFFFF;
+  --color-card-foreground: #000000;
+  --color-popover: #FFFFFF;
+  --color-popover-foreground: #000000;
+  --color-muted-foreground: #777777;
+  --color-accent: #820AD1;
+  --color-destructive: #D01D1C;
+  --color-border: #E4E4E4;
+  --color-input: #FFFFFF;
+  --color-ring: #820AD1;
+  --color-success: #0C7A3A;
+  --color-warning: #9B5A00;
+  --color-info: #820AD1;
+  --color-chart-1: #820AD1;
+  --color-chart-2: #820AD1;
+  --color-chart-3: #D2A5FF;
+  --color-chart-4: #9B5A00;
+  --color-chart-5: #9B5A00;
+  --color-surface-container-low: #FFFFFF;
+  --color-surface-container: #FFFFFF;
+  --color-surface-container-high: #E4E4E4;
+  --color-surface-container-highest: #E4E4E4;
+  --color-surface-bright: #820AD1;
+  --color-surface-dim: #777777;
+  --color-surface-inverse: #000000;
+  --color-surface-inverse-foreground: #FFFFFF;
+  --color-primary-deep: #820AD1;
+  --color-primary-soft: #820AD1;
+  --color-paper: #FFFFFF;
+  --color-paper-deep: #E4E4E4;
+  --color-ink: #000000;
+  --color-ink-soft: #000000;
+  --color-ink-muted: #777777;
+  --color-brand-core-10: #E9DFF6;
+  --color-brand-core-30: #D2A5FF;
+  --color-brand-core-50: #9436E1;
+  --color-brand-core-60: #820AD1;
+  --color-brand-core-80: #5C0F8B;
+  --color-brand-core-90: #320850;
+  --color-ultravioleta-50: #854BCC;
+  --color-ultravioleta-80: #3E1874;
+  --color-ultravioleta-100: #17092C;
+  --color-neutrals-0: #FFFFFF;
+  --color-neutrals-5: #F4F4F4;
+  --color-neutrals-15: #E4E4E4;
+  --color-neutrals-45: #A2A2A2;
+  --color-neutrals-55: #777777;
+  --color-neutrals-90: #3D3D3D;
+  --color-neutrals-95: #212121;
+  --color-neutrals-100: #000000;
+
+  /* Dark colors */
+  --color-dark-background: #000000;
+  --color-dark-foreground: #ffffff;
+  --color-dark-primary: #820AD1;
+  --color-dark-card: #080808;
+  --color-dark-card-foreground: #ffffff;
+  --color-dark-muted: #121212;
+  --color-dark-muted-foreground: #bfbfbf;
+  --color-dark-border: #ffffff1a;
+
+  /* Fonts */
+  --font-display: 'graphikMedium', Arial, sans-serif;
+  --font-body: 'graphikMedium', Arial, sans-serif;
+  --font-eyebrow: 'graphikMedium', Arial, sans-serif;
+  --font-mono: "graphikRegular", "graphikRegular Fallback", arial, helvetica;
+  --font-sans: 'graphikMedium', Arial, sans-serif;
+
+  /* Typography */
+  --type-h1-fontfamily: "graphikMedium", "graphikMedium Fallback", arial, helvetica;
+  --type-h1-fontsize: 56px;
+  --type-h1-fontweight: 500;
+  --type-h1-lineheight: 1.1;
+  --type-h1-letterspacing: -0.02em;
+  --type-h2-fontfamily: "graphikMedium", "graphikMedium Fallback", arial, helvetica;
+  --type-h2-fontsize: 40px;
+  --type-h2-fontweight: 500;
+  --type-h2-lineheight: 1.15;
+  --type-h2-letterspacing: -0.01em;
+  --type-h3-fontfamily: "graphikMedium", "graphikMedium Fallback", arial, helvetica;
+  --type-h3-fontsize: 32px;
+  --type-h3-fontweight: 500;
+  --type-h3-lineheight: 1.2;
+  --type-h3-letterspacing: -0.01em;
+  --type-h4-fontfamily: "graphikMedium", "graphikMedium Fallback", arial, helvetica;
+  --type-h4-fontsize: 24px;
+  --type-h4-fontweight: 500;
+  --type-h4-lineheight: 1.25;
+  --type-h4-letterspacing: 0em;
+  --type-body-lg-fontfamily: "graphikRegular", "graphikRegular Fallback", arial, helvetica;
+  --type-body-lg-fontsize: 18px;
+  --type-body-lg-fontweight: 400;
+  --type-body-lg-lineheight: 1.5;
+  --type-body-lg-letterspacing: 0em;
+  --type-body-md-fontfamily: "graphikRegular", "graphikRegular Fallback", arial, helvetica;
+  --type-body-md-fontsize: 16px;
+  --type-body-md-fontweight: 400;
+  --type-body-md-lineheight: 1.5;
+  --type-body-md-letterspacing: 0em;
+  --type-body-sm-fontfamily: "graphikRegular", "graphikRegular Fallback", arial, helvetica;
+  --type-body-sm-fontsize: 14px;
+  --type-body-sm-fontweight: 400;
+  --type-body-sm-lineheight: 1.45;
+  --type-body-sm-letterspacing: 0em;
+  --type-label-fontfamily: "graphikMedium", "graphikMedium Fallback", arial, helvetica;
+  --type-label-fontsize: 14px;
+  --type-label-fontweight: 500;
+  --type-label-lineheight: 1.4;
+  --type-label-letterspacing: 0em;
+  --type-mono-fontfamily: "graphikRegular", "graphikRegular Fallback", arial, helvetica;
+  --type-mono-fontsize: 14px;
+  --type-mono-fontweight: 400;
+  --type-mono-lineheight: 1.45;
+  --type-mono-letterspacing: 0em;
+
+  /* Spacing */
+  --space-2: 0.5rem;
+  --space-3: 0.75em;
+  --space-4: 1em;
+  --space-xs: 0.35em;
+  --space-sm: 0.5rem;
+  --space-md: 0.625em;
+  --space-lg: 0.75em;
+  --space-xl: 1em;
+  --space-2-5: 0.625em;
+
+  /* Radius */
+  --radius-none: 0px;
+  --radius-sm: 12px;
+  --radius-md: 24px;
+  --radius-lg: 32px;
+  --radius-xl: 48px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-xs: surfaces.states.hovered;
+
+  /* Motion */
+  --motion-duration-faster: 150ms;
+  --motion-duration-gentle: 350ms;
+  --motion-duration-slow: 650ms;
+  --motion-ease-out: cubic-bezier(0, 0, 0.2, 1);
+  --motion-ease-decelerate-mid: cubic-bezier(0.21,0,0.25,0.99);
+
+  /* Elevation */
+  --elev-flat: none;
+  --elev-raised: surfaces.states.hovered;
+}

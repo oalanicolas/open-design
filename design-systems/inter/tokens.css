@@ -1,0 +1,125 @@
+/**
+ * inter — Design Tokens
+ * Auto-generated from apps/design/src/data/designs/inter/DESIGN.md
+ * Source of truth: upstream YAML frontmatter. Do not edit by hand.
+ * Regenerate via `node scripts/migrate-from-apps-design.mjs --apply`.
+ */
+
+:root {
+  /* Colors */
+  --color-primary: #ff7a00;
+  --color-secondary: #194a69;
+  --color-tertiary: #ea7100;
+  --color-neutral: #f5f6fa;
+  --color-surface: #ffffff;
+  --color-text: #161616;
+  --color-text-muted: #6a6c72;
+  --color-border: #dedfe4;
+  --color-error: #f56a50;
+  --color-success: #00aa4f;
+  --color-warning: #ffc700;
+  --color-info: #0277bd;
+  --color-orange-100: #fff2e7;
+  --color-orange-200: #ffdab7;
+  --color-orange-300: #ffb46e;
+  --color-orange-400: #ff9d42;
+  --color-orange-500: #ff7a00;
+  --color-primary-100: #f1f6f9;
+  --color-primary-200: #a5c5da;
+  --color-primary-400: #215a7d;
+  --color-primary-500: #194a69;
+  --color-primary-700: #072534;
+  --color-turquoise-500: #07605b;
+  --color-clay-orange: #943d15;
+  --color-dark-orange: #72370e;
+  --color-light-orange: #ffca96;
+  --color-sand: #fdf8ee;
+  --color-graphite: #3c3331;
+  --color-yellow: #fbff71;
+  --color-pink: #f8b6e6;
+  --color-green: #80e7bd;
+  --color-blue: #66ccfb;
+  --color-gray-100: #f5f6fa;
+  --color-gray-150: #e6e7f0;
+  --color-gray-200: #dedfe4;
+  --color-gray-300: #b6b7bb;
+  --color-gray-400: #6a6c72;
+  --color-gray-500: #161616;
+  --color-gray-600: #8c91a9;
+  --color-gray-700: #6a6e81;
+  --color-gray-800: #4b4e5c;
+  --color-app-background: #1c1c1e;
+
+  /* Typography */
+  --type-h1-fontfamily: Sora, Inter, system-ui, sans-serif;
+  --type-h1-fontsize: 40px;
+  --type-h1-fontweight: 700;
+  --type-h1-lineheight: 48px;
+  --type-h1-letterspacing: -0.01em;
+  --type-h2-fontfamily: Sora, Inter, system-ui, sans-serif;
+  --type-h2-fontsize: 32px;
+  --type-h2-fontweight: 700;
+  --type-h2-lineheight: 40px;
+  --type-h2-letterspacing: -0.01em;
+  --type-h3-fontfamily: Sora, Inter, system-ui, sans-serif;
+  --type-h3-fontsize: 24px;
+  --type-h3-fontweight: 600;
+  --type-h3-lineheight: 32px;
+  --type-h3-letterspacing: 0em;
+  --type-h4-fontfamily: Sora, Inter, system-ui, sans-serif;
+  --type-h4-fontsize: 18px;
+  --type-h4-fontweight: 600;
+  --type-h4-lineheight: 24px;
+  --type-h4-letterspacing: 0em;
+  --type-body-lg-fontfamily: Inter, system-ui, sans-serif;
+  --type-body-lg-fontsize: 16px;
+  --type-body-lg-fontweight: 400;
+  --type-body-lg-lineheight: 24px;
+  --type-body-lg-letterspacing: 0em;
+  --type-body-md-fontfamily: Inter, system-ui, sans-serif;
+  --type-body-md-fontsize: 14px;
+  --type-body-md-fontweight: 400;
+  --type-body-md-lineheight: 20px;
+  --type-body-md-letterspacing: 0em;
+  --type-body-sm-fontfamily: Inter, system-ui, sans-serif;
+  --type-body-sm-fontsize: 12px;
+  --type-body-sm-fontweight: 400;
+  --type-body-sm-lineheight: 16px;
+  --type-body-sm-letterspacing: 0em;
+  --type-label-fontfamily: Inter, system-ui, sans-serif;
+  --type-label-fontsize: 12px;
+  --type-label-fontweight: 600;
+  --type-label-lineheight: 16px;
+  --type-label-letterspacing: 0.02em;
+  --type-caption-fontfamily: Inter, system-ui, sans-serif;
+  --type-caption-fontsize: 10px;
+  --type-caption-fontweight: 500;
+  --type-caption-lineheight: 12px;
+  --type-caption-letterspacing: 0.02em;
+  --type-display-fontfamily: Citrina, Sora, serif;
+  --type-display-fontsize: 56px;
+  --type-display-fontweight: 500;
+  --type-display-lineheight: 64px;
+  --type-display-letterspacing: -0.02em;
+  --type-mono-fontfamily: SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
+  --type-mono-fontsize: 14px;
+  --type-mono-fontweight: 400;
+  --type-mono-lineheight: 20px;
+  --type-mono-letterspacing: 0em;
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+
+  /* Radius */
+  --radius-none: 0px;
+  --radius-sm: 2px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+}

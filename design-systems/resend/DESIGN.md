@@ -1,7 +1,31 @@
-# Design System Inspired by Resend
+# Resend
 
-> Category: Productivity & SaaS
-> Email API. Minimal dark theme, monospace accents.
+> Category: Backend
+>
+> The best way to reach humans instead of spam folders.
+
+## Palette
+
+- **primary:** `#000000`
+- **secondary:** `#11ff99`
+- **tertiary:** `#ff801f`
+- **neutral:** `#f0f0f0`
+- **surface:** `#ffffff`
+- **text:** `#000000`
+- **text-muted:** `#f0f0f0`
+- **border:** `#f0f0f0`
+- **accent:** `#ff801f`
+- **success:** `#11ff99`
+- **error:** `#ff801f`
+- **void-black:** `#000000`
+- **near-white:** `#f0f0f0`
+- **pure-white:** `#ffffff`
+- **orange-4:** `#ff5900`
+- **orange-10:** `#ff801f`
+- **orange-11:** `#ffa057`
+- **green-3:** `#22ff99`
+
+# Design System Inspired by Resend
 
 ## 1. Visual Theme & Atmosphere
 
@@ -304,3 +328,6 @@ What makes Resend distinctive is its icy, blue-tinted border system. Instead of 
 5. Multi-color accents at low opacity (12–42%) for backgrounds, full opacity for text
 6. Pill shape (9999px) for CTAs and badges, standard radius (4px–16px) for containers
 7. No shadows — use frost borders for depth against the void
+
+---
+<!-- migrated from apps/design/src/data/designs/resend/DESIGN.md -->

@@ -1,7 +1,31 @@
-# Design System Inspired by PostHog
+# PostHog
 
-> Category: Backend & Data
-> Product analytics. Playful hedgehog branding, developer-friendly dark UI.
+> Category: Dev Tools
+>
+> All your developer tools in one place.
+
+## Palette
+
+- **primary:** `#bfc1b7`
+- **secondary:** `#3b82f6`
+- **tertiary:** `#f54e00`
+- **neutral:** `#bfc1b7`
+- **surface:** `#fdfdf8`
+- **text:** `#4d4f46`
+- **text-muted:** `#bfc1b7`
+- **border:** `#eeefe9`
+- **accent:** `#f54e00`
+- **success:** `#f54e00`
+- **error:** `#f54e00`
+- **olive-ink:** `#4d4f46`
+- **deep-olive:** `#23251d`
+- **posthog-orange:** `#f54e00`
+- **amber-gold:** `#f7a501`
+- **gold-border:** `#b17816`
+- **focus-blue:** `#3b82f6`
+- **warm-parchment:** `#fdfdf8`
+
+# Design System Inspired by PostHog
 
 ## 1. Visual Theme & Atmosphere
 
@@ -257,3 +281,6 @@ When refining existing screens generated with this design system:
 3. Ensure hover states flash PostHog Orange (#F54E00) — if hovering feels bland, you're missing this
 4. Confirm borders use sage-tinted gray (#bfc1b7) not neutral gray — warmth runs through every element
 5. The overall tone should feel like a fun, scrappy startup wiki — never corporate-polished or sterile
+
+---
+<!-- migrated from apps/design/src/data/designs/posthog/DESIGN.md -->

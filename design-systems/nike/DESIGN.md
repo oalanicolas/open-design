@@ -1,7 +1,31 @@
-# Design System Inspired by Nike
+# Nike
 
-> Category: E-Commerce & Retail
-> Athletic retail. Monochrome UI, massive uppercase type, full-bleed photography.
+> Category: Consumer
+>
+> Performance and lifestyle sports brand built around movement, culture, and product innovation.
+
+## Palette
+
+- **primary:** `#111111`
+- **secondary:** `#1151ff`
+- **tertiary:** `#d30005`
+- **neutral:** `#cacacb`
+- **surface:** `#f5f5f5`
+- **text:** `#111111`
+- **text-muted:** `#cacacb`
+- **border:** `#ffffff`
+- **accent:** `#d30005`
+- **success:** `#1eaa52`
+- **error:** `#d30005`
+- **nike-black:** `#111111`
+- **nike-white:** `#ffffff`
+- **snow:** `#fafafa`
+- **light-gray:** `#f5f5f5`
+- **hover-gray:** `#e5e5e5`
+- **dark-surface:** `#28282a`
+- **deep-charcoal:** `#1f1f21`
+
+# Design System Inspired by Nike
 
 ## 1. Visual Theme & Atmosphere
 
@@ -364,3 +388,6 @@ When refining existing screens generated with this design system:
 5. If something feels too colorful in the UI, it probably is — Nike keeps UI greyscale
 6. Display type (Nike Futura) should ALWAYS be uppercase and never below 24px
 7. Body type (Helvetica Now) should almost always be weight 500 for interactive elements
+
+---
+<!-- migrated from apps/design/src/data/designs/nike/DESIGN.md -->

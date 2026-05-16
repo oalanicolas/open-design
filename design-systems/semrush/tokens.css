@@ -1,0 +1,126 @@
+/**
+ * semrush — Design Tokens
+ * Auto-generated from apps/design/src/data/designs/semrush/DESIGN.md
+ * Source of truth: upstream YAML frontmatter. Do not edit by hand.
+ * Regenerate via `node scripts/migrate-from-apps-design.mjs --apply`.
+ */
+
+:root {
+  /* Colors */
+  --color-primary: #c190ff;
+  --color-secondary: #181e15;
+  --color-tertiary: #dceeeb;
+  --color-neutral: #6c6e79;
+  --color-surface: #ffffff;
+  --color-text: #181e15;
+  --color-text-muted: #6c6e79;
+  --color-border: #d1d2d5;
+  --color-error: #ed2d2d;
+  --color-success: #4fae33;
+  --color-lavender-dark: #b072ff;
+  --color-light-mint: #f7fbfa;
+  --color-light-grey: #f0f1f2;
+  --color-medium-grey: #d1d2d5;
+  --color-aqua: #18f0bf;
+  --color-lime: #89ff75;
+  --color-focus-ring: #008ff8;
+  --color-focus-border: #006dca;
+  --color-off-black: #181e15;
+  --color-white: #ffffff;
+
+  /* Typography */
+  --type-display-hero-fontfamily: Lazzer, sans-serif;
+  --type-display-hero-fontsize: 84px;
+  --type-display-hero-fontweight: 500;
+  --type-display-hero-lineheight: .9;
+  --type-display-hero-letterspacing: -0.02em;
+  --type-display-large-fontfamily: Lazzer, sans-serif;
+  --type-display-large-fontsize: 64px;
+  --type-display-large-fontweight: 500;
+  --type-display-large-lineheight: 1.1;
+  --type-display-large-letterspacing: -0.04em;
+  --type-section-heading-fontfamily: Lazzer, sans-serif;
+  --type-section-heading-fontsize: 48px;
+  --type-section-heading-fontweight: 500;
+  --type-section-heading-lineheight: 1;
+  --type-section-heading-letterspacing: -0.04em;
+  --type-subheading-large-fontfamily: Lazzer, sans-serif;
+  --type-subheading-large-fontsize: 32px;
+  --type-subheading-large-fontweight: 500;
+  --type-subheading-large-lineheight: 1;
+  --type-subheading-large-letterspacing: -0.04em;
+  --type-subheading-fontfamily: Lazzer, sans-serif;
+  --type-subheading-fontsize: 18px;
+  --type-subheading-fontweight: 500;
+  --type-subheading-lineheight: 1.4;
+  --type-subheading-letterspacing: -0.02em;
+  --type-body-large-fontfamily: Lazzer, sans-serif;
+  --type-body-large-fontsize: 18px;
+  --type-body-large-fontweight: 500;
+  --type-body-large-lineheight: 1.4;
+  --type-body-large-letterspacing: -0.02em;
+  --type-body-fontfamily: Lazzer, sans-serif;
+  --type-body-fontsize: 16px;
+  --type-body-fontweight: 500;
+  --type-body-lineheight: 1.5;
+  --type-body-letterspacing: -0.02em;
+  --type-body-small-fontfamily: Lazzer, sans-serif;
+  --type-body-small-fontsize: 14px;
+  --type-body-small-fontweight: 500;
+  --type-body-small-lineheight: 1.4;
+  --type-body-small-letterspacing: -0.28px;
+  --type-button-fontfamily: Lazzer, sans-serif;
+  --type-button-fontsize: 16px;
+  --type-button-fontweight: 600;
+  --type-button-lineheight: 1.2;
+  --type-button-letterspacing: -0.32px;
+  --type-button-small-fontfamily: Lazzer, sans-serif;
+  --type-button-small-fontsize: 14px;
+  --type-button-small-fontweight: 600;
+  --type-button-small-lineheight: 1.4;
+  --type-button-small-letterspacing: -0.28px;
+  --type-link-fontfamily: Lazzer, sans-serif;
+  --type-link-fontsize: 14px;
+  --type-link-fontweight: 500;
+  --type-link-lineheight: 1.4;
+  --type-link-letterspacing: -0.28px;
+  --type-caption-fontfamily: Lazzer, sans-serif;
+  --type-caption-fontsize: 12px;
+  --type-caption-fontweight: 600;
+  --type-caption-lineheight: 1;
+  --type-caption-letterspacing: 0.02em;
+  --type-caption-small-fontfamily: Lazzer, sans-serif;
+  --type-caption-small-fontsize: 11px;
+  --type-caption-small-fontweight: 500;
+  --type-caption-small-lineheight: 1;
+  --type-caption-small-letterspacing: 0em;
+  --type-body-numeric-fontfamily: Factor A Variable, Factor A, sans-serif;
+  --type-body-numeric-fontsize: 16px;
+  --type-body-numeric-fontweight: 400;
+  --type-body-numeric-lineheight: 1.5;
+  --type-body-numeric-letterspacing: 0em;
+  --type-fallback-sans-fontfamily: Inter, sans-serif;
+  --type-fallback-sans-fontsize: 16px;
+  --type-fallback-sans-fontweight: 400;
+  --type-fallback-sans-lineheight: 24px;
+  --type-fallback-sans-letterspacing: 0em;
+
+  /* Spacing */
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+  --space-xxl: 60px;
+
+  /* Radius */
+  --radius-none: 0px;
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+}

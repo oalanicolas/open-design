@@ -1,0 +1,192 @@
+/**
+ * gmail-workspace — Design Tokens
+ * Auto-generated from apps/design/src/data/designs/gmail-workspace/DESIGN.md
+ * Source of truth: upstream YAML frontmatter. Do not edit by hand.
+ * Regenerate via `node scripts/migrate-from-apps-design.mjs --apply`.
+ */
+
+:root {
+  /* Colors */
+  --color-primary: #0B57D0;
+  --color-primary-foreground: #FFFFFF;
+  --color-secondary: #C2E7FF;
+  --color-secondary-foreground: #001D35;
+  --color-background: #F6F8FC;
+  --color-foreground: #1F1F1F;
+  --color-card: #FFFFFF;
+  --color-card-foreground: #1F1F1F;
+  --color-popover: #FFFFFF;
+  --color-popover-foreground: #1F1F1F;
+  --color-muted: #F0F4F9;
+  --color-muted-foreground: #444746;
+  --color-accent: #D3E3FD;
+  --color-accent-foreground: #001B3F;
+  --color-destructive: #EA4335;
+  --color-destructive-foreground: #FFFFFF;
+  --color-border: #C4C7C5;
+  --color-input: #DADCE0;
+  --color-ring: #0B57D0;
+  --color-surface-container-lowest: #FFFFFF;
+  --color-surface-container-low: #F6F8FC;
+  --color-surface-container: #F0F4F9;
+  --color-surface-container-high: #E9EEF6;
+  --color-surface-container-highest: #DDE3EA;
+  --color-surface-bright: #FFFFFF;
+  --color-surface-dim: #D8DDE3;
+  --color-surface-inverse: #2E3133;
+  --color-surface-inverse-foreground: #F1F0F4;
+  --color-google-blue-500: #1A73E8;
+  --color-google-blue-600: #1967D2;
+  --color-google-blue-700: #0B57D0;
+  --color-gmail-brand-red: #EA4335;
+  --color-gmail-brand-yellow: #FBBC04;
+  --color-gmail-brand-green: #34A853;
+  --color-gmail-brand-blue: #4285F4;
+  --color-gmail-blue-compose: #C2E7FF;
+  --color-gmail-blue-on-compose: #001D35;
+  --color-gmail-blue-selected-row: #D3E3FD;
+  --color-gmail-blue-on-selected-row: #001B3F;
+  --color-gmail-blue-focus-ring: #0B57D0;
+  --color-gmail-status-online: #34A853;
+  --color-gmail-yellow-star: #FBBC04;
+  --color-gmail-label-red: #EA4335;
+  --color-gmail-label-blue: #4285F4;
+  --color-gmail-label-green: #34A853;
+  --color-gmail-label-yellow: #FBBC04;
+  --color-gmail-label-skyline: #5F6368;
+  --color-gmail-state-hover: rgba(31, 31, 31, 0.04);
+  --color-gmail-state-focus: rgba(31, 31, 31, 0.08);
+  --color-gmail-state-pressed: rgba(31, 31, 31, 0.12);
+
+  /* Dark colors */
+  --color-dark-background: #1F1F1F;
+  --color-dark-foreground: #E3E3E3;
+  --color-dark-primary: #A8C7FA;
+  --color-dark-primary-foreground: #062E6F;
+  --color-dark-secondary: #004A77;
+  --color-dark-secondary-foreground: #C2E7FF;
+  --color-dark-card: #2D2D2D;
+  --color-dark-card-foreground: #E3E3E3;
+  --color-dark-muted: #1F1F1F;
+  --color-dark-muted-foreground: #9AA0A6;
+  --color-dark-accent: #062E6F;
+  --color-dark-accent-foreground: #D2E3FC;
+  --color-dark-destructive: #F2B8B5;
+  --color-dark-destructive-foreground: #601410;
+  --color-dark-border: #3C4043;
+  --color-dark-input: #3C4043;
+  --color-dark-ring: #A8C7FA;
+  --color-dark-surface-container-lowest: #0E0E0E;
+  --color-dark-surface-container-low: #1A1A1A;
+  --color-dark-surface-container: #1F1F1F;
+  --color-dark-surface-container-high: #282828;
+  --color-dark-surface-container-highest: #333333;
+
+  /* Fonts */
+  --font-sans: 'Roboto', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-serif: Georgia, 'Times New Roman', serif;
+  --font-mono: 'Roboto Mono', 'Menlo', 'Consolas', monospace;
+  --font-display: 'Google Sans', 'Roboto', system-ui, sans-serif;
+  --font-icons: 'Material Symbols Outlined';
+
+  /* Typography */
+  --type-display-fontfamily: Google Sans;
+  --type-display-fontsize: 1.375rem;
+  --type-display-fontweight: 500;
+  --type-display-lineheight: 1.2;
+  --type-display-letterspacing: 0em;
+  --type-heading-fontfamily: Google Sans;
+  --type-heading-fontsize: 1.125rem;
+  --type-heading-fontweight: 500;
+  --type-heading-lineheight: 1.33;
+  --type-heading-letterspacing: 0em;
+  --type-body-fontfamily: Roboto;
+  --type-body-fontsize: 0.875rem;
+  --type-body-fontweight: 400;
+  --type-body-lineheight: 1.43;
+  --type-body-letterspacing: 0.0142857em;
+  --type-body-strong-fontfamily: Roboto;
+  --type-body-strong-fontsize: 0.875rem;
+  --type-body-strong-fontweight: 700;
+  --type-body-strong-lineheight: 1.43;
+  --type-body-strong-letterspacing: 0.0142857em;
+  --type-caption-fontfamily: Roboto;
+  --type-caption-fontsize: 0.75rem;
+  --type-caption-fontweight: 400;
+  --type-caption-lineheight: 1.33;
+  --type-caption-letterspacing: 0.0333333em;
+  --type-mono-fontfamily: Roboto Mono;
+  --type-mono-fontsize: 0.8125rem;
+  --type-mono-fontweight: 400;
+  --type-mono-lineheight: 1.5;
+  --type-mono-letterspacing: 0em;
+
+  /* Spacing */
+  --space-0: 0px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-14: 56px;
+  --space-16: 64px;
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+
+  /* Radius */
+  --radius-none: 0px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-2xl: 20px;
+  --radius-3xl: 28px;
+  --radius-full: 9999px;
+  --radius-button: 9999px;
+  --radius-pill: 9999px;
+  --radius-card: 8px;
+  --radius-input: 9999px;
+  --radius-nav-rail-item: 16px;
+  --radius-nav-rail-pill: 9999px;
+  --radius-app-rail-item: 16px;
+  --radius-label-tag: 4px;
+
+  /* Shadows */
+  --shadow-xs: none;
+  --shadow-sm: 0 1px 2px 0 rgba(0,0,0,0.30), 0 1px 3px 1px rgba(0,0,0,0.15);
+  --shadow-md: 0 1px 2px 0 rgba(0,0,0,0.30), 0 2px 6px 2px rgba(0,0,0,0.15);
+  --shadow-lg: 0 4px 8px 3px rgba(0,0,0,0.15), 0 1px 3px 0 rgba(0,0,0,0.30);
+  --shadow-xl: 0 6px 10px 4px rgba(0,0,0,0.15), 0 2px 3px 0 rgba(0,0,0,0.30);
+
+  /* Shadows inset */
+  --shadow-inset-hairline: inset 0 -1px 0 0 #DADCE0;
+  --shadow-inset-ring: inset 0 0 0 2px #0B57D0;
+
+  /* Motion */
+  --motion-duration-faster: 100ms;
+  --motion-duration-fast: 150ms;
+  --motion-duration-normal: 250ms;
+  --motion-duration-gentle: 300ms;
+  --motion-duration-slow: 400ms;
+  --motion-duration-slower: 500ms;
+  --motion-easing-emphasized: cubic-bezier(.2, 0, 0, 1);
+  --motion-easing-emphasized-decelerate: cubic-bezier(.05, .7, .1, 1);
+  --motion-easing-emphasized-accelerate: cubic-bezier(.3, 0, .8, .15);
+  --motion-easing-standard: cubic-bezier(.2, 0, 0, 1);
+  --motion-easing-decelerate: cubic-bezier(0, 0, .2, 1);
+  --motion-easing-accelerate: cubic-bezier(.4, 0, 1, 1);
+
+  /* Elevation */
+  --elev-flat: none;
+  --elev-raised: 0 1px 2px 0 rgba(0,0,0,0.30), 0 1px 3px 1px rgba(0,0,0,0.15);
+  --elev-floating: 0 4px 8px 3px rgba(0,0,0,0.15), 0 1px 3px 0 rgba(0,0,0,0.30);
+  --elev-overlay: 0 6px 10px 4px rgba(0,0,0,0.15), 0 2px 3px 0 rgba(0,0,0,0.30);
+  --elev-modal: 0 8px 12px 6px rgba(0,0,0,0.15), 0 4px 4px 0 rgba(0,0,0,0.30);
+}

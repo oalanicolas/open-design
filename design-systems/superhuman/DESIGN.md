@@ -1,7 +1,31 @@
-# Design System Inspired by Superhuman
+# Superhuman
 
-> Category: Developer Tools
-> Fast email client. Premium dark UI, keyboard-first, purple glow.
+> Category: Design System
+>
+> Superhuman is the AI productivity suite that gives you superpowers everywhere you work.
+
+## Palette
+
+- **primary:** `#292827`
+- **secondary:** `#1b1938`
+- **tertiary:** `#cbb7fb`
+- **neutral:** `#e9e5dd`
+- **surface:** `#ffffff`
+- **text:** `#292827`
+- **text-muted:** `#e9e5dd`
+- **border:** `#e9e5dd`
+- **accent:** `#cbb7fb`
+- **success:** `#cbb7fb`
+- **error:** `#1b1938`
+- **mysteria-purple:** `#1b1938`
+- **lavender-glow:** `#cbb7fb`
+- **charcoal-ink:** `#292827`
+- **amethyst-link:** `#714cb6`
+- **pure-white:** `#ffffff`
+- **warm-cream:** `#e9e5dd`
+- **parchment-border:** `#dcd7d3`
+
+# Design System Inspired by Superhuman
 
 ## 1. Visual Theme & Atmosphere
 
@@ -253,3 +277,6 @@ When refining existing screens generated with this design system:
 3. Ensure buttons use Warm Cream (#e9e5dd) not pure white or gray — the warmth is subtle but critical
 4. Confirm the only accent color is Lavender Glow (#cbb7fb) — no other hues should appear
 5. The overall tone should feel like a luxury product presentation — minimal, confident, with one dramatic color gesture in the hero
+
+---
+<!-- migrated from apps/design/src/data/designs/superhuman/DESIGN.md -->

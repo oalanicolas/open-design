@@ -1,0 +1,101 @@
+/**
+ * netflix — Design Tokens
+ * Auto-generated from apps/design/src/data/designs/netflix/DESIGN.md
+ * Source of truth: upstream YAML frontmatter. Do not edit by hand.
+ * Regenerate via `node scripts/migrate-from-apps-design.mjs --apply`.
+ */
+
+:root {
+  /* Colors */
+  --color-primary: #e00000;
+  --color-secondary: #161d52;
+  --color-tertiary: #482566;
+  --color-neutral: #a9a9a9;
+  --color-surface: #000000;
+  --color-text: #ffffff;
+  --color-text-muted: #a9a9a9;
+  --color-border: #461518;
+  --color-error: #e00000;
+  --color-success: #2bb871;
+
+  /* Typography */
+  --type-display-hero-fontfamily: Netflix Sans Variable;
+  --type-display-hero-fontsize: 2.5rem;
+  --type-display-hero-fontweight: 700;
+  --type-display-hero-lineheight: 1.15;
+  --type-display-hero-letterspacing: -0.02em;
+  --type-display-large-fontfamily: Netflix Sans Variable;
+  --type-display-large-fontsize: 2rem;
+  --type-display-large-fontweight: 400;
+  --type-display-large-lineheight: 1.2;
+  --type-display-large-letterspacing: 0em;
+  --type-section-heading-fontfamily: Netflix Sans Variable;
+  --type-section-heading-fontsize: 1.75rem;
+  --type-section-heading-fontweight: 600;
+  --type-section-heading-lineheight: 1.25;
+  --type-section-heading-letterspacing: -0.01em;
+  --type-subheading-large-fontfamily: Netflix Sans Variable;
+  --type-subheading-large-fontsize: 1.375rem;
+  --type-subheading-large-fontweight: 500;
+  --type-subheading-large-lineheight: 1.3;
+  --type-subheading-large-letterspacing: 0em;
+  --type-subheading-fontfamily: Netflix Sans Variable;
+  --type-subheading-fontsize: 1.125rem;
+  --type-subheading-fontweight: 500;
+  --type-subheading-lineheight: 1.35;
+  --type-subheading-letterspacing: 0em;
+  --type-body-large-fontfamily: Netflix Sans Variable;
+  --type-body-large-fontsize: 1.0625rem;
+  --type-body-large-fontweight: 400;
+  --type-body-large-lineheight: 1.5;
+  --type-body-large-letterspacing: 0.01em;
+  --type-body-fontfamily: Netflix Sans Variable;
+  --type-body-fontsize: 1rem;
+  --type-body-fontweight: 400;
+  --type-body-lineheight: 1.5;
+  --type-body-letterspacing: 0.01em;
+  --type-body-small-fontfamily: Netflix Sans Variable;
+  --type-body-small-fontsize: 0.875rem;
+  --type-body-small-fontweight: 400;
+  --type-body-small-lineheight: 1.4;
+  --type-body-small-letterspacing: 0.01em;
+  --type-button-fontfamily: Netflix Sans Variable;
+  --type-button-fontsize: 1rem;
+  --type-button-fontweight: 600;
+  --type-button-lineheight: 1.2;
+  --type-button-letterspacing: 0.01em;
+  --type-button-small-fontfamily: Netflix Sans Variable;
+  --type-button-small-fontsize: 0.875rem;
+  --type-button-small-fontweight: 600;
+  --type-button-small-lineheight: 1.2;
+  --type-button-small-letterspacing: 0.01em;
+  --type-link-fontfamily: Netflix Sans Variable;
+  --type-link-fontsize: 1rem;
+  --type-link-fontweight: 500;
+  --type-link-lineheight: 1.5;
+  --type-link-letterspacing: 0.01em;
+  --type-caption-fontfamily: Netflix Sans Variable;
+  --type-caption-fontsize: 0.8125rem;
+  --type-caption-fontweight: 400;
+  --type-caption-lineheight: 1.35;
+  --type-caption-letterspacing: 0.01em;
+  --type-caption-small-fontfamily: Netflix Sans Variable;
+  --type-caption-small-fontsize: 0.75rem;
+  --type-caption-small-fontweight: 400;
+  --type-caption-small-lineheight: 1.3;
+  --type-caption-small-letterspacing: 0.01em;
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+
+  /* Radius */
+  --radius-none: 0px;
+  --radius-sm: 0.125rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 1rem;
+  --radius-full: 9999px;
+}

@@ -1,0 +1,165 @@
+/**
+ * wise — Design Tokens
+ * Auto-generated from apps/design/src/data/designs/wise/DESIGN.md
+ * Source of truth: upstream YAML frontmatter. Do not edit by hand.
+ * Regenerate via `node scripts/migrate-from-apps-design.mjs --apply`.
+ */
+
+:root {
+  /* Colors */
+  --color-primary: #9fe870;
+  --color-secondary: #163300;
+  --color-secondary-foreground: #0e0f0c;
+  --color-tertiary: #9fe870;
+  --color-neutral: #868685;
+  --color-background: #ffffff;
+  --color-foreground: #0e0f0c;
+  --color-surface: #ffffff;
+  --color-surface-foreground: #0e0f0c;
+  --color-card: #ffffff;
+  --color-card-foreground: #0e0f0c;
+  --color-popover: #ffffff;
+  --color-popover-foreground: #0e0f0c;
+  --color-muted-foreground: #868685;
+  --color-accent: #9fe870;
+  --color-destructive: #d03238;
+  --color-border: #e8ebe6;
+  --color-input: #ffffff;
+  --color-ring: #9fe870;
+  --color-success: #9fe870;
+  --color-info: #9fe870;
+  --color-chart-1: #9fe870;
+  --color-chart-2: #9fe870;
+  --color-chart-3: #9fe870;
+  --color-chart-4: #868685;
+  --color-chart-5: #868685;
+  --color-surface-container-low: #ffffff;
+  --color-surface-container: #ffffff;
+  --color-surface-container-high: #e8ebe6;
+  --color-surface-container-highest: #e8ebe6;
+  --color-surface-bright: #9fe870;
+  --color-surface-dim: #868685;
+  --color-surface-inverse: #163300;
+  --color-surface-inverse-foreground: #ffffff;
+  --color-primary-deep: #9fe870;
+  --color-primary-soft: #9fe870;
+  --color-paper: #ffffff;
+  --color-paper-deep: #e8ebe6;
+  --color-ink: #0e0f0c;
+  --color-ink-soft: #0e0f0c;
+  --color-ink-muted: #868685;
+  --color-near-black: #0e0f0c;
+  --color-wise-green: #9fe870;
+  --color-dark-green: #163300;
+  --color-light-mint: #e2f6d5;
+  --color-pastel-green: #cdffad;
+  --color-positive-green: #054d28;
+  --color-danger-red: #d03238;
+  --color-warning-yellow: #ffd11a;
+  --color-bright-orange: #ffc091;
+  --color-warm-dark: #454745;
+
+  /* Dark colors */
+  --color-dark-background: #000000;
+  --color-dark-foreground: #f1f0f3;
+  --color-dark-primary: #9fe870;
+  --color-dark-card: #080808;
+  --color-dark-card-foreground: #f1f0f3;
+  --color-dark-muted: #121212;
+  --color-dark-muted-foreground: #b1b0b3;
+  --color-dark-border: #f1f0f31a;
+
+  /* Fonts */
+  --font-display: 'Inter', Arial, sans-serif;
+  --font-body: 'Inter', Arial, sans-serif;
+  --font-eyebrow: 'Inter', Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-sans: 'Inter', Arial, sans-serif;
+
+  /* Typography */
+  --type-h1-fontfamily: Inter, ui-sans-serif, system-ui, sans-serif;
+  --type-h1-fontsize: 48px;
+  --type-h1-fontweight: 600;
+  --type-h1-lineheight: 1.1;
+  --type-h1-letterspacing: -0.04em;
+  --type-h2-fontfamily: Inter, ui-sans-serif, system-ui, sans-serif;
+  --type-h2-fontsize: 36px;
+  --type-h2-fontweight: 600;
+  --type-h2-lineheight: 1.15;
+  --type-h2-letterspacing: -0.03em;
+  --type-h3-fontfamily: Inter, ui-sans-serif, system-ui, sans-serif;
+  --type-h3-fontsize: 24px;
+  --type-h3-fontweight: 600;
+  --type-h3-lineheight: 1.25;
+  --type-h3-letterspacing: -0.02em;
+  --type-body-fontfamily: Inter, ui-sans-serif, system-ui, sans-serif;
+  --type-body-fontsize: 16px;
+  --type-body-fontweight: 400;
+  --type-body-lineheight: 1.5;
+  --type-body-letterspacing: 0em;
+  --type-label-fontfamily: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --type-label-fontsize: 12px;
+  --type-label-fontweight: 600;
+  --type-label-lineheight: 1.25;
+  --type-label-letterspacing: 0.08em;
+  --type-mono-fontfamily: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --type-mono-fontsize: 13px;
+  --type-mono-fontweight: 500;
+  --type-mono-lineheight: 1.45;
+  --type-mono-letterspacing: 0em;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-xs: 1px;
+  --space-sm: 2px;
+  --space-md: 4px;
+  --space-lg: 5px;
+  --space-xl: 8px;
+  --space-2xl: 12px;
+  --space-3xl: 14px;
+  --space-4xl: 16px;
+  --space-0-5: 2px;
+  --space-3-5: 14px;
+
+  /* Radius */
+  --radius-none: 0px;
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 30px;
+  --radius-full: 9999px;
+  --radius-button: 9999px;
+  --radius-card: clamp(1.5rem,calc(1.41346rem + 0.38462vw),1.875rem);
+  --radius-input: 10px;
+
+  /* Shadows */
+  --shadow-box-shadow-forwards: 0.025rem 0 0 var(--coin-colour),0.05rem 0 0 var(--coin-colour),0.075rem 0 0 var(--coin-colour),0.1rem 0 0 var(--coin-colour),0.125rem 0 0 var(--coin-colour),0.15rem 0 0 var(--coin-colour),0.175rem 0 0 var(--coin-colour),0.2rem 0 0 var(--coin-colour),0.225rem 0 0 var(--coin-colour),0.25rem 0 0 var(--coin-colour),0.275rem 0 0 var(--coin-colour),0.3rem 0 0 var(--coin-colour),0.325rem 0 0 var(--coin-colour),0.35rem 0 0 var(--coin-colour),0.375rem 0 0 var(--coin-colour),0.4rem 0 0 var(--coin-colour),0.425rem 0 0 var(--coin-colour),0.45rem 0 0 var(--coin-colour),0.475rem 0 0 var(--coin-colour);
+  --shadow-box-shadow-backwards: -0.025rem 0 0 var(--coin-colour),-0.05rem 0 0 var(--coin-colour),-0.075rem 0 0 var(--coin-colour),-0.1rem 0 0 var(--coin-colour),-0.125rem 0 0 var(--coin-colour),-0.15rem 0 0 var(--coin-colour),-0.175rem 0 0 var(--coin-colour),-0.2rem 0 0 var(--coin-colour),-0.225rem 0 0 var(--coin-colour),-0.25rem 0 0 var(--coin-colour),-0.275rem 0 0 var(--coin-colour),-0.3rem 0 0 var(--coin-colour),-0.325rem 0 0 var(--coin-colour),-0.35rem 0 0 var(--coin-colour),-0.375rem 0 0 var(--coin-colour),-0.4rem 0 0 var(--coin-colour),-0.425rem 0 0 var(--coin-colour),-0.45rem 0 0 var(--coin-colour),-0.475rem 0 0 var(--coin-colour);
+  --shadow-card-box: 0px 20px var(--size-40) 0px var(--color-background-neutral);
+  --shadow-navigation-box: 0px 4px 16px rgba(0,0,0,0.16);
+  --shadow-eds-shadow-current: 0px 2px 8px 0px rgba(0,0,0,.08);
+
+  /* Shadows inset */
+  --shadow-inset-hairline: inset 0 0 0 1px #c9cbce;
+  --shadow-inset-ring: inset 0 0 0 1px var(--color-interactive-secondary);
+  --shadow-inset-well: inset 0 0 0 1px var(--color-interactive-primary);
+  --shadow-inset-etched: inset 0 0 0 3px var(--color-sentiment-negative);
+
+  /* Motion */
+  --motion-duration-slower: 1000ms;
+  --motion-duration-ultra-slow: 1500ms;
+  --motion-ease-out: cubic-bezier(0, 0, 0.2, 1);
+  --motion-ease-decelerate-mid: cubic-bezier(.6,.2,.1,1);
+
+  /* Elevation */
+  --elev-flat: inset 0 0 0 1px #c9cbce;
+  --elev-raised: inset 0 0 0 3px var(--color-sentiment-negative);
+  --elev-overlay: 0 10px 32px 0 rgba(0,0,0,.15),0 40px 40px 0 rgba(0,0,0,.04);
+}

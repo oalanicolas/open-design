@@ -1,7 +1,26 @@
-# Design System Inspired by SpaceX
+# SpaceX
 
-> Category: Media & Consumer
-> Space technology. Stark black and white, full-bleed imagery, futuristic.
+> Category: Aerospace
+>
+> SpaceX designs, manufactures and launches advanced rockets and spacecraft.
+
+## Palette
+
+- **primary:** `#f0f0fa`
+- **secondary:** `#f0f0fa`
+- **tertiary:** `#000000`
+- **neutral:** `#f0f0fa`
+- **surface:** `#ffffff`
+- **text:** `#000000`
+- **text-muted:** `#f0f0fa`
+- **border:** `#f0f0fa`
+- **accent:** `#000000`
+- **success:** `#000000`
+- **error:** `#f0f0fa`
+- **space-black:** `#000000`
+- **spectral-white:** `#f0f0fa`
+
+# Design System Inspired by SpaceX
 
 ## 1. Visual Theme & Atmosphere
 
@@ -195,3 +214,6 @@ What makes SpaceX distinctive is its radical minimalism: no shadows, no borders 
 4. Ghost buttons are the only interactive element — transparent, spectral-bordered
 5. Zero shadows, zero cards, zero decorative elements
 6. Every section is full-viewport (100vh) — cinematic pacing
+
+---
+<!-- migrated from apps/design/src/data/designs/spacex/DESIGN.md -->

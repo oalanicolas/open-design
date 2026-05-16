@@ -1,7 +1,31 @@
-# Design System Inspired by Supabase
+# Supabase
 
-> Category: Backend & Data
-> Open-source Firebase alternative. Dark emerald theme, code-first.
+> Category: Backend
+>
+> Build production-grade applications with a Postgres database, Authentication, instant APIs, Realtime, Functions, Storage and Vector embed...
+
+## Palette
+
+- **primary:** `#171717`
+- **secondary:** `#3ecf8e`
+- **tertiary:** `#00c573`
+- **neutral:** `#898989`
+- **surface:** `#fafafa`
+- **text:** `#171717`
+- **text-muted:** `#898989`
+- **border:** `#efefef`
+- **accent:** `#00c573`
+- **success:** `#00c573`
+- **error:** `#3ecf8e`
+- **supabase-green:** `#3ecf8e`
+- **green-link:** `#00c573`
+- **near-black:** `#0f0f0f`
+- **dark:** `#171717`
+- **dark-border:** `#242424`
+- **border-dark:** `#2e2e2e`
+- **mid-border:** `#363636`
+
+# Design System Inspired by Supabase
 
 ## 1. Visual Theme & Atmosphere
 
@@ -256,3 +280,6 @@ The green accent (`#3ecf8e`) appears selectively — in the Supabase logo, in li
 5. Hero line-height of 1.00 is the signature typographic move
 6. Pill (9999px) for primary actions, 6px for secondary, 8-16px for cards
 7. HSL with alpha channels creates the sophisticated translucent layering
+
+---
+<!-- migrated from apps/design/src/data/designs/supabase/DESIGN.md -->

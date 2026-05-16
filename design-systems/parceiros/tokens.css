@@ -1,0 +1,90 @@
+/**
+ * parceiros — Design Tokens
+ * Auto-generated from apps/design/src/data/designs/parceiros/DESIGN.md
+ * Source of truth: upstream YAML frontmatter. Do not edit by hand.
+ * Regenerate via `node scripts/migrate-from-apps-design.mjs --apply`.
+ */
+
+:root {
+  /* Colors */
+  --color-primary: #eb0033;
+  --color-secondary: #ffebef;
+  --color-tertiary: #c01d31;
+  --color-neutral: #666666;
+  --color-surface: #ffffff;
+  --color-text: #151515;
+  --color-text-muted: #666666;
+  --color-border: #ebebeb;
+  --color-error: #cc0000;
+  --color-success: #00753d;
+  --color-surface-alt: #f5f5f5;
+  --color-surface-strong: #e0e0e0;
+  --color-hover: #fa5266;
+  --color-disabled-bg: #ebebeb;
+  --color-disabled-text: #a3a3a3;
+  --color-attention: #a36d00;
+  --color-informative: #0083cc;
+  --color-critical-bg: #ffebeb;
+  --color-success-bg: #ebfff5;
+
+  /* Typography */
+  --type-h1-fontfamily: iFood RC Titulos, iFood RC Textos, Helvetica, Arial, sans-serif;
+  --type-h1-fontsize: 56px;
+  --type-h1-fontweight: 800;
+  --type-h1-lineheight: 72px;
+  --type-h1-letterspacing: -0.01em;
+  --type-h2-fontfamily: iFood RC Titulos, iFood RC Textos, Helvetica, Arial, sans-serif;
+  --type-h2-fontsize: 40px;
+  --type-h2-fontweight: 700;
+  --type-h2-lineheight: 48px;
+  --type-h2-letterspacing: 0em;
+  --type-h3-fontfamily: iFood RC Titulos, iFood RC Textos, Helvetica, Arial, sans-serif;
+  --type-h3-fontsize: 32px;
+  --type-h3-fontweight: 700;
+  --type-h3-lineheight: 40px;
+  --type-h3-letterspacing: 0em;
+  --type-h4-fontfamily: iFood RC Titulos, iFood RC Textos, Helvetica, Arial, sans-serif;
+  --type-h4-fontsize: 24px;
+  --type-h4-fontweight: 700;
+  --type-h4-lineheight: 32px;
+  --type-h4-letterspacing: 0em;
+  --type-body-lg-fontfamily: iFood RC Textos, Helvetica, Arial, sans-serif;
+  --type-body-lg-fontsize: 20px;
+  --type-body-lg-fontweight: 400;
+  --type-body-lg-lineheight: 32px;
+  --type-body-lg-letterspacing: 0em;
+  --type-body-md-fontfamily: iFood RC Textos, Helvetica, Arial, sans-serif;
+  --type-body-md-fontsize: 16px;
+  --type-body-md-fontweight: 400;
+  --type-body-md-lineheight: 24px;
+  --type-body-md-letterspacing: 0em;
+  --type-body-sm-fontfamily: iFood RC Textos, Helvetica, Arial, sans-serif;
+  --type-body-sm-fontsize: 14px;
+  --type-body-sm-fontweight: 400;
+  --type-body-sm-lineheight: 20px;
+  --type-body-sm-letterspacing: 0em;
+  --type-label-fontfamily: iFood RC Textos, Helvetica, Arial, sans-serif;
+  --type-label-fontsize: 14px;
+  --type-label-fontweight: 500;
+  --type-label-lineheight: 20px;
+  --type-label-letterspacing: 0em;
+  --type-mono-fontfamily: ui-monospace, SFMono-Regular, Menlo, monospace;
+  --type-mono-fontsize: 14px;
+  --type-mono-fontweight: 400;
+  --type-mono-lineheight: 20px;
+  --type-mono-letterspacing: 0em;
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+
+  /* Radius */
+  --radius-none: 0px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+}

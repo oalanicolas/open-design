@@ -1,7 +1,31 @@
-# Design System Inspired by Uber
+# Uber
 
-> Category: Media & Consumer
-> Mobility platform. Bold black and white, tight type, urban energy.
+> Category: Design System
+>
+> Mobility super-app — rides, food, freight. Pure black/white system with bold geometric typography (Uber Move), sharp edges, urban density.
+
+## Palette
+
+- **primary:** `#000000`
+- **secondary:** `#efefef`
+- **tertiary:** `#0000ee`
+- **neutral:** `#efefef`
+- **surface:** `#ffffff`
+- **text:** `#000000`
+- **text-muted:** `#efefef`
+- **border:** `#efefef`
+- **accent:** `#0000ee`
+- **success:** `#0000ee`
+- **error:** `#efefef`
+- **uber-black:** `#000000`
+- **pure-white:** `#ffffff`
+- **hover-gray:** `#e2e2e2`
+- **hover-light:** `#f3f3f3`
+- **chip-gray:** `#efefef`
+- **body-gray:** `#4b4b4b`
+- **muted-gray:** `#afafaf`
+
+# Design System Inspired by Uber
 
 ## 1. Visual Theme & Atmosphere
 
@@ -296,3 +320,6 @@ What makes Uber's design truly distinctive is its use of full-bleed photography 
 6. Keep layouts compact and information-dense -- Uber is efficient, not airy
 7. Illustrations should be warm and human -- describe "stylized people in warm tones" not abstract shapes
 8. Pair black CTAs with white secondaries for balanced dual-action layouts
+
+---
+<!-- migrated from apps/design/src/data/designs/uber/DESIGN.md -->

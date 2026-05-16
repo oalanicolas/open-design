@@ -1,7 +1,31 @@
-# Design System Inspired by HashiCorp
+# HashiCorp
 
-> Category: Backend & Data
-> Infrastructure automation. Enterprise-clean, black and white.
+> Category: Dev Tools
+>
+> HashiCorp delivers consistent workflows to provision, secure, connect, and run any infrastructure for any application.
+
+## Palette
+
+- **primary:** `#15181e`
+- **secondary:** `#ffcf25`
+- **tertiary:** `#7b42bc`
+- **neutral:** `#efeff1`
+- **surface:** `#ffffff`
+- **text:** `#15181e`
+- **text-muted:** `#efeff1`
+- **border:** `#efeff1`
+- **accent:** `#7b42bc`
+- **success:** `#7b42bc`
+- **error:** `#ffcf25`
+- **black:** `#000000`
+- **dark-charcoal:** `#15181e`
+- **near-black:** `#0d0e12`
+- **light-gray:** `#f1f2f3`
+- **mid-gray:** `#d5d7db`
+- **cool-gray:** `#b2b6bd`
+- **dark-gray:** `#656a76`
+
+# Design System Inspired by HashiCorp
 
 ## 1. Visual Theme & Atmosphere
 
@@ -279,3 +303,6 @@ The component system uses the `mds` (Markdown Design System) prefix, indicating 
 4. Product colors are sacred — each product owns exactly one color
 5. Focus rings are always 3px solid, color-matched to product context
 6. Uppercase labels are the systematic wayfinding pattern — 13px, 600, 1.3px tracking
+
+---
+<!-- migrated from apps/design/src/data/designs/hashicorp/DESIGN.md -->

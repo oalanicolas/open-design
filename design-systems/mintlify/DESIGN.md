@@ -1,7 +1,31 @@
-# Design System Inspired by Mintlify
+# Mintlify
 
-> Category: Productivity & SaaS
-> Documentation platform. Clean, green-accented, reading-optimized.
+> Category: Dev Tools
+>
+> Meet the next generation of documentation.
+
+## Palette
+
+- **primary:** `#0d0d0d`
+- **secondary:** `#0fa76e`
+- **tertiary:** `#18e299`
+- **neutral:** `#888888`
+- **surface:** `#ffffff`
+- **text:** `#0d0d0d`
+- **text-muted:** `#888888`
+- **border:** `#fafafa`
+- **accent:** `#18e299`
+- **success:** `#18e299`
+- **error:** `#c37d0d`
+- **near-black:** `#0d0d0d`
+- **pure-white:** `#ffffff`
+- **brand-green:** `#18e299`
+- **brand-green-light:** `#d4fae8`
+- **brand-green-deep:** `#0fa76e`
+- **warm-amber:** `#c37d0d`
+- **soft-blue:** `#3772cf`
+
+# Design System Inspired by Mintlify
 
 ## 1. Visual Theme & Atmosphere
 
@@ -327,3 +351,6 @@ What distinguishes Mintlify from other documentation platforms is its atmospheri
 6. Geist Mono uppercase for technical labels, Inter for everything else
 7. Section padding is generous: 64px–96px on desktop, 48px on mobile
 8. No gray background sections — white throughout, separation through borders and whitespace
+
+---
+<!-- migrated from apps/design/src/data/designs/mintlify/DESIGN.md -->

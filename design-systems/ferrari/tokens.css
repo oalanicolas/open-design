@@ -1,0 +1,126 @@
+/**
+ * ferrari — Design Tokens
+ * Auto-generated from apps/design/src/data/designs/ferrari/DESIGN.md
+ * Source of truth: upstream YAML frontmatter. Do not edit by hand.
+ * Regenerate via `node scripts/migrate-from-apps-design.mjs --apply`.
+ */
+
+:root {
+  /* Colors */
+  --color-primary: #da291c;
+  --color-primary-active: #b01e0a;
+  --color-primary-hover: #9d2211;
+  --color-ink: #ffffff;
+  --color-body: #969696;
+  --color-body-strong: #ffffff;
+  --color-body-on-light: #181818;
+  --color-muted: #666666;
+  --color-muted-soft: #8f8f8f;
+  --color-hairline: #303030;
+  --color-hairline-on-light: #d2d2d2;
+  --color-hairline-soft: #ebebeb;
+  --color-canvas: #181818;
+  --color-canvas-elevated: #303030;
+  --color-canvas-light: #ffffff;
+  --color-surface-card: #303030;
+  --color-surface-soft-light: #f7f7f7;
+  --color-surface-strong-light: #ebebeb;
+  --color-on-primary: #ffffff;
+  --color-on-dark: #ffffff;
+  --color-on-light: #181818;
+  --color-accent-yellow-hypersail: #fff200;
+  --color-accent-yellow: #f6e500;
+  --color-semantic-info: #4c98b9;
+  --color-semantic-success: #03904a;
+  --color-semantic-warning: #f13a2c;
+
+  /* Typography */
+  --type-display-mega-fontfamily: 'FerrariSans', -apple-system, system-ui, sans-serif;
+  --type-display-mega-fontsize: 80px;
+  --type-display-mega-fontweight: 500;
+  --type-display-mega-lineheight: 1.05;
+  --type-display-mega-letterspacing: -1.6px;
+  --type-display-xl-fontfamily: 'FerrariSans', sans-serif;
+  --type-display-xl-fontsize: 56px;
+  --type-display-xl-fontweight: 500;
+  --type-display-xl-lineheight: 1.1;
+  --type-display-xl-letterspacing: -1.12px;
+  --type-display-lg-fontfamily: 'FerrariSans', sans-serif;
+  --type-display-lg-fontsize: 36px;
+  --type-display-lg-fontweight: 500;
+  --type-display-lg-lineheight: 1.2;
+  --type-display-lg-letterspacing: -0.36px;
+  --type-display-md-fontfamily: 'FerrariSans', sans-serif;
+  --type-display-md-fontsize: 26px;
+  --type-display-md-fontweight: 500;
+  --type-display-md-lineheight: 1.5;
+  --type-display-md-letterspacing: 0.195px;
+  --type-title-md-fontfamily: 'FerrariSans', sans-serif;
+  --type-title-md-fontsize: 18px;
+  --type-title-md-fontweight: 700;
+  --type-title-md-lineheight: 1.2;
+  --type-title-md-letterspacing: 0;
+  --type-title-sm-fontfamily: 'FerrariSans', sans-serif;
+  --type-title-sm-fontsize: 16px;
+  --type-title-sm-fontweight: 500;
+  --type-title-sm-lineheight: 1.4;
+  --type-title-sm-letterspacing: 0.08px;
+  --type-body-md-fontfamily: 'FerrariSans', sans-serif;
+  --type-body-md-fontsize: 14px;
+  --type-body-md-fontweight: 400;
+  --type-body-md-lineheight: 1.5;
+  --type-body-md-letterspacing: 0;
+  --type-body-sm-fontfamily: 'FerrariSans', sans-serif;
+  --type-body-sm-fontsize: 13px;
+  --type-body-sm-fontweight: 400;
+  --type-body-sm-lineheight: 1.5;
+  --type-body-sm-letterspacing: 0;
+  --type-caption-fontfamily: 'FerrariSans', sans-serif;
+  --type-caption-fontsize: 12px;
+  --type-caption-fontweight: 400;
+  --type-caption-lineheight: 1.4;
+  --type-caption-letterspacing: 0;
+  --type-caption-uppercase-fontfamily: 'FerrariSans', sans-serif;
+  --type-caption-uppercase-fontsize: 11px;
+  --type-caption-uppercase-fontweight: 600;
+  --type-caption-uppercase-lineheight: 1.4;
+  --type-caption-uppercase-letterspacing: 1.1px;
+  --type-caption-uppercase-texttransform: uppercase;
+  --type-button-fontfamily: 'FerrariSans', sans-serif;
+  --type-button-fontsize: 14px;
+  --type-button-fontweight: 700;
+  --type-button-lineheight: 1;
+  --type-button-letterspacing: 1.4px;
+  --type-button-texttransform: uppercase;
+  --type-nav-link-fontfamily: 'FerrariSans', sans-serif;
+  --type-nav-link-fontsize: 13px;
+  --type-nav-link-fontweight: 600;
+  --type-nav-link-lineheight: 1.4;
+  --type-nav-link-letterspacing: 0.65px;
+  --type-nav-link-texttransform: uppercase;
+  --type-number-display-fontfamily: 'FerrariSans', sans-serif;
+  --type-number-display-fontsize: 80px;
+  --type-number-display-fontweight: 700;
+  --type-number-display-lineheight: 1;
+  --type-number-display-letterspacing: -1.6px;
+
+  /* Spacing */
+  --space-xxxs: 4px;
+  --space-xxs: 8px;
+  --space-xs: 16px;
+  --space-sm: 24px;
+  --space-md: 32px;
+  --space-lg: 48px;
+  --space-xl: 64px;
+  --space-xxl: 96px;
+  --space-super: 128px;
+
+  /* Radius */
+  --radius-none: 0px;
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-full: 9999px;
+}

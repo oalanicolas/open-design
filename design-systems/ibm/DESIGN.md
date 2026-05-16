@@ -1,7 +1,31 @@
-# Design System Inspired by IBM
+# IBM
 
-> Category: Media & Consumer
-> Enterprise technology. Carbon design system, structured blue palette.
+> Category: Backend
+>
+> For more than a century, IBM has been a global technology innovator, leading advances in AI, automation and hybrid cloud solutions that h...
+
+## Palette
+
+- **primary:** `#0f62fe`
+- **secondary:** `#da1e28`
+- **tertiary:** `#0f62fe`
+- **neutral:** `#c6c6c6`
+- **surface:** `#ffffff`
+- **text:** `#0f62fe`
+- **text-muted:** `#c6c6c6`
+- **border:** `#f4f4f4`
+- **accent:** `#0f62fe`
+- **success:** `#24a148`
+- **error:** `#da1e28`
+- **ibm-blue-60:** `#0f62fe`
+- **white:** `#ffffff`
+- **gray-100:** `#161616`
+- **gray-90:** `#262626`
+- **gray-80:** `#393939`
+- **gray-70:** `#525252`
+- **gray-60:** `#6f6f6f`
+
+# Design System Inspired by IBM
 
 ## 1. Visual Theme & Atmosphere
 
@@ -333,3 +357,6 @@ What defines IBM's visual identity beyond monochrome-plus-blue is the reliance o
 6. Inputs have bottom-border only, never fully boxed
 7. Use `--cds-` prefix for token naming to stay Carbon-compatible
 8. 48px is the universal interactive element height
+
+---
+<!-- migrated from apps/design/src/data/designs/ibm/DESIGN.md -->

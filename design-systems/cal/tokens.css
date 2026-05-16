@@ -1,0 +1,122 @@
+/**
+ * cal — Design Tokens
+ * Auto-generated from apps/design/src/data/designs/cal/DESIGN.md
+ * Source of truth: upstream YAML frontmatter. Do not edit by hand.
+ * Regenerate via `node scripts/migrate-from-apps-design.mjs --apply`.
+ */
+
+:root {
+  /* Colors */
+  --color-primary: #111111;
+  --color-primary-active: #242424;
+  --color-primary-disabled: #e5e7eb;
+  --color-ink: #111111;
+  --color-body: #374151;
+  --color-muted: #6b7280;
+  --color-muted-soft: #898989;
+  --color-hairline: #e5e7eb;
+  --color-hairline-soft: #f3f4f6;
+  --color-canvas: #ffffff;
+  --color-surface-soft: #f8f9fa;
+  --color-surface-card: #f5f5f5;
+  --color-surface-strong: #e5e7eb;
+  --color-surface-dark: #101010;
+  --color-surface-dark-elevated: #1a1a1a;
+  --color-on-primary: #ffffff;
+  --color-on-dark: #ffffff;
+  --color-on-dark-soft: #a1a1aa;
+  --color-brand-accent: #3b82f6;
+  --color-success: #10b981;
+  --color-warning: #f59e0b;
+  --color-error: #ef4444;
+  --color-badge-orange: #fb923c;
+  --color-badge-pink: #ec4899;
+  --color-badge-violet: #8b5cf6;
+  --color-badge-emerald: #34d399;
+
+  /* Typography */
+  --type-display-xl-fontfamily: Cal Sans, Inter, sans-serif;
+  --type-display-xl-fontsize: 64px;
+  --type-display-xl-fontweight: 600;
+  --type-display-xl-lineheight: 1.05;
+  --type-display-xl-letterspacing: -2px;
+  --type-display-lg-fontfamily: Cal Sans, Inter, sans-serif;
+  --type-display-lg-fontsize: 48px;
+  --type-display-lg-fontweight: 600;
+  --type-display-lg-lineheight: 1.1;
+  --type-display-lg-letterspacing: -1.5px;
+  --type-display-md-fontfamily: Cal Sans, Inter, sans-serif;
+  --type-display-md-fontsize: 36px;
+  --type-display-md-fontweight: 600;
+  --type-display-md-lineheight: 1.15;
+  --type-display-md-letterspacing: -1px;
+  --type-display-sm-fontfamily: Cal Sans, Inter, sans-serif;
+  --type-display-sm-fontsize: 28px;
+  --type-display-sm-fontweight: 600;
+  --type-display-sm-lineheight: 1.2;
+  --type-display-sm-letterspacing: -0.5px;
+  --type-title-lg-fontfamily: Inter, sans-serif;
+  --type-title-lg-fontsize: 22px;
+  --type-title-lg-fontweight: 600;
+  --type-title-lg-lineheight: 1.3;
+  --type-title-lg-letterspacing: -0.3px;
+  --type-title-md-fontfamily: Inter, sans-serif;
+  --type-title-md-fontsize: 18px;
+  --type-title-md-fontweight: 600;
+  --type-title-md-lineheight: 1.4;
+  --type-title-md-letterspacing: 0;
+  --type-title-sm-fontfamily: Inter, sans-serif;
+  --type-title-sm-fontsize: 16px;
+  --type-title-sm-fontweight: 600;
+  --type-title-sm-lineheight: 1.4;
+  --type-title-sm-letterspacing: 0;
+  --type-body-md-fontfamily: Inter, sans-serif;
+  --type-body-md-fontsize: 16px;
+  --type-body-md-fontweight: 400;
+  --type-body-md-lineheight: 1.5;
+  --type-body-md-letterspacing: 0;
+  --type-body-sm-fontfamily: Inter, sans-serif;
+  --type-body-sm-fontsize: 14px;
+  --type-body-sm-fontweight: 400;
+  --type-body-sm-lineheight: 1.5;
+  --type-body-sm-letterspacing: 0;
+  --type-caption-fontfamily: Inter, sans-serif;
+  --type-caption-fontsize: 13px;
+  --type-caption-fontweight: 500;
+  --type-caption-lineheight: 1.4;
+  --type-caption-letterspacing: 0;
+  --type-code-fontfamily: JetBrains Mono, ui-monospace, monospace;
+  --type-code-fontsize: 14px;
+  --type-code-fontweight: 400;
+  --type-code-lineheight: 1.5;
+  --type-code-letterspacing: 0;
+  --type-button-fontfamily: Inter, sans-serif;
+  --type-button-fontsize: 14px;
+  --type-button-fontweight: 600;
+  --type-button-lineheight: 1;
+  --type-button-letterspacing: 0;
+  --type-nav-link-fontfamily: Inter, sans-serif;
+  --type-nav-link-fontsize: 14px;
+  --type-nav-link-fontweight: 500;
+  --type-nav-link-lineheight: 1.4;
+  --type-nav-link-letterspacing: 0;
+
+  /* Spacing */
+  --space-xxs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-xxl: 48px;
+  --space-section: 96px;
+
+  /* Radius */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-pill: 9999px;
+  --radius-full: 9999px;
+}

@@ -1,0 +1,159 @@
+/**
+ * miro — Design Tokens
+ * Auto-generated from apps/design/src/data/designs/miro/DESIGN.md
+ * Source of truth: upstream YAML frontmatter. Do not edit by hand.
+ * Regenerate via `node scripts/migrate-from-apps-design.mjs --apply`.
+ */
+
+:root {
+  /* Colors */
+  --color-primary: #5b76fe;
+  --color-primary-foreground: #ffffff;
+  --color-secondary: #00b473;
+  --color-secondary-foreground: #1c1c1e;
+  --color-tertiary: #5b76fe;
+  --color-neutral: #c7cad5;
+  --color-background: #ffffff;
+  --color-foreground: #1c1c1e;
+  --color-surface: #ffffff;
+  --color-surface-foreground: #1c1c1e;
+  --color-card: #ffffff;
+  --color-card-foreground: #1c1c1e;
+  --color-popover: #ffffff;
+  --color-popover-foreground: #1c1c1e;
+  --color-muted-foreground: #c7cad5;
+  --color-accent: #5b76fe;
+  --color-accent-foreground: #ffffff;
+  --color-destructive: #ffc6c6;
+  --color-destructive-foreground: #ffffff;
+  --color-border: #e9eaef;
+  --color-input: #ffffff;
+  --color-ring: #5b76fe;
+  --color-success: #00b473;
+  --color-info: #5b76fe;
+  --color-chart-1: #5b76fe;
+  --color-chart-2: #5b76fe;
+  --color-chart-3: #5b76fe;
+  --color-chart-4: #c7cad5;
+  --color-chart-5: #c7cad5;
+  --color-surface-container-low: #ffffff;
+  --color-surface-container: #ffffff;
+  --color-surface-container-high: #e9eaef;
+  --color-surface-container-highest: #e9eaef;
+  --color-surface-bright: #5b76fe;
+  --color-surface-dim: #c7cad5;
+  --color-surface-inverse: #1c1c1e;
+  --color-surface-inverse-foreground: #ffffff;
+  --color-primary-deep: #5b76fe;
+  --color-primary-soft: #5b76fe;
+  --color-paper: #ffffff;
+  --color-paper-deep: #e9eaef;
+  --color-ink: #1c1c1e;
+  --color-ink-soft: #1c1c1e;
+  --color-ink-muted: #c7cad5;
+  --color-near-black: #1c1c1e;
+  --color-white: #ffffff;
+  --color-blue-450: #5b76fe;
+  --color-actionable-pressed: #2a41b6;
+  --color-pink: #fde0f0;
+  --color-red: #fbd4d4;
+  --color-dark-red: #e3c5c5;
+  --color-slate: #555a6a;
+  --color-input-placeholder: #a5a8b5;
+
+  /* Dark colors */
+  --color-dark-background: #000000;
+  --color-dark-foreground: #e3e3e1;
+  --color-dark-primary: #5b76fe;
+  --color-dark-card: #080808;
+  --color-dark-card-foreground: #e3e3e1;
+  --color-dark-muted: #121212;
+  --color-dark-muted-foreground: #a3a3a1;
+  --color-dark-border: #e3e3e11a;
+
+  /* Fonts */
+  --font-display: 'Noto Sans', Arial, sans-serif;
+  --font-body: 'Noto Sans', Arial, sans-serif;
+  --font-eyebrow: 'Noto Sans', Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-sans: 'Noto Sans', Arial, sans-serif;
+
+  /* Typography */
+  --type-h1-fontfamily: Inter, ui-sans-serif, system-ui, sans-serif;
+  --type-h1-fontsize: 48px;
+  --type-h1-fontweight: 600;
+  --type-h1-lineheight: 1.1;
+  --type-h1-letterspacing: -0.04em;
+  --type-h2-fontfamily: Inter, ui-sans-serif, system-ui, sans-serif;
+  --type-h2-fontsize: 36px;
+  --type-h2-fontweight: 600;
+  --type-h2-lineheight: 1.15;
+  --type-h2-letterspacing: -0.03em;
+  --type-h3-fontfamily: Inter, ui-sans-serif, system-ui, sans-serif;
+  --type-h3-fontsize: 24px;
+  --type-h3-fontweight: 600;
+  --type-h3-lineheight: 1.25;
+  --type-h3-letterspacing: -0.02em;
+  --type-body-fontfamily: Inter, ui-sans-serif, system-ui, sans-serif;
+  --type-body-fontsize: 16px;
+  --type-body-fontweight: 400;
+  --type-body-lineheight: 1.5;
+  --type-body-letterspacing: 0em;
+  --type-label-fontfamily: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --type-label-fontsize: 12px;
+  --type-label-fontweight: 600;
+  --type-label-lineheight: 1.25;
+  --type-label-letterspacing: 0.08em;
+  --type-mono-fontfamily: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --type-mono-fontsize: 13px;
+  --type-mono-fontweight: 500;
+  --type-mono-lineheight: 1.45;
+  --type-mono-letterspacing: 0em;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-24: 96px;
+  --space-xs: 4px;
+  --space-sm: 6px;
+  --space-md: 8px;
+  --space-lg: 10px;
+  --space-xl: 12px;
+  --space-2xl: 16px;
+  --space-3xl: 24px;
+  --space-4xl: 32px;
+  --space-1-5: 6px;
+  --space-2-5: 10px;
+
+  /* Radius */
+  --radius-none: 0px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 18px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-wcds-cookie-banner-box: 0 0 0 .0625rem #dadbec, 0 0 0 .25rem #2e4de6, 0 0 0 .5rem #dadbec;
+
+  /* Shadows inset */
+  --shadow-inset-hairline: inset 0px 1px 1px 0px rgb(122, 144, 254);
+
+  /* Motion */
+  --motion-duration-fast: 200ms;
+  --motion-duration-slower: 1000ms;
+  --motion-duration-ultra-slow: 1500ms;
+  --motion-ease-decelerate-mid: cubic-bezier(0.4,0,1,1);
+
+  /* Elevation */
+  --elev-flat: 0px 0px 0px 1px rgb(224, 226, 232);
+  --elev-raised: 0px 0px 2px 0px rgba(26, 27, 30, 0.08), 0px 2px 4px 0px rgba(34, 36, 40, 0.06), 0px 4px 6px 0px rgba(60, 63, 73, 0.04)!important;
+  --elev-floating: 0px 0.6021873017743928px 0.6021873017743928px -1.25px rgba(0, 0, 0, 0.18), 0px 2.288533303243457px 2.288533303243457px -2.5px rgba(0, 0, 0, 0.16), 0px 10px 10px -3.75px rgba(0, 0, 0, 0.06);
+}

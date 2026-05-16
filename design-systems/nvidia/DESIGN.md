@@ -1,7 +1,31 @@
-# Design System Inspired by NVIDIA
+# NVIDIA
 
-> Category: Media & Consumer
-> GPU computing. Green-black energy, technical power aesthetic.
+> Category: Design System
+>
+> Criamos o supercomputador mais rápido do mundo e a maior plataforma de games.
+
+## Palette
+
+- **primary:** `#76b900`
+- **secondary:** `#3860be`
+- **tertiary:** `#76b900`
+- **neutral:** `#a7a7a7`
+- **surface:** `#ffffff`
+- **text:** `#000000`
+- **text-muted:** `#a7a7a7`
+- **border:** `#e5e5e5`
+- **accent:** `#76b900`
+- **success:** `#76b900`
+- **error:** `#df6500`
+- **nvidia-green:** `#76b900`
+- **true-black:** `#000000`
+- **pure-white:** `#ffffff`
+- **nvidia-green-light:** `#bff230`
+- **orange-400:** `#df6500`
+- **yellow-300:** `#ef9100`
+- **yellow-050:** `#feeeb2`
+
+# Design System Inspired by NVIDIA
 
 ## 1. Visual Theme & Atmosphere
 
@@ -294,3 +318,6 @@ What distinguishes NVIDIA's design from other dark-background tech sites is the 
 6. Link hover is always `#3860be` (blue) regardless of the link's default color
 7. Line-height 1.25 for headings, 1.50-1.67 for body text -- maintain this contrast for visual hierarchy
 8. Navigation uses uppercase 14px bold -- this hardware-label typography is part of the brand voice
+
+---
+<!-- migrated from apps/design/src/data/designs/nvidia/DESIGN.md -->

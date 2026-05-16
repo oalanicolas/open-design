@@ -1,7 +1,31 @@
-# Design System Inspired by Mastercard
+# Mastercard
 
-> Category: Fintech & Crypto
-> Global payments network. Warm cream canvas, orbital pill shapes, editorial warmth.
+> Category: Fintech
+>
+> Global payments network. Iconic red+yellow circles, premium typography, trust-driven UI.
+
+## Palette
+
+- **primary:** `#141413`
+- **secondary:** `#f37338`
+- **tertiary:** `#cf4500`
+- **neutral:** `#f3f0ee`
+- **surface:** `#ffffff`
+- **text:** `#141413`
+- **text-muted:** `#f3f0ee`
+- **border:** `#f3f0ee`
+- **accent:** `#cf4500`
+- **success:** `#cf4500`
+- **error:** `#cf4500`
+- **mastercard-red:** `#eb001b`
+- **mastercard-yellow:** `#f79e1b`
+- **ink-black:** `#141413`
+- **signal-orange:** `#cf4500`
+- **light-signal-orange:** `#f37338`
+- **clay-brown:** `#9a3a0a`
+- **canvas-cream:** `#f3f0ee`
+
+# Design System Inspired by Mastercard
 
 ## 1. Visual Theme & Atmosphere
 
@@ -366,3 +390,6 @@ When refining existing screens generated with this design system:
 - The exact "whisper" cream tone used for ghost-watermark headlines behind circular portraits reads between `#E8E2DA` and `#D1CDC7` in captures; the precise value varies per section.
 - Third-party consent orange (`#CF4500`) is Mastercard's documented consent signal and should not be confused with any marketing CTA color.
 - The Mastercard logo mark (red `#EB001B` + yellow `#F79E1B`) is a brand asset, not a UI palette entry.
+
+---
+<!-- migrated from apps/design/src/data/designs/mastercard/DESIGN.md -->

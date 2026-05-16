@@ -1,0 +1,79 @@
+/**
+ * medium — Design Tokens
+ * Auto-generated from apps/design/src/data/designs/medium/DESIGN.md
+ * Source of truth: upstream YAML frontmatter. Do not edit by hand.
+ * Regenerate via `node scripts/migrate-from-apps-design.mjs --apply`.
+ */
+
+:root {
+  /* Colors */
+  --color-primary: #1a8917;
+  --color-secondary: #191919;
+  --color-tertiary: #156d12;
+  --color-neutral: #6b6b6b;
+  --color-surface: #ffffff;
+  --color-text: #242424;
+  --color-text-muted: #6b6b6b;
+  --color-border: #242424;
+  --color-error: #c41a16;
+  --color-success: #1a8917;
+  --color-cream: #f7f4ed;
+  --color-near-black: #191919;
+  --color-hover-black: #000000;
+
+  /* Typography */
+  --type-h1-fontfamily: gt-super, Georgia, Cambria, Times New Roman, Times, serif;
+  --type-h1-fontsize: 70px;
+  --type-h1-fontweight: 400;
+  --type-h1-lineheight: 74px;
+  --type-h1-letterspacing: -0.05em;
+  --type-h2-fontfamily: sohne, Helvetica Neue, Helvetica, Arial, sans-serif;
+  --type-h2-fontsize: 22px;
+  --type-h2-fontweight: 400;
+  --type-h2-lineheight: 28px;
+  --type-h2-letterspacing: 0em;
+  --type-h3-fontfamily: sohne, Helvetica Neue, Helvetica, Arial, sans-serif;
+  --type-h3-fontsize: 16px;
+  --type-h3-fontweight: 500;
+  --type-h3-lineheight: 24px;
+  --type-h3-letterspacing: 0em;
+  --type-body-lg-fontfamily: charter, Georgia, Cambria, Times New Roman, Times, serif;
+  --type-body-lg-fontsize: 22px;
+  --type-body-lg-fontweight: 400;
+  --type-body-lg-lineheight: 28px;
+  --type-body-lg-letterspacing: 0em;
+  --type-body-md-fontfamily: sohne, Helvetica Neue, Helvetica, Arial, sans-serif;
+  --type-body-md-fontsize: 14px;
+  --type-body-md-fontweight: 400;
+  --type-body-md-lineheight: 20px;
+  --type-body-md-letterspacing: 0em;
+  --type-body-sm-fontfamily: sohne, Helvetica Neue, Helvetica, Arial, sans-serif;
+  --type-body-sm-fontsize: 13px;
+  --type-body-sm-fontweight: 400;
+  --type-body-sm-lineheight: 20px;
+  --type-body-sm-letterspacing: 0em;
+  --type-label-fontfamily: sohne, Helvetica Neue, Helvetica, Arial, sans-serif;
+  --type-label-fontsize: 14px;
+  --type-label-fontweight: 500;
+  --type-label-lineheight: 20px;
+  --type-label-letterspacing: 0em;
+  --type-mono-fontfamily: source-code-pro, Menlo, Monaco, Consolas, Courier New, monospace;
+  --type-mono-fontsize: 14px;
+  --type-mono-fontweight: 400;
+  --type-mono-lineheight: 20px;
+  --type-mono-letterspacing: 0em;
+
+  /* Spacing */
+  --space-xs: 8px;
+  --space-sm: 16px;
+  --space-md: 24px;
+  --space-lg: 48px;
+  --space-xl: 64px;
+
+  /* Radius */
+  --radius-none: 0px;
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+  --radius-full: 9999px;
+}

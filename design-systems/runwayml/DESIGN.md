@@ -1,7 +1,31 @@
-# Design System Inspired by Runway
+# Runway
 
-> Category: AI & LLM
-> AI video generation. Cinematic dark UI, media-rich layout.
+> Category: Design System
+>
+> We are building foundational General World Models that will be capable of simulating all possible worlds and experiences.
+
+## Palette
+
+- **primary:** `#767d88`
+- **secondary:** `#6b7280`
+- **tertiary:** `#767d88`
+- **neutral:** `#7d848e`
+- **surface:** `#ffffff`
+- **text:** `#1a1a1a`
+- **text-muted:** `#7d848e`
+- **border:** `#fefefe`
+- **accent:** `#767d88`
+- **success:** `#767d88`
+- **error:** `#6b7280`
+- **runway-black:** `#000000`
+- **deep-black:** `#030303`
+- **dark-surface:** `#1a1a1a`
+- **pure-white:** `#ffffff`
+- **near-white:** `#fefefe`
+- **cool-cloud:** `#e9ecf2`
+- **border-dark:** `#27272a`
+
+# Design System Inspired by Runway
 
 ## 1. Visual Theme & Atmosphere
 
@@ -245,3 +269,6 @@ What makes Runway distinctive is its complete commitment to visual content as de
 4. Use the cool slate grays (#767d88, #7d848e) for secondary text — not warm grays
 5. Uppercase labels need letter-spacing (0.35px) — never tight uppercase
 6. Dark sections should be truly dark (#000000 or #1a1a1a) — no medium grays as surfaces
+
+---
+<!-- migrated from apps/design/src/data/designs/runwayml/DESIGN.md -->

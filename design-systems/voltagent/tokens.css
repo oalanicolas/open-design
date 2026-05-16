@@ -1,0 +1,77 @@
+/**
+ * voltagent — Design Tokens
+ * Auto-generated from apps/design/src/data/designs/voltagent/DESIGN.md
+ * Source of truth: upstream YAML frontmatter. Do not edit by hand.
+ * Regenerate via `node scripts/migrate-from-apps-design.mjs --apply`.
+ */
+
+:root {
+  /* Colors */
+  --color-primary: #3d3a39;
+  --color-secondary: #8b949e;
+  --color-tertiary: #00d992;
+  --color-neutral: #b8b3b0;
+  --color-surface: #f2f2f2;
+  --color-text: #3d3a39;
+  --color-text-muted: #b8b3b0;
+  --color-border: #ffffff;
+  --color-accent: #00d992;
+  --color-success: #00d992;
+  --color-error: #ffba00;
+  --color-emerald-signal-green: #00d992;
+  --color-voltagent-mint: #2fd6a1;
+  --color-tailwind-emerald: #10b981;
+  --color-soft-purple: #818cf8;
+  --color-cobalt-primary: #306cce;
+  --color-deep-cobalt: #2554a0;
+  --color-ring-blue: #3b82f6;
+  --color-abyss-black: #050507;
+  --color-carbon-surface: #101010;
+  --color-warm-charcoal-border: #3d3a39;
+
+  /* Typography */
+  --type-h1-fontfamily: Inter, ui-sans-serif, system-ui, sans-serif;
+  --type-h1-fontsize: 48px;
+  --type-h1-fontweight: 600;
+  --type-h1-lineheight: 1.1;
+  --type-h1-letterspacing: -0.04em;
+  --type-h2-fontfamily: Inter, ui-sans-serif, system-ui, sans-serif;
+  --type-h2-fontsize: 36px;
+  --type-h2-fontweight: 600;
+  --type-h2-lineheight: 1.15;
+  --type-h2-letterspacing: -0.03em;
+  --type-h3-fontfamily: Inter, ui-sans-serif, system-ui, sans-serif;
+  --type-h3-fontsize: 24px;
+  --type-h3-fontweight: 600;
+  --type-h3-lineheight: 1.25;
+  --type-h3-letterspacing: -0.02em;
+  --type-body-fontfamily: Inter, ui-sans-serif, system-ui, sans-serif;
+  --type-body-fontsize: 16px;
+  --type-body-fontweight: 400;
+  --type-body-lineheight: 1.5;
+  --type-body-letterspacing: 0em;
+  --type-label-fontfamily: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --type-label-fontsize: 12px;
+  --type-label-fontweight: 600;
+  --type-label-lineheight: 1.25;
+  --type-label-letterspacing: 0.08em;
+  --type-mono-fontfamily: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --type-mono-fontsize: 13px;
+  --type-mono-fontweight: 500;
+  --type-mono-lineheight: 1.45;
+  --type-mono-letterspacing: 0em;
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+
+  /* Radius */
+  --radius-none: 0px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+}

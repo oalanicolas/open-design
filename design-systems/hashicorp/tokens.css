@@ -1,0 +1,77 @@
+/**
+ * hashicorp — Design Tokens
+ * Auto-generated from apps/design/src/data/designs/hashicorp/DESIGN.md
+ * Source of truth: upstream YAML frontmatter. Do not edit by hand.
+ * Regenerate via `node scripts/migrate-from-apps-design.mjs --apply`.
+ */
+
+:root {
+  /* Colors */
+  --color-primary: #15181e;
+  --color-secondary: #ffcf25;
+  --color-tertiary: #7b42bc;
+  --color-neutral: #efeff1;
+  --color-surface: #ffffff;
+  --color-text: #15181e;
+  --color-text-muted: #efeff1;
+  --color-border: #efeff1;
+  --color-accent: #7b42bc;
+  --color-success: #7b42bc;
+  --color-error: #ffcf25;
+  --color-black: #000000;
+  --color-dark-charcoal: #15181e;
+  --color-near-black: #0d0e12;
+  --color-light-gray: #f1f2f3;
+  --color-mid-gray: #d5d7db;
+  --color-cool-gray: #b2b6bd;
+  --color-dark-gray: #656a76;
+  --color-charcoal: #3b3d45;
+  --color-near-white: #efeff1;
+  --color-terraform-purple: #7b42bc;
+
+  /* Typography */
+  --type-h1-fontfamily: Inter, ui-sans-serif, system-ui, sans-serif;
+  --type-h1-fontsize: 48px;
+  --type-h1-fontweight: 600;
+  --type-h1-lineheight: 1.1;
+  --type-h1-letterspacing: -0.04em;
+  --type-h2-fontfamily: Inter, ui-sans-serif, system-ui, sans-serif;
+  --type-h2-fontsize: 36px;
+  --type-h2-fontweight: 600;
+  --type-h2-lineheight: 1.15;
+  --type-h2-letterspacing: -0.03em;
+  --type-h3-fontfamily: Inter, ui-sans-serif, system-ui, sans-serif;
+  --type-h3-fontsize: 24px;
+  --type-h3-fontweight: 600;
+  --type-h3-lineheight: 1.25;
+  --type-h3-letterspacing: -0.02em;
+  --type-body-fontfamily: Inter, ui-sans-serif, system-ui, sans-serif;
+  --type-body-fontsize: 16px;
+  --type-body-fontweight: 400;
+  --type-body-lineheight: 1.5;
+  --type-body-letterspacing: 0em;
+  --type-label-fontfamily: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --type-label-fontsize: 12px;
+  --type-label-fontweight: 600;
+  --type-label-lineheight: 1.25;
+  --type-label-letterspacing: 0.08em;
+  --type-mono-fontfamily: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --type-mono-fontsize: 13px;
+  --type-mono-fontweight: 500;
+  --type-mono-lineheight: 1.45;
+  --type-mono-letterspacing: 0em;
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+
+  /* Radius */
+  --radius-none: 0px;
+  --radius-sm: 3px;
+  --radius-md: 5px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+}

@@ -1,0 +1,161 @@
+/**
+ * cloudflare — Design Tokens
+ * Auto-generated from apps/design/src/data/designs/cloudflare/DESIGN.md
+ * Source of truth: upstream YAML frontmatter. Do not edit by hand.
+ * Regenerate via `node scripts/migrate-from-apps-design.mjs --apply`.
+ */
+
+:root {
+  /* Colors */
+  --color-primary: #f6821f;
+  --color-secondary: #fbad41;
+  --color-tertiary: #070033;
+  --color-neutral: #222222;
+  --color-surface: #ffffff;
+  --color-text: #222222;
+  --color-text-muted: #6b7280;
+  --color-border: #e5e7eb;
+  --color-error: #fc3d2e;
+  --color-success: #269b7f;
+  --color-orange-strong: #ff6633;
+  --color-orange-deep: #f38020;
+  --color-peach-tint: #ffe0d6;
+  --color-sand: #ebd5c1;
+  --color-deep-purple-dark: #310a65;
+  --color-accent-purple: #883aea;
+  --color-accent-purple-light: #e0ccfa;
+  --color-near-black: #000000;
+
+  /* Typography */
+  --type-display-hero-fontfamily: Inter, sans-serif;
+  --type-display-hero-fontsize: 3.75rem;
+  --type-display-hero-fontweight: 600;
+  --type-display-hero-lineheight: 1;
+  --type-display-hero-letterspacing: 0em;
+  --type-display-large-fontfamily: Inter, sans-serif;
+  --type-display-large-fontsize: 3rem;
+  --type-display-large-fontweight: 600;
+  --type-display-large-lineheight: 1;
+  --type-display-large-letterspacing: 0em;
+  --type-section-heading-fontfamily: Inter, sans-serif;
+  --type-section-heading-fontsize: 2.25rem;
+  --type-section-heading-fontweight: 600;
+  --type-section-heading-lineheight: 2.5rem;
+  --type-section-heading-letterspacing: 0em;
+  --type-subheading-large-fontfamily: Inter, sans-serif;
+  --type-subheading-large-fontsize: 1.875rem;
+  --type-subheading-large-fontweight: 600;
+  --type-subheading-large-lineheight: 2.25rem;
+  --type-subheading-large-letterspacing: 0em;
+  --type-subheading-fontfamily: Inter, sans-serif;
+  --type-subheading-fontsize: 1.5rem;
+  --type-subheading-fontweight: 600;
+  --type-subheading-lineheight: 2rem;
+  --type-subheading-letterspacing: 0em;
+  --type-body-large-fontfamily: Inter, sans-serif;
+  --type-body-large-fontsize: 1.25rem;
+  --type-body-large-fontweight: 400;
+  --type-body-large-lineheight: 1.75rem;
+  --type-body-large-letterspacing: 0em;
+  --type-body-fontfamily: Inter, sans-serif;
+  --type-body-fontsize: 1rem;
+  --type-body-fontweight: 400;
+  --type-body-lineheight: 1.5rem;
+  --type-body-letterspacing: 0em;
+  --type-body-small-fontfamily: Inter, sans-serif;
+  --type-body-small-fontsize: 0.875rem;
+  --type-body-small-fontweight: 400;
+  --type-body-small-lineheight: 1.25rem;
+  --type-body-small-letterspacing: 0em;
+  --type-button-fontfamily: Inter, sans-serif;
+  --type-button-fontsize: 1rem;
+  --type-button-fontweight: 500;
+  --type-button-lineheight: 1.5rem;
+  --type-button-letterspacing: 0em;
+  --type-button-small-fontfamily: Inter, sans-serif;
+  --type-button-small-fontsize: 0.875rem;
+  --type-button-small-fontweight: 500;
+  --type-button-small-lineheight: 1.25rem;
+  --type-button-small-letterspacing: 0em;
+  --type-link-fontfamily: Inter, sans-serif;
+  --type-link-fontsize: 1rem;
+  --type-link-fontweight: 500;
+  --type-link-lineheight: 1.5rem;
+  --type-link-letterspacing: 0em;
+  --type-caption-fontfamily: Inter, sans-serif;
+  --type-caption-fontsize: 0.75rem;
+  --type-caption-fontweight: 400;
+  --type-caption-lineheight: 1rem;
+  --type-caption-letterspacing: 0.05em;
+  --type-caption-small-fontfamily: Inter, sans-serif;
+  --type-caption-small-fontsize: 0.75rem;
+  --type-caption-small-fontweight: 500;
+  --type-caption-small-lineheight: 1rem;
+  --type-caption-small-letterspacing: 0.1em;
+  --type-code-body-fontfamily: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, Courier New, monospace;
+  --type-code-body-fontsize: 0.875rem;
+  --type-code-body-fontweight: 400;
+  --type-code-body-lineheight: 1.25rem;
+  --type-code-body-letterspacing: 0em;
+  --type-h1-fontfamily: Inter, sans-serif;
+  --type-h1-fontsize: 3.75rem;
+  --type-h1-fontweight: 600;
+  --type-h1-lineheight: 1;
+  --type-h1-letterspacing: 0em;
+  --type-h2-fontfamily: Inter, sans-serif;
+  --type-h2-fontsize: 3rem;
+  --type-h2-fontweight: 600;
+  --type-h2-lineheight: 1;
+  --type-h2-letterspacing: 0em;
+  --type-h3-fontfamily: Inter, sans-serif;
+  --type-h3-fontsize: 1.875rem;
+  --type-h3-fontweight: 600;
+  --type-h3-lineheight: 2.25rem;
+  --type-h3-letterspacing: 0em;
+  --type-h4-fontfamily: Inter, sans-serif;
+  --type-h4-fontsize: 1.5rem;
+  --type-h4-fontweight: 600;
+  --type-h4-lineheight: 2rem;
+  --type-h4-letterspacing: 0em;
+  --type-body-lg-fontfamily: Inter, sans-serif;
+  --type-body-lg-fontsize: 1.25rem;
+  --type-body-lg-fontweight: 400;
+  --type-body-lg-lineheight: 1.75rem;
+  --type-body-lg-letterspacing: 0em;
+  --type-body-md-fontfamily: Inter, sans-serif;
+  --type-body-md-fontsize: 1rem;
+  --type-body-md-fontweight: 400;
+  --type-body-md-lineheight: 1.5rem;
+  --type-body-md-letterspacing: 0em;
+  --type-body-sm-fontfamily: Inter, sans-serif;
+  --type-body-sm-fontsize: 0.875rem;
+  --type-body-sm-fontweight: 400;
+  --type-body-sm-lineheight: 1.25rem;
+  --type-body-sm-letterspacing: 0em;
+  --type-label-fontfamily: Inter, sans-serif;
+  --type-label-fontsize: 0.75rem;
+  --type-label-fontweight: 500;
+  --type-label-lineheight: 1rem;
+  --type-label-letterspacing: 0.05em;
+  --type-mono-fontfamily: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, Courier New, monospace;
+  --type-mono-fontsize: 0.875rem;
+  --type-mono-fontweight: 400;
+  --type-mono-lineheight: 1.25rem;
+  --type-mono-letterspacing: 0em;
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-xxl: 48px;
+
+  /* Radius */
+  --radius-none: 0px;
+  --radius-sm: 2px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-full: 9999px;
+}

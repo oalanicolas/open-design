@@ -1,0 +1,115 @@
+/**
+ * bmw-m — Design Tokens
+ * Auto-generated from apps/design/src/data/designs/bmw-m/DESIGN.md
+ * Source of truth: upstream YAML frontmatter. Do not edit by hand.
+ * Regenerate via `node scripts/migrate-from-apps-design.mjs --apply`.
+ */
+
+:root {
+  /* Colors */
+  --color-primary: #ffffff;
+  --color-ink: #ffffff;
+  --color-body: #bbbbbb;
+  --color-body-strong: #e6e6e6;
+  --color-muted: #7e7e7e;
+  --color-hairline: #3c3c3c;
+  --color-hairline-strong: #262626;
+  --color-canvas: #000000;
+  --color-surface-card: #1a1a1a;
+  --color-surface-elevated: #262626;
+  --color-surface-soft: #0d0d0d;
+  --color-on-primary: #000000;
+  --color-on-dark: #ffffff;
+  --color-m-blue-light: #0066b1;
+  --color-m-blue-dark: #1c69d4;
+  --color-m-red: #e22718;
+  --color-bmw-blue: #1c69d4;
+  --color-electric-blue: #0653b6;
+  --color-carbon-gray: #2b2b2b;
+  --color-warning: #f4b400;
+  --color-success: #0fa336;
+
+  /* Typography */
+  --type-display-xl-fontfamily: BMWTypeNextLatin, sans-serif;
+  --type-display-xl-fontsize: 80px;
+  --type-display-xl-fontweight: 700;
+  --type-display-xl-lineheight: 1;
+  --type-display-xl-letterspacing: 0;
+  --type-display-lg-fontfamily: BMWTypeNextLatin, sans-serif;
+  --type-display-lg-fontsize: 56px;
+  --type-display-lg-fontweight: 700;
+  --type-display-lg-lineheight: 1.05;
+  --type-display-lg-letterspacing: 0;
+  --type-display-md-fontfamily: BMWTypeNextLatin, sans-serif;
+  --type-display-md-fontsize: 40px;
+  --type-display-md-fontweight: 700;
+  --type-display-md-lineheight: 1.1;
+  --type-display-md-letterspacing: 0;
+  --type-display-sm-fontfamily: BMWTypeNextLatin, sans-serif;
+  --type-display-sm-fontsize: 32px;
+  --type-display-sm-fontweight: 700;
+  --type-display-sm-lineheight: 1.15;
+  --type-display-sm-letterspacing: 0;
+  --type-title-lg-fontfamily: BMWTypeNextLatin, sans-serif;
+  --type-title-lg-fontsize: 24px;
+  --type-title-lg-fontweight: 700;
+  --type-title-lg-lineheight: 1.3;
+  --type-title-lg-letterspacing: 0;
+  --type-title-md-fontfamily: BMWTypeNextLatin, sans-serif;
+  --type-title-md-fontsize: 20px;
+  --type-title-md-fontweight: 400;
+  --type-title-md-lineheight: 1.4;
+  --type-title-md-letterspacing: 0;
+  --type-title-sm-fontfamily: BMWTypeNextLatin, sans-serif;
+  --type-title-sm-fontsize: 18px;
+  --type-title-sm-fontweight: 400;
+  --type-title-sm-lineheight: 1.4;
+  --type-title-sm-letterspacing: 0;
+  --type-label-uppercase-fontfamily: BMWTypeNextLatin, sans-serif;
+  --type-label-uppercase-fontsize: 14px;
+  --type-label-uppercase-fontweight: 700;
+  --type-label-uppercase-lineheight: 1.3;
+  --type-label-uppercase-letterspacing: 1.5px;
+  --type-body-md-fontfamily: BMWTypeNextLatin Light, BMWTypeNextLatin, sans-serif;
+  --type-body-md-fontsize: 16px;
+  --type-body-md-fontweight: 300;
+  --type-body-md-lineheight: 1.5;
+  --type-body-md-letterspacing: 0;
+  --type-body-sm-fontfamily: BMWTypeNextLatin Light, sans-serif;
+  --type-body-sm-fontsize: 14px;
+  --type-body-sm-fontweight: 300;
+  --type-body-sm-lineheight: 1.5;
+  --type-body-sm-letterspacing: 0;
+  --type-caption-fontfamily: BMWTypeNextLatin, sans-serif;
+  --type-caption-fontsize: 12px;
+  --type-caption-fontweight: 400;
+  --type-caption-lineheight: 1.4;
+  --type-caption-letterspacing: 0.5px;
+  --type-button-fontfamily: BMWTypeNextLatin, sans-serif;
+  --type-button-fontsize: 14px;
+  --type-button-fontweight: 700;
+  --type-button-lineheight: 1;
+  --type-button-letterspacing: 1.5px;
+  --type-nav-link-fontfamily: BMWTypeNextLatin, sans-serif;
+  --type-nav-link-fontsize: 14px;
+  --type-nav-link-fontweight: 400;
+  --type-nav-link-lineheight: 1.4;
+  --type-nav-link-letterspacing: 0.5px;
+
+  /* Spacing */
+  --space-xxs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+  --space-xxl: 64px;
+  --space-section: 96px;
+
+  /* Radius */
+  --radius-none: 0px;
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-full: 9999px;
+}

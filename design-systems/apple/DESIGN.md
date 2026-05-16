@@ -1,250 +1,131 @@
-# Design System Inspired by Apple
+# Apple
 
-> Category: Media & Consumer
-> Consumer electronics. Premium white space, SF Pro, cinematic imagery.
+> Category: Design System
+>
+> Discover the innovative world of Apple and shop everything iPhone, iPad, Apple Watch, Mac, and Apple TV, plus explore accessories, entert...
 
-## 1. Visual Theme & Atmosphere
+## Palette
 
-Apple's web language is a precision editorial system that alternates between gallery-like calm and retail-density information blocks. The visual tone stays restrained: broad neutral canvases, quiet chrome, and product imagery given almost all of the expressive weight. The interface is engineered to disappear so hardware, materials, and finish options become the narrative foreground.
+- **primary:** `#0071e3`
+- **secondary:** `#1d1d1f`
+- **tertiary:** `#0066cc`
+- **neutral:** `#86868b`
+- **surface:** `#ffffff`
+- **text:** `#1d1d1f`
+- **text-muted:** `#6e6e73`
+- **border:** `#d2d2d7`
+- **error:** `#b64400`
+- **success:** `#0066cc`
+- **accent-orange:** `#ff791b`
+- **accent-orange-deep:** `#b64400`
+- **neutral-light:** `#d2d2d7`
+- **neutral-dark:** `#424245`
+- **button-bg-hover:** `#0077ed`
+- **button-bg-active:** `#006edb`
+- **focus:** `#0071e3`
 
-Across the five analyzed pages, the rhythm is consistent but not monolithic. Marketing surfaces (homepage and Environment) use cinematic black-and-light chaptering, while commerce surfaces (Store and Shop flows) introduce tighter spacing, more utility controls, and denser card stacks without breaking the core brand grammar. The result is one system with two gears: showcase mode and transaction mode.
+## Overview
 
-Typography is the stabilizer. SF Pro Display carries hero and merchandising hierarchy with compact line heights and controlled tracking, while SF Pro Text handles product metadata, navigation, filters, and dense selection UI. The typography stays understated, but the scale range is wide enough to support both billboard hero messaging and micro utility labels.
+Apple's marketing system speaks in capital-D Display: enormous SF Pro Display headlines, vast white surfaces, and a single pill-shaped blue CTA repeated with hypnotic discipline. The design is consumer-premium — generous whitespace doing more rhetorical work than any color or border. Every screen reads as product photography first, then typography, then call-to-action; chrome (navigation, footer, badges) recedes to a near-invisible 12-pixel grey supporting cast. The system is proprietary (`--sk-*` namespace, "Storekit") and should not be coerced into shadcn or Material vocabulary — it predates both and treats them as borrowed regional dialects of its own.
 
-**Key Characteristics:**
-- Binary section rhythm: deep black scenes (`#000000`) alternating with pale neutral fields (`#f5f5f7`)
-- Single blue accent family for action and link semantics (`#0071e3`, `#0066cc`, `#2997ff`)
-- Dual operating modes in one system: cinematic showcase modules and dense commerce configurators
-- Heavy reliance on imagery and material finishes; UI chrome remains visually thin
-- Tight headline metrics (SF Pro Display, semibold) paired with compact body/link typography (SF Pro Text)
-- Pill and capsule geometry as signature action language (`18px` to `980px` and circular controls)
-- Depth used sparingly; contrast and surface separation do most of the layering work
-- Multi-page color-block rhythm: black hero chapters -> pale neutral merchandising fields -> utility white retail surfaces -> dark micro-surfaces for controls
+## Colors
 
-## 2. Color Palette & Roles
+- **Primary `#0071e3`** — Apple Blue. The CTA fill, the focus ring, the link hover. Sourced canonically from `--sk-button-background`. This is the only saturated color most pages contain. Hover variant `#0077ed`, active variant `#006edb` — both 4–5 percent shifts, deliberately understated.
+- **Secondary `#1d1d1f`** — near-black. The headline color, sourced from `--sk-headline-text-color`. Apple does not use pure `#000000` in marketing surfaces; the 29/29/31 mix reads warmer on white and slightly less harsh on retina displays.
+- **Tertiary `#0066cc`** — link blue, deeper than the CTA fill. Sourced from `--sk-body-link-color`. Used for inline anchors in body copy. The two-blue system (CTA `#0071e3` vs link `#0066cc`) is intentional — they read as siblings, not duplicates.
+- **Surface `#ffffff`** — every marketing page begins on pure white. Sourced from `--sk-body-background-color`. Cards introduce a warm-grey alabaster (`#f5f5f7`, captured in `preview_tokens.card_bg`) but the hero is always paper-white.
+- **Text `#1d1d1f`** — body and headline share the color. Apple's hierarchy is built from size and weight, never from text color tinting.
+- **Text-muted `#6e6e73`** — the secondary text grey for footnotes, captions, footer chrome. Inferred from Apple's well-known footer secondary grey; not declared as a `--sk-*` variable on this snapshot.
+- **Border `#d2d2d7`** — the canonical hairline. Sourced from the dark-theme neutral badge color; this same value is reused as the divider color across the page.
+- **Error `#b64400`** — Apple has no dedicated error red on this surface. The deep orange used for emphasis badges (`.theme-light .badge`) is the closest reserved alert color. The site relies on labeled language ("Out of stock", "Currently unavailable") more than colored signaling.
+- **Success `#0066cc`** — Apple has no green. Positive confirmations reuse the link blue. This is intentional brand restraint, not a missing token.
+- **Accent orange `#ff791b` / `#b64400`** — used in the badge family (`.badge`, `.badge-no-scrim`). The dark-theme variant `#ff791b` reads against black hero backgrounds; the light-theme variant `#b64400` reads against white. Reserved for "Just announced" / "New" callouts, never for body copy.
 
-> **Source Pages:** `https://www.apple.com/`, `https://www.apple.com/environment/`, `https://www.apple.com/store`, `https://www.apple.com/shop/buy-iphone/iphone-17-pro`, `https://www.apple.com/shop/accessories/all`
+Note on alpha: Apple uses transparent overlays liberally (focus rings, scrims), but the spec's frontmatter accepts only 6-digit hex. Where alpha matters (focus ring `rgba(0, 113, 227, 0.5)`, badge scrim `rgba(0, 0, 0, 0.5)`), implementations should reach for the base hex `#0071e3` / `#000000` and apply opacity via the consuming property.
 
-### Primary
-- **Absolute Black** (`#000000`): Immersive hero canvases, high-drama product chapters, deep UI anchors.
-- **Pale Apple Gray** (`#f5f5f7`): Main light surface for feature bands, comparison blocks, and editorial transitions.
-- **Near-Black Ink** (`#1d1d1f`): Primary text and dark-fill control color on light canvases.
+## Typography
 
-### Secondary & Accent
-- **Apple Action Blue** (`#0071e3`): Primary action fill and focus-signaling brand accent.
-- **Body Link Blue** (`#0066cc`): Inline link color optimized for long-form readability.
-- **High-Luminance Link Blue** (`#2997ff`): Bright link treatment on darker scenes where stronger contrast is required.
+The system is **all-SF**: SF Pro Display for anything 28px or larger, SF Pro Text for anything below, SF Pro Icons for inline glyphs, plus regional swap-ins (SF Pro JP, SF Pro KR, SF Pro AR, SF Pro SC/HK/TC/TH) that activate by `:lang()`. The `--sk-body-font-stack: text` variable encodes the convention as a string token consumed by class-level rules; the actual stack is inlined per declaration.
 
-### Surface & Background
-- **Pure White Canvas** (`#ffffff`): Retail/product-list backgrounds and dense transactional sections.
-- **Graphite Surface A** (`#272729`): Dark card and media-control context layer.
-- **Graphite Surface B** (`#262629`): Slightly deeper dark utility layer for control groupings.
-- **Graphite Surface C** (`#28282b`): Elevated dark supporting surfaces.
-- **Graphite Surface D** (`#2a2a2c`): Darkest elevated step used for separation in richer dark scenes.
+Hierarchy is built almost entirely from **size + weight + tracking**:
 
-### Neutrals & Text
-- **Secondary Neutral Gray** (`#6e6e73`): Body secondary copy, helper descriptions, tertiary metadata.
-- **Soft Border Gray** (`#d2d2d7`): Dividers, subtle outlines, and muted utility containment.
-- **Mid Border Gray** (`#86868b`): Stronger field outlines in product-configuration and filter contexts.
-- **Utility Dark Gray** (`#424245`): Dark-neutral text/surface crossover in store contexts.
+- **h1 (48px / 600 / -0.003em)** — hero headlines. SF Pro Display. Tracking goes negative at this scale to tighten the optical kerning.
+- **h2 (40px / 600 / 0em)** — section headlines.
+- **h3 (32px / 600 / 0.004em)** — sub-section. Tracking goes slightly positive at the mid-display range.
+- **h4 (24px / 600 / 0.009em)** — card titles, inline headlines. Sourced from the global-nav search-field declaration.
+- **body-lg (17px / 400 / -0.022em)** — Apple's signature body size. The default for product copy and CTA labels. SF Pro Text. Sourced from the canonical `.button-super` declaration.
+- **body-md (14px / 400 / -0.016em)** — secondary body copy.
+- **body-sm (12px / 400 / -0.01em)** — captions, fine print, nav submenu headers. Sourced from `.globalnav-submenu-header`.
+- **label (12px / 400 / -0.01em)** — UI labels and the `.button-reduced` size. Same metrics as body-sm by design — Apple does not separate "label" from "small body" at this scale.
 
-### Semantic & Accent
-- **Selection/Focus Signal** (`#0071e3`): Shared focus and selected-state signal across marketing and commerce contexts.
-- **Error/Warning/Success**: No distinct semantic palette was consistently visible in the extracted surface set.
+Negative letter-spacing on body and h1 is the system's most distinctive metric. Do not normalize it to `0em` when porting — the optical density of SF Pro at 17px relies on `-0.022em` to read as Apple, not as Helvetica.
 
-### Gradient System
-- The extracted pages are overwhelmingly solid-surface driven. Visual richness comes from photography and finish rendering rather than persistent UI gradients.
+## Layout
 
-## 3. Typography Rules
+- **Spacing scale** in pixels: `xs=4`, `sm=9`, `md=16`, `lg=22`, `xl=31`. The values come directly from button padding declarations across the four button sizes (`.button-reduced`, default, `.button-elevated`, `.button-super`). The system is **vertically tighter than horizontally** (vertical 4/9/12/18 vs horizontal 11/16/22/31) — Apple's CTAs are wider than they are tall by design.
+- **Radius philosophy**: pill or nothing. The canonical button radius is `980px` (sourced from `--sk-button-border-radius`), which renders as a fully-rounded pill at any realistic size; the spec accepts this as `9999px`. Cards use a moderate `18px`, inputs a tighter `12px`. Apple does not use `border-radius: 0` outside of full-bleed photography; sharp corners are reserved for the image, not the chrome.
+- **Grid**: the `--sk-cssgrid-*` family of variables (column-gutter / row-gutter, inner / outer, large / default) drives a responsive 12-column grid with separately-tunable inner and outer gutters. Outer gutters compress at the page edge; inner gutters between cards stay constant. This is what gives Apple pages their "the page is breathing" quality.
+- **Globalnav** has its own coordinate system — `--r-globalnav-flyout-rate`, `--r-globalnav-color-hover`, `--r-globalnav-safe-area-inset-start/-end`, `--globalnav-collective-height`. Treat the nav as a separate sub-system with its own tokens; don't fold it into the body system.
 
-### Font Family
-- **Display Family:** `SF Pro Display`, fallbacks `SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif`
-- **Text Family:** `SF Pro Text`, fallbacks `SF Pro Icons, Helvetica Neue, Helvetica, Arial, sans-serif`
-- **Usage Split:** Display family handles hero/product headlines and merchandising headings; Text family handles navigation, controls, labels, and dense commerce copy.
-
-### Hierarchy
-| Role | Size | Weight | Line Height | Letter Spacing | Notes |
-|------|------|--------|-------------|----------------|-------|
-| Hero Display XL | 80px | 600 | 1.00-1.05 | -1.2px | Environment/store hero scale |
-| Hero Display L | 56px | 600 | 1.07 | -0.28px | Homepage hero moments |
-| Section Display | 48px | 500-600 | 1.08 | -0.144px | Major chapter headings |
-| Product Heading | 40px | 600 | 1.10 | normal | Product and campaign section titles |
-| Feature Display | 38px | 600 | 1.21 | 0.152px | Device and merchandising callouts |
-| Promo Display | 32px | 300-600 | 1.09-1.13 | 0.128px to 0.352px | Module-level sub-heroes |
-| Card/Product Title | 28px | 600 | 1.14 | 0.196px | Tile-level naming and key copy |
-| Utility Heading | 24px | 600 | 1.17 | 0.216px / -0.2px | Configurator and grouped content headers |
-| Link/Action Heading | 21px | 600 | 1.14-1.38 | 0.231px | Larger promotional links |
-| Subhead | 19px | 600 | 1.21 | 0.228px | Compact section intros |
-| Body Primary | 17px | 400 | 1.47 | -0.374px | Standard body and retail descriptions |
-| Body Emphasis | 17px | 600 | 1.24 | -0.374px | Emphasized labels and key values |
-| Control Label | 14px | 400-600 | 1.29-1.47 | -0.224px | Buttons, helper labels, compact nav text |
-| Micro UI | 12px | 400-600 | 1.00-1.33 | -0.12px | Fine print, micro labels |
-| Legal/Meta | 10px | 400 | 1.30-1.47 | -0.08px | Dense metadata and legal support text |
-
-### Principles
-- **Continuity across page types:** The same typographic DNA spans cinematic launches and product-purchase flows, preventing a brand split between marketing and commerce.
-- **Compression at scale:** Display tiers use tight leading and controlled tracking to feel machined and product-first.
-- **Readable density at retail depth:** SF Pro Text balances compactness with enough vertical rhythm for long product lists and option matrices.
-- **Measured weight ladder:** 600 is the dominant emphasis weight; 700 appears selectively; 300 is used sparingly for contrast in larger lines.
-
-### Note on Font Substitutes
-- Closest freely available substitutes: `Inter` for text-heavy implementation and `SF Pro Display-like` metrics approximated with `Inter Tight` for headings.
-- When substituting, increase line-height slightly (+0.02 to +0.06) on body sizes and reduce negative tracking intensity to preserve readability.
-
-## 4. Component Stylings
+## Components
 
 ### Buttons
-- **Primary Fill Action:** `#0071e3` background, `#ffffff` text, 8px radius, compact horizontal padding (commonly 8px 15px). Used for decisive purchase/progression actions.
-- **Dark Fill Action:** `#1d1d1f` background, `#ffffff` text, 8px radius. Used when light surfaces need a restrained high-contrast primary.
-- **Pill/Capsule Action Family:** large capsule actions at `18px`-`56px` radii and extreme pill links at `980px`. Establishes Apple’s soft but precise call-to-action silhouette.
-- **Utility Filter/Button Shells:** light shells (`#fafafc` or translucent white) with subtle gray borders (`#d2d2d7` / `#86868b`) for dense configuration contexts.
-- **Pressed Behavior:** active controls commonly reduce scale or shift fill slightly to indicate physical press confirmation.
 
-### Cards & Containers
-- **Editorial/Product Cards:** light cards on `#f5f5f7` or white fields with minimal framing and image-first composition.
-- **Dark Utility Cards:** graphite steps (`#272729` to `#2a2a2c`) used for overlays, media controls, and dark-context modules.
-- **Configurator Panels:** rounded containers (often 12px-18px) with clear but restrained border definition.
-- **Carousel/Spotlight Modules:** larger rounded shells (`28px`-`36px`) for featured content lanes.
+The single most important component. Pill-shaped, blue-fill primary; link-style secondary; no third style.
 
-### Inputs & Forms
-- **Retail Input Fields:** translucent or white backgrounds, dark text (`#1d1d1f`), border-led containment (`#86868b`).
-- **Selection Controls:** circular/toggle-like control geometry appears frequently in product selection interfaces.
-- **Density Strategy:** form fields remain visually quiet to keep device imagery and pricing hierarchy dominant.
+- **Primary CTA**: background `#0071e3`, text `#ffffff`, no border, radius `9999px` (the source declares `980px`). Hover `#0077ed`, active `#006edb`. Padding canonical at default size: `9px` vertical / `16px` horizontal. The disabled opacity is `0.42`, sourced from `--sk-link-disabled-opacity`.
+- **Size variants**: `.button-reduced` (12px text, 4/11 padding), default (17px text, 9/16 padding), `.button-elevated` (17px text, 12/22 padding, mobile-canonical), `.button-super` (17px text, 18/31 padding, hero-canonical). All four sizes share the pill radius — only padding and font-size scale.
+- **Secondary CTA**: rendered as a link, color `#0066cc`, no fill, no border. There is no "outline button" in Apple's vocabulary — when an action is secondary, it becomes a link with a chevron, not a bordered pill.
+- **Focus ring**: `--sk-focus-color: #0071e3`, offset `1px` from the button edge, with a 3px container offset. This is the only consistently-rendered focus state in the system.
+
+The component-properties extraction shows `padding: 0` and `color: inherit` as the most common values for the bare `<button>` element — this is Apple's CSS reset on raw buttons, not the resolved class-decorated state. The actionable values for porting are the `--sk-button-*` variables above, not the raw-button reset.
+
+### Cards
+
+Cards are not extracted as a class match in the parsed CSS, but the visual evidence is unambiguous: alabaster `#f5f5f7` background, `18px` radius, no border, optional shadow. The page is built from a vertical stack of cards, each one a product hero in miniature.
+
+### Inputs
+
+The global-nav search field (`#globalnav .globalnav-searchfield-input`) is the canonical input declaration: `24px` font, weight `600`, SF Pro Display, letter-spacing `0.009em`. This is unusual — Apple makes search a display-tier element, not a body-tier element. Form inputs in product flows use a smaller `17px` SF Pro Text variant; both share the `12px` radius captured in `preview_tokens.input_radius`.
+
+### Badges
+
+The `.badge` family is the second-most-extracted component in the CSS. Two color tracks: orange (`#ff791b` dark-theme, `#b64400` light-theme) for emphasis ("Just announced", "New"), and neutral (`#d2d2d7` dark, `#424245` light) for category labels. The `-no-scrim` and `-solid-scrim` variants control how the badge composites against background imagery. Always paired with hero photography, never with body text.
 
 ### Navigation
-- **Global Marketing Nav:** compact dark translucent bar with small-type links and restrained iconography.
-- **Store/Sub-shop Nav Layers:** additional utility bars, chips, and segmented controls for category and product narrowing.
-- **Link Hierarchy:** link blues remain the primary interactive signal while neutral text supports dense navigation sets.
 
-### Image Treatment
-- **Object-First Photography:** hardware and accessories are foregrounded on controlled solid surfaces.
-- **High-fidelity finish rendering:** reflective/material details are central to visual persuasion.
-- **Mixed framing:** full-bleed hero scenes coexist with rounded retail cards and tightly cropped merchandising thumbnails.
+Globalnav and localnav are governed by their own variable namespaces (`--r-globalnav-*`, `--r-localnav-*`) and have a documented "stuck" / scrolled state (`--localnav-background-stuck`, `--r-globalnav-background-opened`). Treat them as a separate sub-system: their flyout animation rate, safe-area inset handling, and collective-height calculations don't share tokens with the body system.
 
-### Other Distinctive Components
-- **Product Configurator Matrix:** option stacks and selectors combining chips, radio-style controls, and contextual pricing/summary blocks.
-- **Carousel Control Dots/Arrows:** circular control vocabulary in muted overlays for gallery progression.
-- **Environment Story Panels:** narrative chapters that blend editorial typography with cinematic product/environment visuals.
+## Implementation
 
-## 5. Layout Principles
+- **Stack**: Apple Storekit (SK Design System) — proprietary, not a public framework. SK ships as a CSS variable namespace (`--sk-*`) plus a class taxonomy (`.button-super`, `.button-elevated`, `.button-reduced`, `.badge`, `.theme-light`, `.theme-dark`).
+- **Token namespace**: Always preserve the `--sk-*` prefix when porting. Do not coerce to Tailwind defaults or shadcn tokens. The `--r-*` prefix is reserved for responsive / regional variants (`--r-sk-start`, `--r-sk-end`, `--r-globalnav-*`).
+- **Theme**: Two themes via class swap on a parent — `.theme-light` (default white surface, dark text) and `.theme-dark` (black surface, light text). Badge colors swap between themes; button colors do not.
+- **Internationalization**: Every typographic declaration carries a `:lang()` cascade for AR / JA / KO / TH / SC / HK / MO / TC. Porting to a smaller scope can drop these, but the SF Pro family list must remain a stack (not a single family) so font-fallback continues to work cross-platform.
+- **Self-hosted icon fonts**: `Apple Legacy Chevron` (weights 100–900) and `Apple Icons` (matched ligature set, EOT-only). These are the chevron and glyph icons in the legacy footer; they're loaded by all marketing pages but are deprecated in favor of inline SVG for new components.
+- **Variable to utility mapping**: there is no Tailwind here. Token consumption happens via `var(--sk-*)` referenced in component-class CSS, not via utility classes. When porting to a Tailwind-based environment, generate utilities from the variable names rather than the values, so future variable updates flow through.
+- **Component source**: not visible from the public CSS. The class names suggest a Storekit component library internal to Apple, presumably with a Sass build emitting the variable declarations and class rules captured here.
+- **Regenerate command**: not applicable — this is a captured snapshot, not a build.
 
-### Spacing System
-- Base unit is effectively `8px`, but the system supports dense micro-steps for precision alignment.
-- Frequently reused spacing values across pages: `2`, `4`, `6`, `7`, `8`, `9`, `10`, `12`, `14`, `17`, `20` px.
-- Universal rhythm constants visible across both marketing and retail flows: `8px` unit scaffolding with `14-20px` utility intervals for component padding and list spacing.
+## Do's and Don'ts
 
-### Grid & Container
-- **Showcase pages:** large central columns with broad horizontal breathing room and full-width color chapters.
-- **Commerce pages:** tighter multi-column product and control grids with frequent modular stacking.
-- **Container behavior:** constrained readable core with generous outer margins at desktop widths.
+**Do** preserve the `--sk-*` namespace verbatim. **Do** keep the negative letter-spacing on body-lg (`-0.022em`) — it's the optical signature. **Do** treat the pill radius (`9999px`) as load-bearing; it carries half the brand identity. **Do** keep the two-blue system (`#0071e3` for buttons / `#0066cc` for links) — they are siblings, not duplicates. **Do** use whitespace as the primary spacer — Apple compositions are 60% empty by design.
 
-### Whitespace Philosophy
-- **Scene pacing:** major visual chapters use broad top/bottom breathing room.
-- **Information compaction where needed:** retail pages deliberately compress spacing to expose more actionable information per viewport.
-- **Contrast-led separation:** section transitions rely more on surface changes than decorative separators.
+**Don't** coerce SF Pro to Inter or Helvetica when porting; the metrics are not interchangeable. **Don't** introduce a third button style (no outline buttons, no ghost buttons). **Don't** reduce the radius to `8px` or `12px` "for consistency" — Apple buttons must read as pills. **Don't** add green for success states; reuse the link blue. **Don't** apply `letter-spacing: normal` to body copy — it removes the brand fingerprint. **Don't** treat the badge orange as a general-purpose accent; it's reserved for emphasis labels on imagery.
 
-### Border Radius Scale
-- **5px:** tiny utility links/tags and minor small shells.
-- **8px-12px:** standard controls and compact fields.
-- **16px-18px:** cards, module frames, and commerce panels.
-- **28px-36px:** larger module and spotlight containers.
-- **56px / 100px / 980px:** capsules, large pills, and signature elongated CTA forms.
-- **50%:** circular media and selection controls.
+## Agent Implementation Contract
 
-## 6. Depth & Elevation
+**Primary goal.** Recreate Apple's marketing clarity: white canvas, SF Pro metrics, large product-led whitespace, pill blue CTAs, and restrained copy. The system should feel premium through absence, not decoration.
 
-| Level | Treatment | Use |
-|------|-----------|-----|
-| Level 0 | Flat neutral surfaces (`#ffffff`, `#f5f5f7`, `#000000`) | Main narrative and product stages |
-| Level 1 | Subtle border containment (`#d2d2d7`, `#86868b`) | Filters, input fields, utility cards |
-| Level 2 | Soft shadow (`rgba(0,0,0,0.08)` to `rgba(0,0,0,0.22)` where present) | Highlighted cards and elevated merchandise modules |
-| Level 3 | Dark-surface stepping (`#272729` -> `#2a2a2c`) | Overlays, media controls, dark utility clusters |
-| Accessibility | Blue focus signal (`#0071e3`) | Keyboard and selection emphasis |
+**Tailwind/shadcn conversion.** Map `--background` to `#ffffff`, `--foreground` to `#1d1d1f`, `--primary` to `#0071e3`, `--primary-foreground` to `#ffffff`, `--secondary` to `#f5f5f7` if needed, `--muted-foreground` to `#6e6e73`, `--border` to `#d2d2d7`, `--ring` to `#0071e3`, and `--radius` to `9999px` for buttons while keeping cards at softer large radii. Override shadcn buttons so primary hover uses `#0077ed` and active uses `#006edb`.
 
-Depth is intentionally restrained. Apple favors tonal contrast, surface stepping, and compositional hierarchy over heavy shadow stacks.
+**Responsive behavior.** Mobile should preserve centered product hierarchy, large type, and paired CTAs. Reduce hero size proportionally, but do not turn the layout into dense cards or left-heavy enterprise content.
 
-### Decorative Depth
-- Decorative depth is primarily created by photographic realism and material rendering, not synthetic UI effects.
-- Translucent overlays and glass-like utility bars provide mild atmospheric layering in navigation and controls.
+**Use.** SF Pro, pill buttons, blue link/CTA split, strong whitespace, product-first composition, and subtle neutral borders.
 
-## 7. Do's and Don'ts
+**Avoid.** Outline-button systems, third accent colors, dark app chrome unless the source surface is dark, generic Inter font, card-heavy grids, and decorative gradients.
 
-### Do
-- Use the neutral triad (`#000000`, `#f5f5f7`, `#ffffff`) as the structural foundation.
-- Reserve blue accents for genuine action and navigation semantics.
-- Keep typography tight and deliberate, especially at display scales.
-- Maintain the capsule/circle geometry language for controls and key actions.
-- Let product imagery carry visual drama; keep chrome understated.
-- Use border-led containment in dense retail contexts instead of heavy card ornamentation.
-- Preserve clear separation between showcase modules and transactional modules while keeping core tokens shared.
+**Known gaps for agents.** Product imagery and exact Apple asset composition are not captured. If imagery is unavailable, keep the layout sparse rather than inventing illustration.
 
-### Don't
-- Don’t introduce broad secondary accent palettes that compete with Apple blue.
-- Don’t overuse shadows, glow effects, or decorative gradients in core UI chrome.
-- Don’t mix unrelated font families or loosen tracking indiscriminately.
-- Don’t flatten all corners to a single radius; Apple uses purposeful radius tiers.
-- Don’t overload commerce modules with thick borders or loud visual effects.
-- Don’t remove neutral contrast cadence between dark and light chapters.
-- Don’t treat marketing and purchase flows as separate design systems.
-
-## 8. Responsive Behavior
-
-### Breakpoints
-| Name | Width | Key Changes |
-|------|-------|-------------|
-| Small Mobile | 374px and below | Tightened retail controls, single-column product stacks |
-| Mobile | 375px-640px | One-column modules, compact action rows, condensed selectors |
-| Tablet | 641px-833px | Expanded cards and mixed 1-2 column transitions |
-| Tablet Wide | 834px-1023px | More stable multi-column merchandising, larger text blocks |
-| Desktop | 1024px-1240px | Full retail layouts and product comparison structures |
-| Desktop Wide | 1241px-1440px | Marketing hero expansion and broader section spacing |
-| Large Desktop | 1441px+ | Maximum chapter breathing room and wide editorial composition |
-
-### Touch Targets
-- Primary and secondary actions are generally presented in tap-friendly pill/button geometries.
-- Circular media and selection controls align with minimum touchable intent in mobile contexts.
-- Dense commerce UI uses compact labels but maintains clear hit regions via surrounding shape padding.
-
-### Collapsing Strategy
-- Marketing hero typography scales down in discrete tiers while preserving hierarchy contrast.
-- Product and commerce grids collapse from multi-column to stacked cards with persistent selector visibility.
-- Utility navigation compresses into simpler link/control groupings while preserving key actions.
-- Option/configuration clusters become vertically sequenced to keep purchase flow linear on small screens.
-
-### Image Behavior
-- Product imagery preserves aspect and centrality through breakpoints.
-- Hero visuals remain dominant on mobile, with text repositioned around media priority.
-- Retail thumbnails stay legible via tighter crop logic and denser card stacking.
-- Image-led modules continue to anchor the rhythm as layout density increases.
-
-## 9. Agent Prompt Guide
-
-### Quick Color Reference
-- Primary action blue: **Apple Action Blue** (`#0071e3`)
-- Inline link blue: **Body Link Blue** (`#0066cc`)
-- Dark chapter canvas: **Absolute Black** (`#000000`)
-- Light chapter canvas: **Pale Apple Gray** (`#f5f5f7`)
-- Primary text on light: **Near-Black Ink** (`#1d1d1f`)
-- Secondary text: **Secondary Neutral Gray** (`#6e6e73`)
-- Retail border soft: **Soft Border Gray** (`#d2d2d7`)
-- Retail border strong: **Mid Border Gray** (`#86868b`)
-
-### Example Component Prompts
-- "Design an Apple-style product hero on a black canvas (`#000000`) with SF Pro Display semibold headline (48-56px), concise supporting copy, and two capsule CTAs using `#0071e3` and `#1d1d1f`."
-- "Create a commerce configuration panel on white (`#ffffff`) with 18px rounded cards, `#86868b` border fields, SF Pro Text 17px body copy, and compact option selectors."
-- "Build a merchandising card grid alternating `#f5f5f7` and white surfaces, with image-first cards, restrained shadows, and 14-17px SF Pro Text metadata."
-- "Generate a carousel control cluster using circular buttons (50% radius), muted gray overlays, and clear active feedback for gallery navigation."
-- "Compose a mixed marketing + retail page rhythm: dark showcase chapter -> light feature chapter -> dense product list module while keeping blue accents only for actions and links."
-
-### Iteration Guide
-1. Lock the neutral foundation first (`#000000`, `#f5f5f7`, `#ffffff`) before tuning accents.
-2. Keep blue accents scarce and purposeful; if everything is blue, hierarchy collapses.
-3. Tune typography in this order: display scale, body readability, then micro labels.
-4. Match radius by component class (field, card, capsule, circle) rather than one-size-fits-all rounding.
-5. Increase density gradually when moving from showcase sections to commerce sections.
-6. Validate that product imagery remains the strongest visual layer after each revision.
-
-### Known Gaps
-- Distinct semantic status colors (error/warning/success) were not consistently visible in the extracted page set.
-- Some interaction micro-states vary by module and are not represented as universal system tokens.
-- A few retail modules expose context-specific typography overrides that do not appear across all five pages.
+---
+<!-- migrated from apps/design/src/data/designs/apple/DESIGN.md -->

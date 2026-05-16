@@ -1,128 +1,88 @@
-# Design System Inspired by Kraken
+# Kraken
 
-> Category: Fintech & Crypto
-> Crypto trading. Purple-accented dark UI, data-dense dashboards.
+> Category: Fintech
+>
+> Own the power of your money with Kraken.
+
+## Palette
+
+- **primary:** `#7132f5`
+- **primary-foreground:** `#ffffff`
+- **secondary:** `#5741d8`
+- **secondary-foreground:** `#101114`
+- **tertiary:** `#7132f5`
+- **neutral:** `#dedee5`
+- **background:** `#ffffff`
+- **foreground:** `#101114`
+- **surface:** `#ffffff`
+- **surface-foreground:** `#101114`
+- **card:** `#ffffff`
+- **card-foreground:** `#101114`
+- **popover:** `#ffffff`
+- **popover-foreground:** `#101114`
+- **muted-foreground:** `#dedee5`
+- **accent:** `#7132f5`
+- **accent-foreground:** `#ffffff`
+- **destructive:** `#5741d8`
 
 ## 1. Visual Theme & Atmosphere
 
-Kraken's website is a clean, trustworthy crypto exchange that uses purple as its commanding brand color. The design operates on white backgrounds with Kraken Purple (`#7132f5`, `#5741d8`, `#5b1ecf`) creating a distinctive, professional crypto identity. The proprietary Kraken-Brand font handles display headings with bold (700) weight and negative tracking, while Kraken-Product (with IBM Plex Sans fallback) serves as the UI workhorse.
-
-**Key Characteristics:**
-- Kraken Purple (`#7132f5`) as primary brand with darker variants (`#5741d8`, `#5b1ecf`)
-- Kraken-Brand (display) + Kraken-Product (UI) dual font system
-- Near-black (`#101114`) text with cool blue-gray neutral scale
-- 12px radius buttons (rounded but not pill)
-- Subtle shadows (`rgba(0,0,0,0.03) 0px 4px 24px`) — whisper-level
-- Green accent (`#149e61`) for positive/success states
+Kraken reads as a **agent-ready** system. Own the power of your money with Kraken. The visual language is anchored by the primary CTA color `#7132f5`. Surfaces sit on `#ffffff` with text in `#101114`. Depth is communicated through a layered shadow ladder rather than aggressive contrast.
 
 ## 2. Color Palette & Roles
 
-### Primary
-- **Kraken Purple** (`#7132f5`): Primary CTA, brand accent, links
-- **Purple Dark** (`#5741d8`): Button borders, outlined variants
-- **Purple Deep** (`#5b1ecf`): Deepest purple
-- **Purple Subtle** (`rgba(133,91,251,0.16)`): Purple at 16% — subtle button backgrounds
-- **Near Black** (`#101114`): Primary text
-
-### Neutral
-- **Cool Gray** (`#686b82`): Primary neutral, borders at 24% opacity
-- **Silver Blue** (`#9497a9`): Secondary text, muted elements
-- **White** (`#ffffff`): Primary surface
-- **Border Gray** (`#dedee5`): Divider borders
-
-### Semantic
-- **Green** (`#149e61`): Success/positive at 16% opacity for badges
-- **Green Dark** (`#026b3f`): Badge text
+Primary actions use `#7132f5`. secondary surfaces use `#5741d8`. destructive uses `#5741d8` (never reuse the accent for errors).
 
 ## 3. Typography Rules
 
-### Font Families
-- **Display**: `Kraken-Brand`, fallbacks: `IBM Plex Sans, Helvetica, Arial`
-- **UI / Body**: `Kraken-Product`, fallbacks: `Helvetica Neue, Helvetica, Arial`
+The primary face (`Inter`) carries UI text, labels, and headings. Mono (`ui-monospace`) marks code and technical labels. Display sits at 48px/1.1, body at 16px/1.5.
 
-### Hierarchy
+## 4. Components
 
-| Role | Font | Size | Weight | Line Height | Letter Spacing |
-|------|------|------|--------|-------------|----------------|
-| Display Hero | Kraken-Brand | 48px | 700 | 1.17 | -1px |
-| Section Heading | Kraken-Brand | 36px | 700 | 1.22 | -0.5px |
-| Sub-heading | Kraken-Brand | 28px | 700 | 1.29 | -0.5px |
-| Feature Title | Kraken-Product | 22px | 600 | 1.20 | normal |
-| Body | Kraken-Product | 16px | 400 | 1.38 | normal |
-| Body Medium | Kraken-Product | 16px | 500 | 1.38 | normal |
-| Button | Kraken-Product | 16px | 500–600 | 1.38 | normal |
-| Caption | Kraken-Product | 14px | 400–700 | 1.43–1.71 | normal |
-| Small | Kraken-Product | 12px | 400–500 | 1.33 | normal |
-| Micro | Kraken-Product | 7px | 500 | 1.00 | uppercase |
-
-## 4. Component Stylings
-
-### Buttons
-
-**Primary Purple**
-- Background: `#7132f5`
-- Text: `#ffffff`
-- Padding: 13px 16px
-- Radius: 12px
-
-**Purple Outlined**
-- Background: `#ffffff`
-- Text: `#5741d8`
-- Border: `1px solid #5741d8`
-- Radius: 12px
-
-**Purple Subtle**
-- Background: `rgba(133,91,251,0.16)`
-- Text: `#7132f5`
-- Padding: 8px
-- Radius: 12px
-
-**White Button**
-- Background: `#ffffff`
-- Text: `#101114`
-- Radius: 10px
-- Shadow: `rgba(0,0,0,0.03) 0px 4px 24px`
-
-**Secondary Gray**
-- Background: `rgba(148,151,169,0.08)`
-- Text: `#101114`
-- Radius: 12px
-
-### Badges
-- Success: `rgba(20,158,97,0.16)` bg, `#026b3f` text, 6px radius
-- Neutral: `rgba(104,107,130,0.12)` bg, `#484b5e` text, 8px radius
+Primary buttons fill solid (`var(--background-color-ds-button-brand-high,#7132f5)`) with `12px` radius. Secondary buttons render transparent on surface with a hairline border. Ghost buttons hold text-only on surface for tertiary actions. Cards are flat surfaces unless elevated for hover; inputs ride on the input slot with a focus ring tied to the primary color.
 
 ## 5. Layout Principles
 
-### Spacing: 1px, 2px, 3px, 4px, 5px, 6px, 8px, 10px, 12px, 13px, 15px, 16px, 20px, 24px, 25px
-### Border Radius: 3px, 6px, 8px, 10px, 12px, 16px, 9999px, 50%
+section padding uses the `8px` step. Spacing follows the extracted scale; mobile collapses by halving section padding and stacking grid columns.
 
 ## 6. Depth & Elevation
-- Subtle: `rgba(0,0,0,0.03) 0px 4px 24px`
-- Micro: `rgba(16,24,40,0.04) 0px 1px 4px`
+
+The elevation ladder spans flat, raised, overlay — flat surfaces dominate; raise only for floating UI.
 
 ## 7. Do's and Don'ts
 
-### Do
-- Use Kraken Purple (#7132f5) for CTAs and links
-- Apply 12px radius on all buttons
-- Use Kraken-Brand for headings, Kraken-Product for body
-
-### Don't
-- Don't use pill buttons — 12px is the max radius for buttons
-- Don't use other purples outside the defined scale
+**Do** use the primary slot (`#7132f5`) for the dominant CTA on every surface. **Don't** reuse the accent (#7132f5) for destructive states — that role belongs to `#5741d8`. **Do** hold the type scale tight; **don't** invent intermediate sizes outside the extracted scale.
 
 ## 8. Responsive Behavior
-Breakpoints: 375px, 425px, 640px, 768px, 1024px, 1280px, 1536px
 
-## 9. Agent Prompt Guide
+Spacing collapses by halving section padding at the medium breakpoint. Type scale clamps display headings to ~75% of desktop size on mobile. Container width consumes the viewport with a 1.5rem inset. Cards stack vertically; horizontal grids fall to single column.
+
+## 9. Accessibility & Interaction
+
+WCAG AA contrast across all text + background pairings. Focus rings use the brand ring slot at 2-3px outline. Tap targets minimum 44x44px. `prefers-reduced-motion` disables non-essential transitions. Keyboard navigation traverses all interactive surfaces in a logical order.
+
+## 10. Agent Prompt Guide
 
 ### Quick Color Reference
-- Brand: Kraken Purple (`#7132f5`)
-- Dark variant: `#5741d8`
-- Text: Near Black (`#101114`)
-- Secondary text: `#9497a9`
-- Background: White (`#ffffff`)
 
-### Example Component Prompts
-- "Create hero: white background. Kraken-Brand 48px weight 700, letter-spacing -1px. Purple CTA (#7132f5, 12px radius, 13px 16px padding)."
+- Primary CTA: `#7132f5`
+- Surface canvas: `#ffffff`
+- Foreground / ink: `#101114`
+
+### Example Component Prompt
+
+Generate a hero with Kraken's layout. Use `#ffffff` as the canvas, Sans for headlines, and a primary CTA with `#7132f5` background and `12px` radius.
+
+### Iteration Guide
+
+1. Start from the extracted tokens — don't invent.
+2. Apply component recipes exactly before introducing variants.
+3. Match the brand's spacing rhythm; avoid arbitrary stops.
+4. Keep type weights tight — display, heading, body only.
+
+## 11. Implementation
+
+Stack: Next.js 16 + Tailwind v4 + shadcn/ui (or equivalent). Tailwind config maps each `colors.*` slot to a CSS variable mounted on `:root`. Components consume `var(--primary)` etc. directly via shadcn naming. Build pipeline: tokens.json → globals.css → component library.
+
+---
+<!-- migrated from apps/design/src/data/designs/kraken/DESIGN.md -->

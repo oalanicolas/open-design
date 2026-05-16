@@ -1,7 +1,31 @@
-# Design System Inspired by Framer
+# Framer
 
-> Category: Design & Creative
-> Website builder. Bold black and blue, motion-first, design-forward.
+> Category: Design System
+>
+> Build a free website with Framer—enjoy full design freedom, powerful CMS, built-in SEO, and real-time collaboration.
+
+## Palette
+
+- **primary:** `#0099ff`
+- **secondary:** `#0000ee`
+- **tertiary:** `#0099ff`
+- **neutral:** `#a6a6a6`
+- **surface:** `#ffffff`
+- **text:** `#000000`
+- **text-muted:** `#a6a6a6`
+- **border:** `#e5e5e5`
+- **accent:** `#0099ff`
+- **success:** `#0099ff`
+- **error:** `#0000ee`
+- **pure-black:** `#000000`
+- **pure-white:** `#ffffff`
+- **framer-blue:** `#0099ff`
+- **muted-silver:** `#a6a6a6`
+- **near-black:** `#090909`
+- **void-black:** `#000000`
+- **default-link-blue:** `#0000ee`
+
+# Design System Inspired by Framer
 
 ## 1. Visual Theme & Atmosphere
 
@@ -247,3 +271,6 @@ When refining existing screens generated with this design system:
 3. Check that Framer Blue appears ONLY on interactive elements — never as decorative background or text color for non-links
 4. Ensure all buttons are pill-shaped — any squared corner immediately breaks the Framer aesthetic
 5. Test frosted glass surfaces by checking they have exactly `rgba(255, 255, 255, 0.1)` — too opaque looks like a bug, too transparent disappears
+
+---
+<!-- migrated from apps/design/src/data/designs/framer/DESIGN.md -->

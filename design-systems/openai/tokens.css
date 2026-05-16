@@ -1,133 +1,188 @@
-/* ─────────────────────────────────────────────────────────────────────────
- * design-systems/openai/tokens.css
- *
- * Structured token bindings for the "OpenAI" brand — calm, near-monochrome
- * system anchored in deep teal-black with editorial serif display.
- *
- * Brand identity in three sentences:
- *   1. True white canvas (#ffffff) against deep teal-black ink (#0d0d0d)
- *      with a subtle cool undertone; chromatic neutrality that puts model
- *      output front and center rather than the chrome around it.
- *   2. Söhne / Inter at restrained weights (400/500/600 — never 700+)
- *      paired with Signifier serif for editorial display moments only;
- *      generous line-height (1.55–1.65) and near-zero tracking.
- *   3. Single brand color: OpenAI Teal (#10a37f) — the lone accent in an
- *      otherwise neutral system; hairline borders (#e5e5e5) used sparingly;
- *      whitespace as the primary section divider.
- *
- * Schema decisions:
- *   - --bg: #ffffff; --surface: #f5f5f5 (pearl — card surface).
- *   - --surface-warm: #fafafa (mist — section break bg, footer).
- *   - --fg: #0d0d0d (ink black); --fg-2: #1a1a1a (soft black).
- *   - --muted: #6e6e6e (slate — secondary text, captions).
- *   - --accent: #10a37f (OpenAI Teal); --accent-hover: #0a7a5e.
- *   - --font-display: Signifier (serif — editorial hero moments only).
- *   - --font-body: Söhne / Inter (sans — all UI and body text).
- *   - --tracking-display: -0.02em (display 56px per DESIGN.md).
- *   - --leading-tight: 1.08 (Signifier display hero rhythm).
- *   - h2 (28px sans) → 1.20; h3 (20px) → 1.30 per DESIGN.md.
- *   - --radius-md: 16px (cards); --radius-sm: 12px (buttons, inputs).
- * ─────────────────────────────────────────────────────────────────── */
+/**
+ * openai — Design Tokens
+ * Auto-generated from apps/design/src/data/designs/openai/DESIGN.md
+ * Source of truth: upstream YAML frontmatter. Do not edit by hand.
+ * Regenerate via `node scripts/migrate-from-apps-design.mjs --apply`.
+ */
 
 :root {
-  /* ─── Surface ──────────────────────────────────────────────────── */
-  --bg:           #ffffff;
-  --surface:      #f5f5f5;             /* pearl — card surface, elevated panel */
-  --surface-warm: #fafafa;             /* mist — section break, footer */
+  /* Colors */
+  --color-primary: #000000;
+  --color-secondary: #ffffff;
+  --color-secondary-foreground: #000000;
+  --color-tertiary: #f1f1f1;
+  --color-neutral: #e5e7eb;
+  --color-background: #ffffff;
+  --color-foreground: #000000;
+  --color-surface: #ffffff;
+  --color-surface-foreground: #000000;
+  --color-card: #ffffff;
+  --color-card-foreground: #000000;
+  --color-popover: #ffffff;
+  --color-popover-foreground: #000000;
+  --color-muted-foreground: #4a5565;
+  --color-accent: #000000;
+  --color-destructive: #e40014;
+  --color-border: #e5e7eb;
+  --color-input: #ffffff;
+  --color-ring: #000000;
+  --color-success: #008138;
+  --color-info: #000000;
+  --color-chart-1: #000000;
+  --color-chart-2: #000000;
+  --color-chart-3: #f1f1f1;
+  --color-chart-4: #e5e7eb;
+  --color-chart-5: #e5e7eb;
+  --color-surface-container-low: #ffffff;
+  --color-surface-container: #ffffff;
+  --color-surface-container-high: #e5e7eb;
+  --color-surface-container-highest: #e5e7eb;
+  --color-surface-bright: #000000;
+  --color-surface-dim: #e5e7eb;
+  --color-surface-inverse: #000000;
+  --color-surface-inverse-foreground: #ffffff;
+  --color-primary-deep: #000000;
+  --color-primary-soft: #000000;
+  --color-paper: #ffffff;
+  --color-paper-deep: #e5e7eb;
+  --color-ink: #000000;
+  --color-ink-soft: #000000;
+  --color-ink-muted: #4a5565;
+  --color-gray-50: #f9fafb;
+  --color-gray-100: #f1f1f1;
+  --color-gray-200: #e5e7eb;
+  --color-gray-300: #d1d5dc;
+  --color-gray-400: #99a1af;
+  --color-gray-600: #4a5565;
+  --color-gray-700: #364153;
+  --color-gray-800: #1e2939;
+  --color-gray-950: #030712;
+  --color-blue-200: #bedbff;
+  --color-blue-500: #3080ff;
+  --color-blue-900: #1c398e;
+  --color-sky-500: #00a5ef;
+  --color-orange-500: #fe6e00;
+  --color-orange-200: #ffd7a8;
+  --color-yellow-500: #edb200;
+  --color-lime-500: #80cd00;
+  --color-purple-500: #ac4bff;
+  --color-pink-100: #f3e8ff;
 
-  /* ─── Foreground ───────────────────────────────────────────────── */
-  --fg:   #0d0d0d;                     /* ink black — primary text, brand mark */
-  --fg-2: #1a1a1a;                     /* soft black — alternative headings */
-  --muted: #6e6e6e;                    /* slate — secondary text, captions */
-  --meta:  #9b9b9b;                    /* ash — tertiary, placeholder */
+  /* Dark colors */
+  --color-dark-background: #000;
 
-  /* ─── Border ───────────────────────────────────────────────────── */
-  --border:      #e5e5e5;             /* hairline — standard separator */
-  --border-soft: #ededed;             /* card outline on white surface */
+  /* Fonts */
+  --font-display: 'LF Serif', Georgia, serif;
+  --font-body: 'LF Serif', Georgia, serif;
+  --font-eyebrow: 'OpenAI Sans', Arial, sans-serif;
+  --font-mono: SF Mono, Consolas, Liberation Mono, ui-monospace, monospace;
+  --font-sans: 'OpenAI Sans', Arial, sans-serif;
+  --font-serif: 'LF Serif', Georgia, serif;
 
-  /* ─── Accent ───────────────────────────────────────────────────── */
-  --accent:        #10a37f;           /* OpenAI Teal — links, highlight, CTA */
-  --accent-on:     #ffffff;
-  --accent-hover:  #0a7a5e;           /* teal deep — hover/pressed */
-  --accent-active: color-mix(in oklab, var(--accent), black 14%);
+  /* Typography */
+  --type-h1-fontfamily: OpenAI Sans, sans-serif;
+  --type-h1-fontsize: 4rem;
+  --type-h1-fontweight: 500;
+  --type-h1-lineheight: 4rem;
+  --type-h1-letterspacing: -0.03em;
+  --type-h2-fontfamily: OpenAI Sans, sans-serif;
+  --type-h2-fontsize: 3rem;
+  --type-h2-fontweight: 500;
+  --type-h2-lineheight: 3.48rem;
+  --type-h2-letterspacing: -0.03em;
+  --type-h3-fontfamily: OpenAI Sans, sans-serif;
+  --type-h3-fontsize: 1.875rem;
+  --type-h3-fontweight: 500;
+  --type-h3-lineheight: 2.475rem;
+  --type-h3-letterspacing: -0.01em;
+  --type-h4-fontfamily: OpenAI Sans, sans-serif;
+  --type-h4-fontsize: 1.375rem;
+  --type-h4-fontweight: 500;
+  --type-h4-lineheight: 1.7325rem;
+  --type-h4-letterspacing: -0.01em;
+  --type-body-lg-fontfamily: OpenAI Sans, sans-serif;
+  --type-body-lg-fontsize: 1.0625rem;
+  --type-body-lg-fontweight: 400;
+  --type-body-lg-lineheight: 1.74994rem;
+  --type-body-lg-letterspacing: -0.01em;
+  --type-body-md-fontfamily: OpenAI Sans, sans-serif;
+  --type-body-md-fontsize: 1rem;
+  --type-body-md-fontweight: 400;
+  --type-body-md-lineheight: 1.5rem;
+  --type-body-md-letterspacing: 0em;
+  --type-body-sm-fontfamily: OpenAI Sans, sans-serif;
+  --type-body-sm-fontsize: 0.875rem;
+  --type-body-sm-fontweight: 400;
+  --type-body-sm-lineheight: 1.435rem;
+  --type-body-sm-letterspacing: -0.01em;
+  --type-label-fontfamily: OpenAI Sans, sans-serif;
+  --type-label-fontsize: 0.875rem;
+  --type-label-fontweight: 500;
+  --type-label-lineheight: 0.875rem;
+  --type-label-letterspacing: 0em;
+  --type-caption-fontfamily: OpenAI Sans, sans-serif;
+  --type-caption-fontsize: 0.875rem;
+  --type-caption-fontweight: 400;
+  --type-caption-lineheight: 1.435rem;
+  --type-caption-letterspacing: 0em;
+  --type-mono-fontfamily: SF Mono, Consolas, Liberation Mono, ui-monospace, monospace;
+  --type-mono-fontsize: 0.875rem;
+  --type-mono-fontweight: 400;
+  --type-mono-lineheight: 1.435rem;
+  --type-mono-letterspacing: 0em;
+  --type-serif-fontfamily: LF Serif, serif;
+  --type-serif-fontsize: 1.0625rem;
+  --type-serif-fontweight: 400;
+  --type-serif-lineheight: 1.74994rem;
+  --type-serif-letterspacing: -0.01em;
 
-  /* ─── Semantic ─────────────────────────────────────────────────── */
-  --success: #10a37f;                 /* teal — success path */
-  --warn:    #f5a623;                 /* amber — advisory */
-  --danger:  #ef4146;                 /* error — validation, destructive */
+  /* Spacing */
+  --space-4: 1em;
+  --space-5: 1.25em;
+  --space-6: 1.5rem;
+  --space-7: 28px;
+  --space-8: 2em;
+  --space-xs: 1px;
+  --space-sm: 2px;
+  --space-md: 10px;
+  --space-lg: 1em;
+  --space-xl: 1.14286em;
+  --space-2xl: 1.25em;
+  --space-3xl: 1.5rem;
+  --space-4xl: 1.6em;
+  --space-0-5: 2px;
+  --space-2-5: 10px;
 
-  /* ─── Typography ───────────────────────────────────────────────── */
-  /* --font-display binds to Signifier — editorial serif for display only.
-     --font-body binds to Söhne/Inter — all UI and reading text. */
-  --font-display: "Signifier", "Source Serif Pro", Georgia, ui-serif, serif;
-  --font-body:    "Söhne", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-mono:    "Söhne Mono", ui-monospace, "JetBrains Mono", Menlo, Consolas, monospace;
+  /* Radius */
+  --radius-none: 0px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 16px;
+  --radius-xl: 32px;
+  --radius-full: 9999px;
+  --radius-button: 9999px;
+  --radius-input: 0;
 
-  /* Type scale — DESIGN.md §Typography Hierarchy.
-   * Signifier at 56px display; Söhne from 40px H1 down to 12px label.
-   * Schema spine maps the key stops. */
-  --text-xs:   12px;                  /* label — eyebrow, uppercase nav */
-  --text-sm:   13px;                  /* caption — metadata, badges */
-  --text-base: 16px;                  /* body — standard reading */
-  --text-lg:   18px;                  /* body large — lede paragraphs */
-  --text-xl:   20px;                  /* h3 — sub-section */
-  --text-2xl:  28px;                  /* h2 — section heading */
-  --text-3xl:  40px;                  /* h1 — page heading */
-  --text-4xl:  56px;                  /* display — Signifier editorial hero */
+  /* Shadows */
+  --shadow-crt-text-shadow-base: 0 0 .2em currentColor, 1px 1px #ff00ff59, -1px -1px #00ffff4d;
+  --shadow-crt-text-shadow-glitch: 0 0 .2em currentColor, 1px 5px #ff00ff59, -1px -5px #00ffff4d;
+  --shadow-crt-text-shadow-glitch-strong: 0 0 .35em currentColor, 2px 7px #f0f6, -2px -7px #00ffff59;
+  --shadow-crt-text-shadow-glitch-splay: 0 0 .2em currentColor, 3px 2px #ff00ff4d, -3px -2px #00ffff40;
+  --shadow-crt-green-inset-box: inset 0px 0px 2px 1px #373737;
+  --shadow-crt-form-text: 0 0 .2em #0000004d, 1px 1px #ff00ff59, -1px -1px #00ffff4d;
+  --shadow-drop-shadow-sm: 0 1px 2px #00000026;
 
-  /* Leading + tracking.
-   * --leading-tight=1.08: Signifier display compression.
-   * h2 (Söhne 28px) → 1.20; h3 (20px) → 1.30 per DESIGN.md.
-   * --tracking-display: -0.02em (display size negative tracking). */
-  --leading-body:     1.65;
-  --leading-tight:    1.08;
-  --tracking-display: -0.02em;
+  /* Shadows inset */
+  --shadow-inset-hairline: var(--crt-green-inset-box-shadow);
+  --shadow-inset-ring: inset 0 0 2px 2px #373737;
+  --shadow-inset-well: inset 0px 0px 2px 1px #373737;
+  --shadow-inset-etched: inset 0 0 2px #00000008;
 
-  /* ─── Spacing ──────────────────────────────────────────────────── */
-  /* 4px base grid; schema spine: --space-N = N×4 px.
-     OpenAI's DESIGN.md §5 scale (4 8 12 16 24 32 48 64 96 128) maps
-     naturally onto the spine — 64px lives in --space-16 (brand ext). */
-  --space-1:  4px;
-  --space-2:  8px;
-  --space-3:  12px;
-  --space-4:  16px;
-  --space-5:  20px;
-  --space-6:  24px;
-  --space-8:  32px;
-  --space-12: 48px;
+  /* Motion */
+  --motion-duration-slower: 1000ms;
+  --motion-ease-decelerate-mid: cubic-bezier(.17,.17,.3,1);
+  --motion-ease-easy-ease: cubic-bezier(0,0,1,1);
 
-  /* Brand extension — 64px gap used between major page sections. */
-  --space-16: 64px;
-
-  /* Section rhythm — generous whitespace is the primary divider. */
-  --section-y-desktop: 96px;
-  --section-y-tablet:  64px;
-  --section-y-phone:   48px;
-
-  /* ─── Radius ───────────────────────────────────────────────────── */
-  /* Uniformly soft: 12px buttons/inputs; 16px cards; 9999px chips/pills. */
-  --radius-sm:   12px;
-  --radius-md:   16px;
-  --radius-lg:   16px;
-  --radius-pill: 9999px;
-
-  /* ─── Elevation ────────────────────────────────────────────────── */
-  /* No shadow by default; hover reveals a whisper lift. */
-  --elev-flat:   none;
-  --elev-ring:   0 0 0 1px var(--border);
-  --elev-raised: 0 4px 16px rgba(13, 13, 13, 0.06);
-
-  /* ─── Focus ────────────────────────────────────────────────────── */
-  --focus-ring: 0 0 0 3px rgba(16, 163, 127, 0.12);
-
-  /* ─── Motion ───────────────────────────────────────────────────── */
-  --motion-fast:   150ms;
-  --motion-base:   220ms;
-  --ease-standard: cubic-bezier(0.16, 1, 0.3, 1);
-
-  /* ─── Layout ───────────────────────────────────────────────────── */
-  --container-max:            1200px;
-  --container-gutter-desktop: 48px;
-  --container-gutter-tablet:  24px;
-  --container-gutter-phone:   24px;
+  /* Elevation */
+  --elev-flat: inset 0 0 2px 2px #373737;
 }

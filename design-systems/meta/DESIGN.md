@@ -1,7 +1,31 @@
-# Design System Inspired by Meta (Store)
+# Meta (Store)
 
-> Category: E-Commerce & Retail
-> Tech retail store. Photography-first, binary light/dark surfaces, Meta Blue CTAs.
+> Category: Social
+>
+> Social technology company spanning connection, VR, AR, AI, and the future of human communication.
+
+## Palette
+
+- **primary:** `#0064e0`
+- **secondary:** `#1c2b33`
+- **tertiary:** `#0064e0`
+- **neutral:** `#dee3e9`
+- **surface:** `#ffffff`
+- **text:** `#0064e0`
+- **text-muted:** `#dee3e9`
+- **border:** `#f1f4f7`
+- **accent:** `#0064e0`
+- **success:** `#31a24c`
+- **error:** `#d6311f`
+- **meta-blue:** `#0064e0`
+- **meta-blue-hover:** `#0143b5`
+- **meta-blue-pressed:** `#004bb9`
+- **meta-blue-light:** `#47a5fa`
+- **facebook-blue:** `#1877f2`
+- **ray-ban-red:** `#d6311f`
+- **oculus-purple:** `#a121ce`
+
+# Design System Inspired by Meta (Store)
 
 ## 1. Visual Theme & Atmosphere
 
@@ -367,3 +391,6 @@ When refining existing screens generated with this design system:
 4. Describe the desired "feel" alongside specific measurements — "generous whitespace like a gallery" means 64-80px section padding
 5. For dark sections, specify which product context (Quest dark `#181A1B`, pure black `#000000`, or standard dark `#1C1E21`)
 6. Always specify the Optimistic VF weight explicitly (300, 400, 500, or 700) — each creates a dramatically different feel
+
+---
+<!-- migrated from apps/design/src/data/designs/meta/DESIGN.md -->

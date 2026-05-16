@@ -1,0 +1,77 @@
+/**
+ * mastercard — Design Tokens
+ * Auto-generated from apps/design/src/data/designs/mastercard/DESIGN.md
+ * Source of truth: upstream YAML frontmatter. Do not edit by hand.
+ * Regenerate via `node scripts/migrate-from-apps-design.mjs --apply`.
+ */
+
+:root {
+  /* Colors */
+  --color-primary: #141413;
+  --color-secondary: #f37338;
+  --color-tertiary: #cf4500;
+  --color-neutral: #f3f0ee;
+  --color-surface: #ffffff;
+  --color-text: #141413;
+  --color-text-muted: #f3f0ee;
+  --color-border: #f3f0ee;
+  --color-accent: #cf4500;
+  --color-success: #cf4500;
+  --color-error: #cf4500;
+  --color-mastercard-red: #eb001b;
+  --color-mastercard-yellow: #f79e1b;
+  --color-ink-black: #141413;
+  --color-signal-orange: #cf4500;
+  --color-light-signal-orange: #f37338;
+  --color-clay-brown: #9a3a0a;
+  --color-canvas-cream: #f3f0ee;
+  --color-lifted-cream: #fcfbfa;
+  --color-white: #ffffff;
+  --color-soft-bone: #f4f4f4;
+
+  /* Typography */
+  --type-h1-fontfamily: MarkForMC;
+  --type-h1-fontsize: 48px;
+  --type-h1-fontweight: 600;
+  --type-h1-lineheight: 1.1;
+  --type-h1-letterspacing: -0.04em;
+  --type-h2-fontfamily: MarkForMC;
+  --type-h2-fontsize: 36px;
+  --type-h2-fontweight: 600;
+  --type-h2-lineheight: 1.15;
+  --type-h2-letterspacing: -0.03em;
+  --type-h3-fontfamily: MarkForMC;
+  --type-h3-fontsize: 24px;
+  --type-h3-fontweight: 600;
+  --type-h3-lineheight: 1.25;
+  --type-h3-letterspacing: -0.02em;
+  --type-body-fontfamily: MarkForMC;
+  --type-body-fontsize: 16px;
+  --type-body-fontweight: 400;
+  --type-body-lineheight: 1.5;
+  --type-body-letterspacing: 0em;
+  --type-label-fontfamily: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --type-label-fontsize: 12px;
+  --type-label-fontweight: 600;
+  --type-label-lineheight: 1.25;
+  --type-label-letterspacing: 0.08em;
+  --type-mono-fontfamily: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --type-mono-fontsize: 13px;
+  --type-mono-fontweight: 500;
+  --type-mono-lineheight: 1.45;
+  --type-mono-letterspacing: 0em;
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+
+  /* Radius */
+  --radius-none: 0px;
+  --radius-sm: 10px;
+  --radius-md: 20px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+}

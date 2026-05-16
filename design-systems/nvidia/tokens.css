@@ -1,0 +1,77 @@
+/**
+ * nvidia — Design Tokens
+ * Auto-generated from apps/design/src/data/designs/nvidia/DESIGN.md
+ * Source of truth: upstream YAML frontmatter. Do not edit by hand.
+ * Regenerate via `node scripts/migrate-from-apps-design.mjs --apply`.
+ */
+
+:root {
+  /* Colors */
+  --color-primary: #76b900;
+  --color-secondary: #3860be;
+  --color-tertiary: #76b900;
+  --color-neutral: #a7a7a7;
+  --color-surface: #ffffff;
+  --color-text: #000000;
+  --color-text-muted: #a7a7a7;
+  --color-border: #e5e5e5;
+  --color-accent: #76b900;
+  --color-success: #76b900;
+  --color-error: #df6500;
+  --color-nvidia-green: #76b900;
+  --color-true-black: #000000;
+  --color-pure-white: #ffffff;
+  --color-nvidia-green-light: #bff230;
+  --color-orange-400: #df6500;
+  --color-yellow-300: #ef9100;
+  --color-yellow-050: #feeeb2;
+  --color-red-500: #e52020;
+  --color-red-800: #650b0b;
+  --color-green-500: #3f8500;
+
+  /* Typography */
+  --type-h1-fontfamily: NVIDIA-EMEA;
+  --type-h1-fontsize: 48px;
+  --type-h1-fontweight: 600;
+  --type-h1-lineheight: 1.1;
+  --type-h1-letterspacing: -0.04em;
+  --type-h2-fontfamily: NVIDIA-EMEA;
+  --type-h2-fontsize: 36px;
+  --type-h2-fontweight: 600;
+  --type-h2-lineheight: 1.15;
+  --type-h2-letterspacing: -0.03em;
+  --type-h3-fontfamily: NVIDIA-EMEA;
+  --type-h3-fontsize: 24px;
+  --type-h3-fontweight: 600;
+  --type-h3-lineheight: 1.25;
+  --type-h3-letterspacing: -0.02em;
+  --type-body-fontfamily: NVIDIA-EMEA;
+  --type-body-fontsize: 16px;
+  --type-body-fontweight: 400;
+  --type-body-lineheight: 1.5;
+  --type-body-letterspacing: 0em;
+  --type-label-fontfamily: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --type-label-fontsize: 12px;
+  --type-label-fontweight: 600;
+  --type-label-lineheight: 1.25;
+  --type-label-letterspacing: 0.08em;
+  --type-mono-fontfamily: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --type-mono-fontsize: 13px;
+  --type-mono-fontweight: 500;
+  --type-mono-lineheight: 1.45;
+  --type-mono-letterspacing: 0em;
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+
+  /* Radius */
+  --radius-none: 0px;
+  --radius-sm: 2px;
+  --radius-md: 2px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+}

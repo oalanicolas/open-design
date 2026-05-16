@@ -1,7 +1,31 @@
-# Design System Inspired by Lamborghini
+# Lamborghini
 
 > Category: Automotive
-> Supercar brand. True black surfaces, gold accents, dramatic uppercase typography.
+>
+> Lamborghini Official Website: find Lamborghini models, new releases, latest news, events, and the dealers across the world
+
+## Palette
+
+- **primary:** `#000000`
+- **secondary:** `#3860be`
+- **tertiary:** `#ffc000`
+- **neutral:** `#7d7d7d`
+- **surface:** `#ffffff`
+- **text:** `#000000`
+- **text-muted:** `#7d7d7d`
+- **border:** `#f8f8f8`
+- **accent:** `#ffc000`
+- **success:** `#ffc000`
+- **error:** `#ffc000`
+- **lamborghini-gold:** `#ffc000`
+- **pure-white:** `#ffffff`
+- **dark-gold:** `#917300`
+- **gold-text:** `#ffce3e`
+- **cyan-pulse:** `#29abe2`
+- **link-blue:** `#3860be`
+- **absolute-black:** `#000000`
+
+# Design System Inspired by Lamborghini
 
 ## 1. Visual Theme & Atmosphere
 
@@ -289,3 +313,6 @@ When refining existing screens generated with this design system:
 3. Use natural language descriptions, not CSS values — "sharp-cut golden rectangle" not "border-radius: 0px; background: #FFC000"
 4. Describe the desired "feel" alongside specific measurements — "floating in total darkness" communicates the black canvas better than "background: #000000"
 5. Remember that UPPERCASE IS THE DEFAULT — if text isn't uppercase at display sizes, it probably should be
+
+---
+<!-- migrated from apps/design/src/data/designs/lamborghini/DESIGN.md -->

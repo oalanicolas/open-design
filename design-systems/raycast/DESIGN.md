@@ -1,7 +1,31 @@
-# Design System Inspired by Raycast
+# Raycast
 
-> Category: Developer Tools
-> Productivity launcher. Sleek dark chrome, vibrant gradient accents.
+> Category: Design System
+>
+> A collection of powerful productivity tools all within an extendable launcher.
+
+## Palette
+
+- **primary:** `#07080a`
+- **secondary:** `#55b3ff`
+- **tertiary:** `#ff6363`
+- **neutral:** `#9c9c9d`
+- **surface:** `#f9f9f9`
+- **text:** `#07080a`
+- **text-muted:** `#9c9c9d`
+- **border:** `#ffffff`
+- **accent:** `#ff6363`
+- **success:** `#5fc992`
+- **error:** `#ff6363`
+- **near-black-blue:** `#07080a`
+- **pure-white:** `#ffffff`
+- **deep-background:** `#07080a`
+- **surface-100:** `#101111`
+- **key-start:** `#121212`
+- **key-end:** `#0d0d0d`
+- **card-surface:** `#1b1c1e`
+
+# Design System Inspired by Raycast
 
 ## 1. Visual Theme & Atmosphere
 
@@ -269,3 +293,6 @@ When refining existing screens generated with this design system:
 3. Ensure shadows have both outer and inset layers — single-layer shadows look flat and wrong
 4. Confirm Inter has OpenType features `calt`, `kern`, `liga`, `ss03` enabled
 5. Test that hover states use opacity transitions (0.6) not color swaps — this is a core interaction pattern
+
+---
+<!-- migrated from apps/design/src/data/designs/raycast/DESIGN.md -->

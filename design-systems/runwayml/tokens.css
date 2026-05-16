@@ -1,0 +1,77 @@
+/**
+ * runwayml — Design Tokens
+ * Auto-generated from apps/design/src/data/designs/runwayml/DESIGN.md
+ * Source of truth: upstream YAML frontmatter. Do not edit by hand.
+ * Regenerate via `node scripts/migrate-from-apps-design.mjs --apply`.
+ */
+
+:root {
+  /* Colors */
+  --color-primary: #767d88;
+  --color-secondary: #6b7280;
+  --color-tertiary: #767d88;
+  --color-neutral: #7d848e;
+  --color-surface: #ffffff;
+  --color-text: #1a1a1a;
+  --color-text-muted: #7d848e;
+  --color-border: #fefefe;
+  --color-accent: #767d88;
+  --color-success: #767d88;
+  --color-error: #6b7280;
+  --color-runway-black: #000000;
+  --color-deep-black: #030303;
+  --color-dark-surface: #1a1a1a;
+  --color-pure-white: #ffffff;
+  --color-near-white: #fefefe;
+  --color-cool-cloud: #e9ecf2;
+  --color-border-dark: #27272a;
+  --color-charcoal: #404040;
+  --color-near-charcoal: #3f3f3f;
+  --color-cool-slate: #767d88;
+
+  /* Typography */
+  --type-h1-fontfamily: Inter, ui-sans-serif, system-ui, sans-serif;
+  --type-h1-fontsize: 48px;
+  --type-h1-fontweight: 600;
+  --type-h1-lineheight: 1.1;
+  --type-h1-letterspacing: -0.04em;
+  --type-h2-fontfamily: Inter, ui-sans-serif, system-ui, sans-serif;
+  --type-h2-fontsize: 36px;
+  --type-h2-fontweight: 600;
+  --type-h2-lineheight: 1.15;
+  --type-h2-letterspacing: -0.03em;
+  --type-h3-fontfamily: Inter, ui-sans-serif, system-ui, sans-serif;
+  --type-h3-fontsize: 24px;
+  --type-h3-fontweight: 600;
+  --type-h3-lineheight: 1.25;
+  --type-h3-letterspacing: -0.02em;
+  --type-body-fontfamily: Inter, ui-sans-serif, system-ui, sans-serif;
+  --type-body-fontsize: 16px;
+  --type-body-fontweight: 400;
+  --type-body-lineheight: 1.5;
+  --type-body-letterspacing: 0em;
+  --type-label-fontfamily: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --type-label-fontsize: 12px;
+  --type-label-fontweight: 600;
+  --type-label-lineheight: 1.25;
+  --type-label-letterspacing: 0.08em;
+  --type-mono-fontfamily: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --type-mono-fontsize: 13px;
+  --type-mono-fontweight: 500;
+  --type-mono-lineheight: 1.45;
+  --type-mono-letterspacing: 0em;
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+
+  /* Radius */
+  --radius-none: 0px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+}

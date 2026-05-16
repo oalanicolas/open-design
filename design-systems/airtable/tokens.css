@@ -1,0 +1,128 @@
+/**
+ * airtable — Design Tokens
+ * Auto-generated from apps/design/src/data/designs/airtable/DESIGN.md
+ * Source of truth: upstream YAML frontmatter. Do not edit by hand.
+ * Regenerate via `node scripts/migrate-from-apps-design.mjs --apply`.
+ */
+
+:root {
+  /* Colors */
+  --color-primary: #181d26;
+  --color-primary-active: #0d1218;
+  --color-ink: #181d26;
+  --color-body: #333840;
+  --color-muted: #41454d;
+  --color-hairline: #dddddd;
+  --color-border-strong: #9297a0;
+  --color-canvas: #ffffff;
+  --color-surface-soft: #f8fafc;
+  --color-surface-strong: #e0e2e6;
+  --color-surface-dark: #181d26;
+  --color-surface-dark-elevated: #1d1f25;
+  --color-signature-coral: #aa2d00;
+  --color-signature-forest: #0a2e0e;
+  --color-signature-cream: #f5e9d4;
+  --color-signature-peach: #fcab79;
+  --color-signature-mint: #a8d8c4;
+  --color-signature-yellow: #f4d35e;
+  --color-signature-mustard: #d9a441;
+  --color-on-primary: #ffffff;
+  --color-on-dark: #ffffff;
+  --color-link: #1b61c9;
+  --color-link-active: #1a3866;
+  --color-info: #254fad;
+  --color-info-border: #458fff;
+  --color-success: #006400;
+  --color-success-border: #39bf45;
+  --color-pricing-ink: #1d1f25;
+
+  /* Typography */
+  --type-display-xl-fontfamily: Haas Groot Disp, Haas, sans-serif;
+  --type-display-xl-fontsize: 48px;
+  --type-display-xl-fontweight: 500;
+  --type-display-xl-lineheight: 1.1;
+  --type-display-xl-letterspacing: 0;
+  --type-display-lg-fontfamily: Haas Groot Disp, Haas, sans-serif;
+  --type-display-lg-fontsize: 40px;
+  --type-display-lg-fontweight: 400;
+  --type-display-lg-lineheight: 1.2;
+  --type-display-lg-letterspacing: 0;
+  --type-display-md-fontfamily: Haas Groot Disp, Haas, sans-serif;
+  --type-display-md-fontsize: 32px;
+  --type-display-md-fontweight: 400;
+  --type-display-md-lineheight: 1.2;
+  --type-display-md-letterspacing: 0;
+  --type-title-lg-fontfamily: Haas, sans-serif;
+  --type-title-lg-fontsize: 24px;
+  --type-title-lg-fontweight: 400;
+  --type-title-lg-lineheight: 1.35;
+  --type-title-lg-letterspacing: 0.12px;
+  --type-title-md-fontfamily: Haas Groot Disp, Haas, sans-serif;
+  --type-title-md-fontsize: 20px;
+  --type-title-md-fontweight: 400;
+  --type-title-md-lineheight: 1.5;
+  --type-title-md-letterspacing: 0;
+  --type-title-sm-fontfamily: Haas, sans-serif;
+  --type-title-sm-fontsize: 18px;
+  --type-title-sm-fontweight: 500;
+  --type-title-sm-lineheight: 1.4;
+  --type-title-sm-letterspacing: 0;
+  --type-label-md-fontfamily: Haas, sans-serif;
+  --type-label-md-fontsize: 16px;
+  --type-label-md-fontweight: 500;
+  --type-label-md-lineheight: 1.4;
+  --type-label-md-letterspacing: 0;
+  --type-button-fontfamily: Haas, sans-serif;
+  --type-button-fontsize: 16px;
+  --type-button-fontweight: 500;
+  --type-button-lineheight: 1.4;
+  --type-button-letterspacing: 0;
+  --type-body-md-fontfamily: Haas, sans-serif;
+  --type-body-md-fontsize: 14px;
+  --type-body-md-fontweight: 400;
+  --type-body-md-lineheight: 1.25;
+  --type-body-md-letterspacing: 0;
+  --type-caption-fontfamily: Haas, sans-serif;
+  --type-caption-fontsize: 14px;
+  --type-caption-fontweight: 500;
+  --type-caption-lineheight: 1.35;
+  --type-caption-letterspacing: 0.16px;
+  --type-legal-fontfamily: Haas, sans-serif;
+  --type-legal-fontsize: 13.12px;
+  --type-legal-fontweight: 600;
+  --type-legal-lineheight: 1.2;
+  --type-legal-letterspacing: 0;
+  --type-pricing-display-fontfamily: Inter Display, system-ui, sans-serif;
+  --type-pricing-display-fontsize: 44.8px;
+  --type-pricing-display-fontweight: 475;
+  --type-pricing-display-lineheight: 1.1;
+  --type-pricing-display-letterspacing: 0;
+  --type-pricing-section-fontfamily: Inter Display, system-ui, sans-serif;
+  --type-pricing-section-fontsize: 28px;
+  --type-pricing-section-fontweight: 475;
+  --type-pricing-section-lineheight: 1.2;
+  --type-pricing-section-letterspacing: 0;
+  --type-pricing-card-title-fontfamily: Inter Display, system-ui, sans-serif;
+  --type-pricing-card-title-fontsize: 20px;
+  --type-pricing-card-title-fontweight: 475;
+  --type-pricing-card-title-lineheight: 1.3;
+  --type-pricing-card-title-letterspacing: 0;
+
+  /* Spacing */
+  --space-xxs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-xxl: 48px;
+  --space-section: 96px;
+
+  /* Radius */
+  --radius-xs: 2px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-pill: 9999px;
+  --radius-full: 9999px;
+}

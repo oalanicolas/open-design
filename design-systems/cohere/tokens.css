@@ -1,0 +1,114 @@
+/**
+ * cohere — Design Tokens
+ * Auto-generated from apps/design/src/data/designs/cohere/DESIGN.md
+ * Source of truth: upstream YAML frontmatter. Do not edit by hand.
+ * Regenerate via `node scripts/migrate-from-apps-design.mjs --apply`.
+ */
+
+:root {
+  /* Colors */
+  --color-primary: #17171c;
+  --color-cohere-black: #000000;
+  --color-ink: #212121;
+  --color-deep-green: #003c33;
+  --color-dark-navy: #071829;
+  --color-canvas: #ffffff;
+  --color-soft-stone: #eeece7;
+  --color-pale-green: #edfce9;
+  --color-pale-blue: #f1f5ff;
+  --color-hairline: #d9d9dd;
+  --color-border-light: #e5e7eb;
+  --color-card-border: #f2f2f2;
+  --color-muted: #93939f;
+  --color-slate: #75758a;
+  --color-body-muted: #616161;
+  --color-action-blue: #1863dc;
+  --color-focus-blue: #4c6ee6;
+  --color-coral: #ff7759;
+  --color-coral-soft: #ffad9b;
+  --color-form-focus: #9b60aa;
+  --color-on-primary: #ffffff;
+  --color-on-dark: #ffffff;
+  --color-error: #b30000;
+
+  /* Typography */
+  --type-hero-display-fontfamily: CohereText;
+  --type-hero-display-fontsize: 96px;
+  --type-hero-display-fontweight: 400;
+  --type-hero-display-lineheight: 1;
+  --type-hero-display-letterspacing: -1.92px;
+  --type-product-display-fontfamily: CohereText;
+  --type-product-display-fontsize: 72px;
+  --type-product-display-fontweight: 400;
+  --type-product-display-lineheight: 1;
+  --type-product-display-letterspacing: -1.44px;
+  --type-section-display-fontfamily: Unica77 Cohere Web;
+  --type-section-display-fontsize: 60px;
+  --type-section-display-fontweight: 400;
+  --type-section-display-lineheight: 1;
+  --type-section-display-letterspacing: -1.2px;
+  --type-section-heading-fontfamily: Unica77 Cohere Web;
+  --type-section-heading-fontsize: 48px;
+  --type-section-heading-fontweight: 400;
+  --type-section-heading-lineheight: 1.2;
+  --type-section-heading-letterspacing: -0.48px;
+  --type-card-heading-fontfamily: Unica77 Cohere Web;
+  --type-card-heading-fontsize: 32px;
+  --type-card-heading-fontweight: 400;
+  --type-card-heading-lineheight: 1.2;
+  --type-card-heading-letterspacing: -0.32px;
+  --type-feature-heading-fontfamily: Unica77 Cohere Web;
+  --type-feature-heading-fontsize: 24px;
+  --type-feature-heading-fontweight: 400;
+  --type-feature-heading-lineheight: 1.3;
+  --type-feature-heading-letterspacing: 0;
+  --type-body-large-fontfamily: Unica77 Cohere Web;
+  --type-body-large-fontsize: 18px;
+  --type-body-large-fontweight: 400;
+  --type-body-large-lineheight: 1.4;
+  --type-body-large-letterspacing: 0;
+  --type-body-fontfamily: Unica77 Cohere Web;
+  --type-body-fontsize: 16px;
+  --type-body-fontweight: 400;
+  --type-body-lineheight: 1.5;
+  --type-body-letterspacing: 0;
+  --type-button-fontfamily: Unica77 Cohere Web;
+  --type-button-fontsize: 14px;
+  --type-button-fontweight: 500;
+  --type-button-lineheight: 1.71;
+  --type-button-letterspacing: 0;
+  --type-caption-fontfamily: Unica77 Cohere Web;
+  --type-caption-fontsize: 14px;
+  --type-caption-fontweight: 400;
+  --type-caption-lineheight: 1.4;
+  --type-caption-letterspacing: 0;
+  --type-mono-label-fontfamily: CohereMono;
+  --type-mono-label-fontsize: 14px;
+  --type-mono-label-fontweight: 400;
+  --type-mono-label-lineheight: 1.4;
+  --type-mono-label-letterspacing: 0.28px;
+  --type-micro-fontfamily: Unica77 Cohere Web;
+  --type-micro-fontsize: 12px;
+  --type-micro-fontweight: 400;
+  --type-micro-lineheight: 1.4;
+  --type-micro-letterspacing: 0;
+
+  /* Spacing */
+  --space-xxs: 2px;
+  --space-xs: 6px;
+  --space-sm: 8px;
+  --space-md: 12px;
+  --space-lg: 16px;
+  --space-xl: 24px;
+  --space-xxl: 32px;
+  --space-section: 80px;
+
+  /* Radius */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-xl: 30px;
+  --radius-pill: 32px;
+  --radius-full: 9999px;
+}

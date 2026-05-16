@@ -1,0 +1,139 @@
+/**
+ * lumalabs — Design Tokens
+ * Auto-generated from apps/design/src/data/designs/lumalabs/DESIGN.md
+ * Source of truth: upstream YAML frontmatter. Do not edit by hand.
+ * Regenerate via `node scripts/migrate-from-apps-design.mjs --apply`.
+ */
+
+:root {
+  /* Colors */
+  --color-primary: #000000;
+  --color-secondary: #737373;
+  --color-tertiary: #a6a6a6;
+  --color-neutral: #f5f5f5;
+  --color-surface: #ffffff;
+  --color-text: #1f1f1f;
+  --color-text-muted: #757575;
+  --color-border: #e5e5e5;
+  --color-error: #dc2626;
+  --color-success: #16a34a;
+  --color-surface-subtle: #f2f2f2;
+  --color-surface-elevated: #ededed;
+  --color-surface-inverted: #000000;
+  --color-inactive: #cccccc;
+  --color-inverted-primary: #ffffff;
+  --color-inverted-secondary: #8c8c8c;
+  --color-ring: #ababab;
+  --color-input-stroke: #bfbfbf;
+  --color-popover: #ffffff;
+  --color-card: #ffffff;
+  --color-haze-blue: #3a78a8;
+  --color-haze-navy: #1a2840;
+
+  /* Typography */
+  --type-display-hero-fontfamily: PP Editorial New, Times New Roman, Georgia, serif;
+  --type-display-hero-fontsize: 3.75rem;
+  --type-display-hero-fontweight: 400;
+  --type-display-hero-lineheight: 1;
+  --type-display-hero-letterspacing: -0.025em;
+  --type-display-hero-features: 'liga';
+  --type-display-large-fontfamily: PP Editorial New, Times New Roman, Georgia, serif;
+  --type-display-large-fontsize: 3rem;
+  --type-display-large-fontweight: 400;
+  --type-display-large-lineheight: 1;
+  --type-display-large-letterspacing: -0.025em;
+  --type-display-large-features: 'liga';
+  --type-section-heading-fontfamily: Graphik, Arial, ui-sans-serif, system-ui, sans-serif;
+  --type-section-heading-fontsize: 2.25rem;
+  --type-section-heading-fontweight: 500;
+  --type-section-heading-lineheight: 1.111;
+  --type-section-heading-letterspacing: -0.025em;
+  --type-section-heading-features: 'kern';
+  --type-subheading-large-fontfamily: Graphik, Arial, ui-sans-serif, system-ui, sans-serif;
+  --type-subheading-large-fontsize: 1.875rem;
+  --type-subheading-large-fontweight: 500;
+  --type-subheading-large-lineheight: 1.2;
+  --type-subheading-large-letterspacing: -0.025em;
+  --type-subheading-large-features: 'kern';
+  --type-subheading-fontfamily: Graphik, Arial, ui-sans-serif, system-ui, sans-serif;
+  --type-subheading-fontsize: 1.5rem;
+  --type-subheading-fontweight: 500;
+  --type-subheading-lineheight: 1.333;
+  --type-subheading-letterspacing: 0em;
+  --type-subheading-features: 'kern';
+  --type-body-large-fontfamily: Graphik, Arial, ui-sans-serif, system-ui, sans-serif;
+  --type-body-large-fontsize: 1.125rem;
+  --type-body-large-fontweight: 400;
+  --type-body-large-lineheight: 1.555;
+  --type-body-large-letterspacing: 0em;
+  --type-body-large-features: 'kern';
+  --type-body-fontfamily: Graphik, Arial, ui-sans-serif, system-ui, sans-serif;
+  --type-body-fontsize: 1rem;
+  --type-body-fontweight: 400;
+  --type-body-lineheight: 1.5;
+  --type-body-letterspacing: 0em;
+  --type-body-features: 'kern';
+  --type-body-small-fontfamily: Graphik, Arial, ui-sans-serif, system-ui, sans-serif;
+  --type-body-small-fontsize: 0.875rem;
+  --type-body-small-fontweight: 400;
+  --type-body-small-lineheight: 1.428;
+  --type-body-small-letterspacing: 0em;
+  --type-body-small-features: 'kern';
+  --type-button-fontfamily: Graphik, Arial, ui-sans-serif, system-ui, sans-serif;
+  --type-button-fontsize: 0.875rem;
+  --type-button-fontweight: 500;
+  --type-button-lineheight: 1.25;
+  --type-button-letterspacing: 0em;
+  --type-button-features: 'kern';
+  --type-button-small-fontfamily: Graphik, Arial, ui-sans-serif, system-ui, sans-serif;
+  --type-button-small-fontsize: 0.75rem;
+  --type-button-small-fontweight: 500;
+  --type-button-small-lineheight: 1.25;
+  --type-button-small-letterspacing: 0em;
+  --type-button-small-features: 'kern';
+  --type-link-fontfamily: Graphik, Arial, ui-sans-serif, system-ui, sans-serif;
+  --type-link-fontsize: 0.875rem;
+  --type-link-fontweight: 500;
+  --type-link-lineheight: 1.428;
+  --type-link-letterspacing: 0em;
+  --type-link-features: 'kern';
+  --type-caption-fontfamily: Graphik, Arial, ui-sans-serif, system-ui, sans-serif;
+  --type-caption-fontsize: 0.75rem;
+  --type-caption-fontweight: 400;
+  --type-caption-lineheight: 1.333;
+  --type-caption-letterspacing: 0em;
+  --type-caption-features: 'kern';
+  --type-caption-small-fontfamily: Graphik, Arial, ui-sans-serif, system-ui, sans-serif;
+  --type-caption-small-fontsize: 0.6875rem;
+  --type-caption-small-fontweight: 500;
+  --type-caption-small-lineheight: 1.4;
+  --type-caption-small-letterspacing: 0.05em;
+  --type-caption-small-features: 'kern';
+  --type-code-body-fontfamily: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, Courier New, monospace;
+  --type-code-body-fontsize: 0.875rem;
+  --type-code-body-fontweight: 400;
+  --type-code-body-lineheight: 1.428;
+  --type-code-body-letterspacing: 0em;
+  --type-code-body-features: 'tnum';
+
+  /* Spacing */
+  --space-2xs: 2px;
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-xxl: 64px;
+
+  /* Radius */
+  --radius-none: 0px;
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-2xl: 16px;
+  --radius-3xl: 24px;
+  --radius-4xl: 32px;
+  --radius-full: 9999px;
+}

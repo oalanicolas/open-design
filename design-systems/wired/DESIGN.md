@@ -1,7 +1,31 @@
-# Design System Inspired by WIRED
+# WIRED
 
-> Category: Media & Consumer
-> Tech magazine. Paper-white broadsheet density, custom serif display, mono kickers, ink-blue links.
+> Category: Media
+>
+> Editorial technology publication covering science, culture, business, gear, security, and ideas.
+
+## Palette
+
+- **primary:** `#000000`
+- **secondary:** `#4a5568`
+- **tertiary:** `#057dbc`
+- **neutral:** `#e2e8f0`
+- **surface:** `#ffffff`
+- **text:** `#000000`
+- **text-muted:** `#e2e8f0`
+- **border:** `#e2e8f0`
+- **accent:** `#057dbc`
+- **success:** `#057dbc`
+- **error:** `#e53e3e`
+- **wired-black:** `#000000`
+- **page-ink:** `#1a1a1a`
+- **paper-white:** `#ffffff`
+- **link-blue:** `#057dbc`
+- **newsprint:** `#ffffff`
+- **footer-ink:** `#1a1a1a`
+- **hairline-tint:** `#e2e8f0`
+
+# Design System Inspired by WIRED
 
 ## 1. Visual Theme & Atmosphere
 
@@ -279,3 +303,6 @@ When refining existing screens generated with this design system:
 4. **Audit color sprawl.** If a color outside `#000`, `#1a1a1a`, `#757575`, `#e2e8f0`, `#ffffff`, `#057dbc` appears in chrome (not photography), remove it. WIRED's restraint is non-negotiable.
 5. **Audit kickers.** Every story should have an UPPERCASE mono kicker. Without it, the page reads as a generic blog, not WIRED.
 6. **Audit rules.** Add hairline `1px solid #000` dividers wherever two stories or modules meet without a clear visual break. Rules are the connective tissue.
+
+---
+<!-- migrated from apps/design/src/data/designs/wired/DESIGN.md -->

@@ -1,0 +1,136 @@
+/**
+ * amazon — Design Tokens
+ * Auto-generated from apps/design/src/data/designs/amazon/DESIGN.md
+ * Source of truth: upstream YAML frontmatter. Do not edit by hand.
+ * Regenerate via `node scripts/migrate-from-apps-design.mjs --apply`.
+ */
+
+:root {
+  /* Colors */
+  --color-primary: #ff9900;
+  --color-secondary: #232f3e;
+  --color-tertiary: #ffd814;
+  --color-neutral: #888c8c;
+  --color-surface: #ffffff;
+  --color-text: #0f1111;
+  --color-text-muted: #565959;
+  --color-border: #d5d9d9;
+  --color-error: #b12704;
+  --color-success: #04734b;
+  --color-amazon-orange: #ff9900;
+  --color-amazon-orange-deep: #e47911;
+  --color-squid-ink: #131921;
+  --color-squid-ink-light: #37475a;
+  --color-prime-blue: #1a98ff;
+  --color-prime-blue-deep: #146eb4;
+  --color-cta-yellow: #ffd814;
+  --color-cta-yellow-border: #fcd200;
+  --color-cta-yellow-hover: #f7ca00;
+  --color-cta-yellow-secondary: #f0c14b;
+  --color-link-teal: #007185;
+  --color-link-teal-deep: #017185;
+  --color-link-hover-orange: #c7511f;
+  --color-blue-focus: #2162a1;
+  --color-blue-link-alt: #0066c0;
+  --color-red-sale: #cc0c39;
+  --color-red-deep: #a50200;
+  --color-surface-cool: #f0f2f2;
+  --color-surface-hover: #f7fafa;
+  --color-surface-tint: #edf8ff;
+  --color-surface-deal: #f3f3f3;
+
+  /* Typography */
+  --type-display-hero-fontfamily: "Amazon Ember Modern Display", "Amazon Ember", Arial, sans-serif;
+  --type-display-hero-fontsize: 36px;
+  --type-display-hero-fontweight: 700;
+  --type-display-hero-lineheight: 1.22;
+  --type-display-hero-letterspacing: 0em;
+  --type-display-large-fontfamily: "Amazon Ember Modern Display", "Amazon Ember", Arial, sans-serif;
+  --type-display-large-fontsize: 28px;
+  --type-display-large-fontweight: 700;
+  --type-display-large-lineheight: 32px;
+  --type-display-large-letterspacing: 0em;
+  --type-section-heading-fontfamily: "Amazon Ember", Arial, sans-serif;
+  --type-section-heading-fontsize: 21px;
+  --type-section-heading-fontweight: 700;
+  --type-section-heading-lineheight: 1.4;
+  --type-section-heading-letterspacing: 0em;
+  --type-subheading-large-fontfamily: "Amazon Ember", Arial, sans-serif;
+  --type-subheading-large-fontsize: 18px;
+  --type-subheading-large-fontweight: 700;
+  --type-subheading-large-lineheight: 24px;
+  --type-subheading-large-letterspacing: 0em;
+  --type-subheading-fontfamily: "Amazon Ember", Arial, sans-serif;
+  --type-subheading-fontsize: 17px;
+  --type-subheading-fontweight: 500;
+  --type-subheading-lineheight: 24px;
+  --type-subheading-letterspacing: 0em;
+  --type-body-large-fontfamily: "Amazon Ember", "Amazon Ember Modern Text", Arial, sans-serif;
+  --type-body-large-fontsize: 16px;
+  --type-body-large-fontweight: 400;
+  --type-body-large-lineheight: 24px;
+  --type-body-large-letterspacing: 0em;
+  --type-body-fontfamily: "Amazon Ember", "Amazon Ember Modern Text", Arial, sans-serif;
+  --type-body-fontsize: 14px;
+  --type-body-fontweight: 400;
+  --type-body-lineheight: 20px;
+  --type-body-letterspacing: 0em;
+  --type-body-small-fontfamily: "Amazon Ember", Arial, sans-serif;
+  --type-body-small-fontsize: 13px;
+  --type-body-small-fontweight: 400;
+  --type-body-small-lineheight: 1.4;
+  --type-body-small-letterspacing: 0em;
+  --type-button-fontfamily: "Amazon Ember", Arial, sans-serif;
+  --type-button-fontsize: 15px;
+  --type-button-fontweight: 500;
+  --type-button-lineheight: 20px;
+  --type-button-letterspacing: 0em;
+  --type-button-small-fontfamily: "Amazon Ember", Arial, sans-serif;
+  --type-button-small-fontsize: 13px;
+  --type-button-small-fontweight: 400;
+  --type-button-small-lineheight: 16px;
+  --type-button-small-letterspacing: 0em;
+  --type-link-fontfamily: "Amazon Ember", Arial, sans-serif;
+  --type-link-fontsize: 13px;
+  --type-link-fontweight: 400;
+  --type-link-lineheight: 20px;
+  --type-link-letterspacing: 0em;
+  --type-caption-fontfamily: "Amazon Ember", Arial, sans-serif;
+  --type-caption-fontsize: 12px;
+  --type-caption-fontweight: 400;
+  --type-caption-lineheight: 16px;
+  --type-caption-letterspacing: 0em;
+  --type-caption-tabular-fontfamily: "Amazon Ember", Arial, sans-serif;
+  --type-caption-tabular-fontsize: 12px;
+  --type-caption-tabular-fontweight: 700;
+  --type-caption-tabular-lineheight: 16px;
+  --type-caption-tabular-letterspacing: 0em;
+  --type-caption-small-fontfamily: "Amazon Ember", Arial, sans-serif;
+  --type-caption-small-fontsize: 11px;
+  --type-caption-small-fontweight: 700;
+  --type-caption-small-lineheight: 16px;
+  --type-caption-small-letterspacing: 0em;
+  --type-micro-fontfamily: "Amazon Ember", Arial, sans-serif;
+  --type-micro-fontsize: 10px;
+  --type-micro-fontweight: 400;
+  --type-micro-lineheight: 16px;
+  --type-micro-letterspacing: 0em;
+
+  /* Spacing */
+  --space-2xs: 2px;
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 12px;
+  --space-lg: 20px;
+  --space-xl: 32px;
+  --space-xxl: 48px;
+
+  /* Radius */
+  --radius-none: 0px;
+  --radius-xs: 1px;
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-full: 9999px;
+}

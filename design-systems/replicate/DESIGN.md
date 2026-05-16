@@ -1,7 +1,31 @@
-# Design System Inspired by Replicate
+# Replicate
 
-> Category: AI & LLM
-> Run ML models via API. Clean white canvas, code-forward.
+> Category: Design System
+>
+> Run open-source machine learning models with a cloud API
+
+## Palette
+
+- **primary:** `#202020`
+- **secondary:** `#2b9a66`
+- **tertiary:** `#ea2804`
+- **neutral:** `#bbbbbb`
+- **surface:** `#ffffff`
+- **text:** `#202020`
+- **text-muted:** `#bbbbbb`
+- **border:** `#fcfcfc`
+- **accent:** `#ea2804`
+- **success:** `#2b9a66`
+- **error:** `#ea2804`
+- **replicate-dark:** `#202020`
+- **replicate-red:** `#ea2804`
+- **secondary-red:** `#dd4425`
+- **status-green:** `#2b9a66`
+- **github-dark:** `#24292e`
+- **pure-white:** `#ffffff`
+- **near-white:** `#fcfcfc`
+
+# Design System Inspired by Replicate
 
 ## 1. Visual Theme & Atmosphere
 
@@ -262,3 +286,6 @@ What makes Replicate distinctive is its community-powered energy. The model gall
 3. Links use dotted underline (#bbbbbb) — never solid
 4. The gradient hero is the visual anchor — make it bold
 5. Use basier-square for body, rb-freigeist-neue for display, JetBrains Mono for code
+
+---
+<!-- migrated from apps/design/src/data/designs/replicate/DESIGN.md -->

@@ -1,7 +1,31 @@
-# Design System Inspired by Spotify
+# Spotify
 
-> Category: Media & Consumer
-> Music streaming. Vibrant green on dark, bold type, album-art-driven.
+> Category: Media
+>
+> dark-editorial. Primary CTA #1f1f1f, Accent #1ed760.
+
+## Palette
+
+- **primary:** `#1f1f1f`
+- **secondary:** `#f3727f`
+- **tertiary:** `#1ed760`
+- **neutral:** `#b3b3b3`
+- **surface:** `#ffffff`
+- **text:** `#1f1f1f`
+- **text-muted:** `#b3b3b3`
+- **border:** `#eeeeee`
+- **accent:** `#1ed760`
+- **success:** `#1ed760`
+- **error:** `#f3727f`
+- **spotify-green:** `#1ed760`
+- **near-black:** `#121212`
+- **dark-surface:** `#181818`
+- **mid-dark:** `#1f1f1f`
+- **white:** `#ffffff`
+- **silver:** `#b3b3b3`
+- **near-white:** `#cbcbcb`
+
+# Design System Inspired by Spotify
 
 ## 1. Visual Theme & Atmosphere
 
@@ -247,3 +271,6 @@ What distinguishes Spotify is its pill-and-circle geometry. Primary buttons use 
 4. Uppercase + wide tracking on buttons — the systematic label voice
 5. Heavy shadows (0.3–0.5 opacity) for elevation — light shadows are invisible on dark
 6. Album art provides all the color — the UI stays achromatic
+
+---
+<!-- migrated from apps/design/src/data/designs/spotify/DESIGN.md -->

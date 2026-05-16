@@ -1,7 +1,31 @@
-# Design System Inspired by Renault
+# Renault
 
 > Category: Automotive
-> French automotive. Vibrant aurora gradients, NouvelR typography, bold energy.
+>
+> Bienvenue sur le site officiel de Renault France.
+
+## Palette
+
+- **primary:** `#000000`
+- **secondary:** `#1883fd`
+- **tertiary:** `#efdf00`
+- **neutral:** `#d1d1d1`
+- **surface:** `#ffffff`
+- **text:** `#000000`
+- **text-muted:** `#d1d1d1`
+- **border:** `#d9d9d6`
+- **accent:** `#efdf00`
+- **success:** `#8dc572`
+- **error:** `#be6464`
+- **renault-yellow:** `#efdf00`
+- **absolute-black:** `#000000`
+- **pure-white:** `#ffffff`
+- **soft-yellow:** `#f8eb4c`
+- **renault-blue:** `#1883fd`
+- **warm-gray:** `#d9d9d6`
+- **charcoal:** `#222222`
+
+# Design System Inspired by Renault
 
 ## 1. Visual Theme & Atmosphere
 
@@ -312,3 +336,6 @@ When refining existing screens generated with this design system:
 4. Describe the desired "feel" alongside specific measurements — "assertive automotive energy" communicates the NouvelR Bold heading personality better than "font-weight: 700"
 5. Always check whether a section should be light or dark — the chessboard alternation is a core pattern
 6. Reserve Renault Yellow for ONE button per screen — if yellow appears in more than one CTA, the hierarchy collapses
+
+---
+<!-- migrated from apps/design/src/data/designs/renault/DESIGN.md -->

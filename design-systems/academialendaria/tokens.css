@@ -1,0 +1,88 @@
+/**
+ * academialendaria — Design Tokens
+ * Auto-generated from apps/design/src/data/designs/academialendaria/DESIGN.md
+ * Source of truth: upstream YAML frontmatter. Do not edit by hand.
+ * Regenerate via `node scripts/migrate-from-apps-design.mjs --apply`.
+ */
+
+:root {
+  /* Colors */
+  --color-primary: #c9b298;
+  --color-secondary: #f3eee6;
+  --color-tertiary: #8d7556;
+  --color-neutral: #111115;
+  --color-surface: #070709;
+  --color-text: #edebe6;
+  --color-text-muted: #8d7556;
+  --color-border: #ffffff;
+  --color-error: #fb2c36;
+  --color-success: #e4d8ca;
+  --color-gold: #c9b298;
+  --color-gold-bright: #e4d8ca;
+  --color-gold-deep: #8d7556;
+  --color-cream: #f3eee6;
+  --color-cream-ink: #1a1712;
+  --color-bg-deep: #000000;
+  --color-border-strong: #ffffff;
+
+  /* Typography */
+  --type-h1-fontfamily: Instrument Serif, Times New Roman, serif;
+  --type-h1-fontsize: 3rem;
+  --type-h1-fontweight: 400;
+  --type-h1-lineheight: 1;
+  --type-h1-letterspacing: -0.02em;
+  --type-h2-fontfamily: Instrument Serif, Times New Roman, serif;
+  --type-h2-fontsize: 2.25rem;
+  --type-h2-fontweight: 400;
+  --type-h2-lineheight: 1.111;
+  --type-h2-letterspacing: -0.01em;
+  --type-h3-fontfamily: Inter Tight, -apple-system, sans-serif;
+  --type-h3-fontsize: 1.25rem;
+  --type-h3-fontweight: 600;
+  --type-h3-lineheight: 1.4;
+  --type-h3-letterspacing: 0em;
+  --type-h4-fontfamily: Inter Tight, -apple-system, sans-serif;
+  --type-h4-fontsize: 1.125rem;
+  --type-h4-fontweight: 500;
+  --type-h4-lineheight: 1.555;
+  --type-h4-letterspacing: 0em;
+  --type-body-lg-fontfamily: Inter Tight, -apple-system, sans-serif;
+  --type-body-lg-fontsize: 1.125rem;
+  --type-body-lg-fontweight: 400;
+  --type-body-lg-lineheight: 1.555;
+  --type-body-lg-letterspacing: 0em;
+  --type-body-md-fontfamily: Inter Tight, -apple-system, sans-serif;
+  --type-body-md-fontsize: 1rem;
+  --type-body-md-fontweight: 400;
+  --type-body-md-lineheight: 1.5;
+  --type-body-md-letterspacing: 0em;
+  --type-body-sm-fontfamily: Inter Tight, -apple-system, sans-serif;
+  --type-body-sm-fontsize: 0.875rem;
+  --type-body-sm-fontweight: 400;
+  --type-body-sm-lineheight: 1.428;
+  --type-body-sm-letterspacing: 0em;
+  --type-label-fontfamily: Inter Tight, -apple-system, sans-serif;
+  --type-label-fontsize: 0.625rem;
+  --type-label-fontweight: 500;
+  --type-label-lineheight: 1.4;
+  --type-label-letterspacing: 0.05em;
+  --type-mono-fontfamily: JetBrains Mono, SF Mono, Consolas, monospace;
+  --type-mono-fontsize: 0.875rem;
+  --type-mono-fontweight: 500;
+  --type-mono-lineheight: 1.4;
+  --type-mono-letterspacing: 0em;
+
+  /* Spacing */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 2rem;
+  --space-xl: 6.25rem;
+
+  /* Radius */
+  --radius-none: 0px;
+  --radius-sm: 0.25rem;
+  --radius-md: 0.375rem;
+  --radius-lg: 0.5rem;
+  --radius-full: 9999px;
+}

@@ -1,7 +1,31 @@
-# Design System Inspired by PlayStation
+# PlayStation
 
-> Category: Media & Consumer
-> Gaming console retail. Three-surface channel layout, quiet-authority display type, cyan hover-scale.
+> Category: Gaming
+>
+> Ecossistema PlayStation de consoles, jogos, serviços, acessórios e experiências imersivas.
+
+## Palette
+
+- **primary:** `#0070cc`
+- **secondary:** `#1eaedb`
+- **tertiary:** `#0070cc`
+- **neutral:** `#cccccc`
+- **surface:** `#ffffff`
+- **text:** `#0070cc`
+- **text-muted:** `#cccccc`
+- **border:** `#f5f7fa`
+- **accent:** `#0070cc`
+- **success:** `#0070cc`
+- **error:** `#d53b00`
+- **playstation-blue:** `#0070cc`
+- **console-black:** `#000000`
+- **playstation-cyan:** `#1eaedb`
+- **link-hover-blue:** `#1883fd`
+- **dark-link-blue:** `#0068bd`
+- **paper-white:** `#ffffff`
+- **ice-mist:** `#f5f7fa`
+
+# Design System Inspired by PlayStation
 
 ## 1. Visual Theme & Atmosphere
 
@@ -365,3 +389,6 @@ When refining existing screens generated with this design system:
 6. **Audit casing.** Sentence case and title case only. No ALL-CAPS labels, buttons, or kickers. If you see uppercase, convert it.
 7. **Audit shadow weight.** Shadow opacity should land on 0.06 / 0.08 / 0.16 / 0.8 — nothing in between. If you see 0.1, 0.2, 0.3, 0.5 drop shadows, correct to the nearest declared tier.
 8. **Audit whitespace.** If two modules feel "competitive" (fighting for attention), add 48–96px of vertical breathing room. PlayStation's gallery-pace rhythm is non-negotiable.
+
+---
+<!-- migrated from apps/design/src/data/designs/playstation/DESIGN.md -->

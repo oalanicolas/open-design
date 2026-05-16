@@ -1,0 +1,77 @@
+/**
+ * renault — Design Tokens
+ * Auto-generated from apps/design/src/data/designs/renault/DESIGN.md
+ * Source of truth: upstream YAML frontmatter. Do not edit by hand.
+ * Regenerate via `node scripts/migrate-from-apps-design.mjs --apply`.
+ */
+
+:root {
+  /* Colors */
+  --color-primary: #000000;
+  --color-secondary: #1883fd;
+  --color-tertiary: #efdf00;
+  --color-neutral: #d1d1d1;
+  --color-surface: #ffffff;
+  --color-text: #000000;
+  --color-text-muted: #d1d1d1;
+  --color-border: #d9d9d6;
+  --color-accent: #efdf00;
+  --color-success: #8dc572;
+  --color-error: #be6464;
+  --color-renault-yellow: #efdf00;
+  --color-absolute-black: #000000;
+  --color-pure-white: #ffffff;
+  --color-soft-yellow: #f8eb4c;
+  --color-renault-blue: #1883fd;
+  --color-warm-gray: #d9d9d6;
+  --color-charcoal: #222222;
+  --color-pale-silver: #f2f2f2;
+  --color-border-gray: #d1d1d1;
+  --color-success-green: #8dc572;
+
+  /* Typography */
+  --type-h1-fontfamily: Inter, ui-sans-serif, system-ui, sans-serif;
+  --type-h1-fontsize: 48px;
+  --type-h1-fontweight: 600;
+  --type-h1-lineheight: 1.1;
+  --type-h1-letterspacing: -0.04em;
+  --type-h2-fontfamily: Inter, ui-sans-serif, system-ui, sans-serif;
+  --type-h2-fontsize: 36px;
+  --type-h2-fontweight: 600;
+  --type-h2-lineheight: 1.15;
+  --type-h2-letterspacing: -0.03em;
+  --type-h3-fontfamily: Inter, ui-sans-serif, system-ui, sans-serif;
+  --type-h3-fontsize: 24px;
+  --type-h3-fontweight: 600;
+  --type-h3-lineheight: 1.25;
+  --type-h3-letterspacing: -0.02em;
+  --type-body-fontfamily: Inter, ui-sans-serif, system-ui, sans-serif;
+  --type-body-fontsize: 16px;
+  --type-body-fontweight: 400;
+  --type-body-lineheight: 1.5;
+  --type-body-letterspacing: 0em;
+  --type-label-fontfamily: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --type-label-fontsize: 12px;
+  --type-label-fontweight: 600;
+  --type-label-lineheight: 1.25;
+  --type-label-letterspacing: 0.08em;
+  --type-mono-fontfamily: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --type-mono-fontsize: 13px;
+  --type-mono-fontweight: 500;
+  --type-mono-lineheight: 1.45;
+  --type-mono-letterspacing: 0em;
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+
+  /* Radius */
+  --radius-none: 0px;
+  --radius-sm: 2px;
+  --radius-md: 0px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+}

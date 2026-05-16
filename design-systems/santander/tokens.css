@@ -1,0 +1,177 @@
+/**
+ * santander — Design Tokens
+ * Auto-generated from apps/design/src/data/designs/santander/DESIGN.md
+ * Source of truth: upstream YAML frontmatter. Do not edit by hand.
+ * Regenerate via `node scripts/migrate-from-apps-design.mjs --apply`.
+ */
+
+:root {
+  /* Colors */
+  --color-primary: #cc0000;
+  --color-secondary: #222222;
+  --color-tertiary: #990000;
+  --color-neutral: #f5f9fb;
+  --color-surface: #ffffff;
+  --color-text: #222222;
+  --color-text-muted: #444444;
+  --color-border: #767676;
+  --color-error: #f14c4c;
+  --color-success: #739e41;
+  --color-brand-red: #cc0000;
+  --color-brand-red-dark: #990000;
+  --color-brand-red-soft: #fde5e5;
+  --color-focus-blue: #5ab8ca;
+  --color-focus-ring: #bde3ea;
+  --color-surface-blue-tint: #eef6f8;
+  --color-surface-card-soft: #f5f9fb;
+  --color-surface-panel-blue: #cedee7;
+  --color-border-muted: #cccccc;
+  --color-border-strong: #444444;
+  --color-black: #000000;
+  --color-white: #ffffff;
+  --color-warning: #f2a51a;
+  --color-orange: #f88200;
+  --color-aqua-muted: #9bc3d3;
+  --color-magenta: #9e3667;
+  --color-sand: #ae9576;
+
+  /* Typography */
+  --type-display-hero-fontfamily: SantanderHeadline, Open Sans, Helvetica, Arial, sans-serif;
+  --type-display-hero-fontsize: 80px;
+  --type-display-hero-fontweight: 400;
+  --type-display-hero-lineheight: 96px;
+  --type-display-hero-letterspacing: 0em;
+  --type-display-large-fontfamily: SantanderHeadline, Open Sans, Helvetica, Arial, sans-serif;
+  --type-display-large-fontsize: 72px;
+  --type-display-large-fontweight: 400;
+  --type-display-large-lineheight: 80px;
+  --type-display-large-letterspacing: 0em;
+  --type-section-heading-fontfamily: SantanderHeadline, Open Sans, Helvetica, Arial, sans-serif;
+  --type-section-heading-fontsize: 40px;
+  --type-section-heading-fontweight: 400;
+  --type-section-heading-lineheight: 56px;
+  --type-section-heading-letterspacing: 0em;
+  --type-subheading-large-fontfamily: SantanderHeadline, Open Sans, Helvetica, Arial, sans-serif;
+  --type-subheading-large-fontsize: 34px;
+  --type-subheading-large-fontweight: 400;
+  --type-subheading-large-lineheight: 51px;
+  --type-subheading-large-letterspacing: 0em;
+  --type-subheading-fontfamily: SantanderHeadline, Open Sans, Helvetica, Arial, sans-serif;
+  --type-subheading-fontsize: 24px;
+  --type-subheading-fontweight: 400;
+  --type-subheading-lineheight: 32px;
+  --type-subheading-letterspacing: 0em;
+  --type-body-large-fontfamily: SantanderMicroText, SantanderText, Open Sans, Helvetica, Arial, sans-serif;
+  --type-body-large-fontsize: 18px;
+  --type-body-large-fontweight: 400;
+  --type-body-large-lineheight: 28px;
+  --type-body-large-letterspacing: 0em;
+  --type-body-fontfamily: SantanderMicroText, SantanderText, Open Sans, Helvetica, Arial, sans-serif;
+  --type-body-fontsize: 16px;
+  --type-body-fontweight: 400;
+  --type-body-lineheight: 24px;
+  --type-body-letterspacing: 0em;
+  --type-body-small-fontfamily: SantanderMicroText, SantanderText, Open Sans, Helvetica, Arial, sans-serif;
+  --type-body-small-fontsize: 14px;
+  --type-body-small-fontweight: 400;
+  --type-body-small-lineheight: 18px;
+  --type-body-small-letterspacing: 0em;
+  --type-button-fontfamily: SantanderMicroText, sans-serif;
+  --type-button-fontsize: 16px;
+  --type-button-fontweight: 400;
+  --type-button-lineheight: 24px;
+  --type-button-letterspacing: 0em;
+  --type-button-small-fontfamily: SantanderMicroText, sans-serif;
+  --type-button-small-fontsize: 14px;
+  --type-button-small-fontweight: 400;
+  --type-button-small-lineheight: 18px;
+  --type-button-small-letterspacing: 0em;
+  --type-link-fontfamily: SantanderMicroText, sans-serif;
+  --type-link-fontsize: 16px;
+  --type-link-fontweight: 400;
+  --type-link-lineheight: 24px;
+  --type-link-letterspacing: 0em;
+  --type-caption-fontfamily: SantanderMicroText, SantanderText, Open Sans, Helvetica, Arial, sans-serif;
+  --type-caption-fontsize: 14px;
+  --type-caption-fontweight: 400;
+  --type-caption-lineheight: 18px;
+  --type-caption-letterspacing: 0em;
+  --type-caption-small-fontfamily: SantanderMicroText, SantanderText, Open Sans, Helvetica, Arial, sans-serif;
+  --type-caption-small-fontsize: 13px;
+  --type-caption-small-fontweight: 400;
+  --type-caption-small-lineheight: 16px;
+  --type-caption-small-letterspacing: 0em;
+  --type-micro-fontfamily: SantanderMicroText, SantanderText, Open Sans, Helvetica, Arial, sans-serif;
+  --type-micro-fontsize: 12px;
+  --type-micro-fontweight: 400;
+  --type-micro-lineheight: 16px;
+  --type-micro-letterspacing: 0em;
+  --type-icon-fontfamily: SantanderIcons, icon-family;
+  --type-icon-fontsize: 16px;
+  --type-icon-fontweight: 400;
+  --type-icon-lineheight: 16px;
+  --type-icon-letterspacing: 0em;
+  --type-h1-fontfamily: SantanderHeadline, Open Sans, Helvetica, Arial, sans-serif;
+  --type-h1-fontsize: 72px;
+  --type-h1-fontweight: 400;
+  --type-h1-lineheight: 80px;
+  --type-h1-letterspacing: 0em;
+  --type-h2-fontfamily: SantanderHeadline, Open Sans, Helvetica, Arial, sans-serif;
+  --type-h2-fontsize: 40px;
+  --type-h2-fontweight: 400;
+  --type-h2-lineheight: 56px;
+  --type-h2-letterspacing: 0em;
+  --type-h3-fontfamily: SantanderHeadline, Open Sans, Helvetica, Arial, sans-serif;
+  --type-h3-fontsize: 24px;
+  --type-h3-fontweight: 400;
+  --type-h3-lineheight: 32px;
+  --type-h3-letterspacing: 0em;
+  --type-h4-fontfamily: SantanderMicroText, SantanderText, Open Sans, Helvetica, Arial, sans-serif;
+  --type-h4-fontsize: 18px;
+  --type-h4-fontweight: 700;
+  --type-h4-lineheight: 28px;
+  --type-h4-letterspacing: 0em;
+  --type-body-lg-fontfamily: SantanderMicroText, SantanderText, Open Sans, Helvetica, Arial, sans-serif;
+  --type-body-lg-fontsize: 18px;
+  --type-body-lg-fontweight: 400;
+  --type-body-lg-lineheight: 28px;
+  --type-body-lg-letterspacing: 0em;
+  --type-body-md-fontfamily: SantanderMicroText, SantanderText, Open Sans, Helvetica, Arial, sans-serif;
+  --type-body-md-fontsize: 16px;
+  --type-body-md-fontweight: 400;
+  --type-body-md-lineheight: 24px;
+  --type-body-md-letterspacing: 0em;
+  --type-body-sm-fontfamily: SantanderMicroText, SantanderText, Open Sans, Helvetica, Arial, sans-serif;
+  --type-body-sm-fontsize: 14px;
+  --type-body-sm-fontweight: 400;
+  --type-body-sm-lineheight: 18px;
+  --type-body-sm-letterspacing: 0em;
+  --type-label-fontfamily: SantanderMicroText, SantanderText, Open Sans, Helvetica, Arial, sans-serif;
+  --type-label-fontsize: 14px;
+  --type-label-fontweight: 400;
+  --type-label-lineheight: 18px;
+  --type-label-letterspacing: 0em;
+  --type-mono-fontfamily: Consolas, Courier New, monospace;
+  --type-mono-fontsize: 14px;
+  --type-mono-fontweight: 400;
+  --type-mono-lineheight: 18px;
+  --type-mono-letterspacing: 0em;
+
+  /* Spacing */
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+  --space-xxl: 48px;
+
+  /* Radius */
+  --radius-none: 0px;
+  --radius-xs: 1px;
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 8px;
+  --radius-xl: 20px;
+  --radius-full: 9999px;
+}

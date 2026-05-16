@@ -1,7 +1,26 @@
-# Design System Inspired by Figma
+# Figma
 
-> Category: Design & Creative
-> Collaborative design tool. Vibrant multi-color, playful yet professional.
+> Category: Design System
+>
+> Figma is the leading collaborative design platform for building meaningful products.
+
+## Palette
+
+- **primary:** `#000000`
+- **secondary:** `#666666`
+- **tertiary:** `#000000`
+- **neutral:** `#666666`
+- **surface:** `#ffffff`
+- **text:** `#000000`
+- **text-muted:** `#666666`
+- **border:** `#e5e5e5`
+- **accent:** `#000000`
+- **success:** `#000000`
+- **error:** `#666666`
+- **pure-black:** `#000000`
+- **pure-white:** `#ffffff`
+
+# Design System Inspired by Figma
 
 ## 1. Visual Theme & Atmosphere
 
@@ -221,3 +240,6 @@ What makes Figma distinctive beyond the variable font is its circle-and-pill geo
 3. Dashed focus outlines, not solid
 4. Letter-spacing is always negative on body, always positive on mono labels
 5. Pill (50px) for buttons/tabs, circle (50%) for icon buttons
+
+---
+<!-- migrated from apps/design/src/data/designs/figma/DESIGN.md -->

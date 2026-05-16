@@ -1,7 +1,31 @@
-# Design System Inspired by Starbucks
+# Starbucks
 
-> Category: E-Commerce & Retail
-> Global coffee retail brand. Four-tier green system, warm cream canvas, full-pill buttons.
+> Category: Consumer
+>
+> Coffee retail experience for handcrafted drinks, rewards, ordering, stores, and gift cards.
+
+## Palette
+
+- **primary:** `#00754a`
+- **secondary:** `#1e3932`
+- **tertiary:** `#00754a`
+- **neutral:** `#f2f0eb`
+- **surface:** `#ffffff`
+- **text:** `#00754a`
+- **text-muted:** `#f2f0eb`
+- **border:** `#f2f0eb`
+- **accent:** `#00754a`
+- **success:** `#00754a`
+- **error:** `#cba258`
+- **starbucks-green:** `#006241`
+- **green-accent:** `#00754a`
+- **house-green:** `#1e3932`
+- **green-uplift:** `#2b5148`
+- **green-light:** `#d4e9e2`
+- **gold:** `#cba258`
+- **gold-light:** `#dfc49d`
+
+# Design System Inspired by Starbucks
 
 ## 1. Visual Theme & Atmosphere
 
@@ -581,3 +605,6 @@ When refining existing screens generated with this design system:
 - Form error-state full styling (red border weight, icon placement) visible on the tint token but not exhaustively extracted
 - Careers-page specific components (cup-name card, search radio grid) are referenced in token names but not covered by this extraction
 - Starbucks Visa Card / Starbucks-Card (SVC) detailed mockup specs are hinted at by `--svcRoundedCorners` and `--svcShadowFilter` tokens but not fully documented
+
+---
+<!-- migrated from apps/design/src/data/designs/starbucks/DESIGN.md -->

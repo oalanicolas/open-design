@@ -1,7 +1,31 @@
-# Design System Inspired by Lovable
+# Lovable
 
-> Category: Developer Tools
-> AI full-stack builder. Playful gradients, friendly dev aesthetic.
+> Category: AI & LLM
+>
+> Dark Editorial · Extracted Design System. Create apps and websites by chatting with AI
+
+## Palette
+
+- **primary:** `#1c1c1c`
+- **secondary:** `#eceae4`
+- **tertiary:** `#3b82f6`
+- **neutral:** `#eceae4`
+- **surface:** `#f7f4ed`
+- **text:** `#1c1c1c`
+- **text-muted:** `#eceae4`
+- **border:** `#eceae4`
+- **accent:** `#3b82f6`
+- **success:** `#3b82f6`
+- **error:** `#eceae4`
+- **cream:** `#f7f4ed`
+- **charcoal:** `#1c1c1c`
+- **off-white:** `#fcfbf8`
+- **charcoal-100:** `#1c1c1c`
+- **muted-gray:** `#5f5f5d`
+- **light-cream:** `#eceae4`
+- **cream-surface:** `#f7f4ed`
+
+# Design System Inspired by Lovable
 
 ## 1. Visual Theme & Atmosphere
 
@@ -299,3 +323,6 @@ What makes Lovable's visual system distinctive is its opacity-driven depth model
 5. Two weights: 400 (everything except headings) and 600 (headings)
 6. The inset shadow on dark buttons is the signature detail — don't skip it
 7. Camera Plain Variable at weight 480 is for special display moments only
+
+---
+<!-- migrated from apps/design/src/data/designs/lovable/DESIGN.md -->

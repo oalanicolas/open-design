@@ -1,0 +1,125 @@
+/**
+ * n8n — Design Tokens
+ * Auto-generated from apps/design/src/data/designs/n8n/DESIGN.md
+ * Source of truth: upstream YAML frontmatter. Do not edit by hand.
+ * Regenerate via `node scripts/migrate-from-apps-design.mjs --apply`.
+ */
+
+:root {
+  /* Colors */
+  --color-primary: #ee4f27;
+  --color-secondary: #077ac7;
+  --color-tertiary: #6b21ef;
+  --color-neutral: #1b1728;
+  --color-surface: #0e0918;
+  --color-text: #d1cece;
+  --color-text-muted: #9ca3af;
+  --color-border: #1f192a;
+  --color-error: #d91616;
+  --color-success: #35a670;
+  --color-brand-orange-bright: #fd8925;
+  --color-brand-red-hot: #ff0c00;
+  --color-brand-amber: #ff9b26;
+  --color-brand-purple-bright: #a06ff6;
+  --color-navy-deep: #0e0918;
+  --color-navy-card: #1b1728;
+  --color-navy-elevated: #1f192a;
+  --color-navy-hover: #272333;
+  --color-warm-rust: #432d33;
+  --color-cool-graphite: #191422;
+  --color-white: #ffffff;
+  --color-white-soft: #d1cece;
+
+  /* Typography */
+  --type-display-hero-fontfamily: geomanist, ui-sans-serif, system-ui, sans-serif;
+  --type-display-hero-fontsize: 72px;
+  --type-display-hero-fontweight: 300;
+  --type-display-hero-lineheight: 100%;
+  --type-display-hero-letterspacing: -0.02em;
+  --type-display-large-fontfamily: geomanist, ui-sans-serif, system-ui, sans-serif;
+  --type-display-large-fontsize: 54px;
+  --type-display-large-fontweight: 300;
+  --type-display-large-lineheight: 100%;
+  --type-display-large-letterspacing: -0.02em;
+  --type-section-heading-fontfamily: geomanist, ui-sans-serif, system-ui, sans-serif;
+  --type-section-heading-fontsize: 48px;
+  --type-section-heading-fontweight: 300;
+  --type-section-heading-lineheight: 1.1;
+  --type-section-heading-letterspacing: -0.02em;
+  --type-subheading-large-fontfamily: geomanist, ui-sans-serif, system-ui, sans-serif;
+  --type-subheading-large-fontsize: 38px;
+  --type-subheading-large-fontweight: 300;
+  --type-subheading-large-lineheight: 1.2;
+  --type-subheading-large-letterspacing: -0.02em;
+  --type-subheading-fontfamily: geomanist, ui-sans-serif, system-ui, sans-serif;
+  --type-subheading-fontsize: 32px;
+  --type-subheading-fontweight: 300;
+  --type-subheading-lineheight: 1.25;
+  --type-subheading-letterspacing: -0.02em;
+  --type-body-large-fontfamily: geomanist, ui-sans-serif, system-ui, sans-serif;
+  --type-body-large-fontsize: 20px;
+  --type-body-large-fontweight: 300;
+  --type-body-large-lineheight: 1.25;
+  --type-body-large-letterspacing: 0em;
+  --type-body-fontfamily: geomanist, ui-sans-serif, system-ui, sans-serif;
+  --type-body-fontsize: 16px;
+  --type-body-fontweight: 400;
+  --type-body-lineheight: 1.5;
+  --type-body-letterspacing: 0em;
+  --type-body-small-fontfamily: geomanist, ui-sans-serif, system-ui, sans-serif;
+  --type-body-small-fontsize: 15px;
+  --type-body-small-fontweight: 400;
+  --type-body-small-lineheight: 1.5;
+  --type-body-small-letterspacing: 0em;
+  --type-button-fontfamily: geomanist, ui-sans-serif, system-ui, sans-serif;
+  --type-button-fontsize: 16px;
+  --type-button-fontweight: 400;
+  --type-button-lineheight: 1;
+  --type-button-letterspacing: 0em;
+  --type-button-small-fontfamily: geomanist, ui-sans-serif, system-ui, sans-serif;
+  --type-button-small-fontsize: 14px;
+  --type-button-small-fontweight: 400;
+  --type-button-small-lineheight: 1;
+  --type-button-small-letterspacing: 0em;
+  --type-link-fontfamily: geomanist, ui-sans-serif, system-ui, sans-serif;
+  --type-link-fontsize: 16px;
+  --type-link-fontweight: 400;
+  --type-link-lineheight: 1.5;
+  --type-link-letterspacing: 0em;
+  --type-caption-fontfamily: geomanist, ui-sans-serif, system-ui, sans-serif;
+  --type-caption-fontsize: 14px;
+  --type-caption-fontweight: 400;
+  --type-caption-lineheight: 1.5;
+  --type-caption-letterspacing: 0em;
+  --type-caption-small-fontfamily: geomanist, ui-sans-serif, system-ui, sans-serif;
+  --type-caption-small-fontsize: 12px;
+  --type-caption-small-fontweight: 400;
+  --type-caption-small-lineheight: 1.4;
+  --type-caption-small-letterspacing: 0em;
+  --type-emphasis-book-fontfamily: geomanist-book, ui-sans-serif, system-ui, sans-serif;
+  --type-emphasis-book-fontsize: 16px;
+  --type-emphasis-book-fontweight: 400;
+  --type-emphasis-book-lineheight: 1.5;
+  --type-emphasis-book-letterspacing: 0em;
+  --type-code-body-fontfamily: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, Courier New, monospace;
+  --type-code-body-fontsize: 16px;
+  --type-code-body-fontweight: 400;
+  --type-code-body-lineheight: 1.5;
+  --type-code-body-letterspacing: 0em;
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+
+  /* Radius */
+  --radius-none: 0px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+}

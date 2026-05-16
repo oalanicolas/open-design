@@ -1,7 +1,31 @@
-# Design System Inspired by Ollama
+# Ollama
 
-> Category: AI & LLM
-> Run LLMs locally. Terminal-first, monochrome simplicity.
+> Category: Design System
+>
+> Ollama is the easiest way to automate your work using open models, while keeping your data safe.
+
+## Palette
+
+- **primary:** `#e5e5e5`
+- **secondary:** `#e5e5e5`
+- **tertiary:** `#3b82f6`
+- **neutral:** `#e5e5e5`
+- **surface:** `#ffffff`
+- **text:** `#000000`
+- **text-muted:** `#e5e5e5`
+- **border:** `#e5e5e5`
+- **accent:** `#3b82f6`
+- **success:** `#3b82f6`
+- **error:** `#e5e5e5`
+- **pure-black:** `#000000`
+- **near-black:** `#262626`
+- **darkest-surface:** `#090909`
+- **pure-white:** `#ffffff`
+- **snow:** `#fafafa`
+- **light-gray:** `#e5e5e5`
+- **stone:** `#737373`
+
+# Design System Inspired by Ollama
 
 ## 1. Visual Theme & Atmosphere
 
@@ -268,3 +292,6 @@ What makes Ollama distinctive is the combination of SF Pro Rounded (Apple's roun
 4. Shadows are always zero — never add them
 5. Weight is always 400 or 500 — never bold
 6. If something feels too decorated, remove it — less is always more for Ollama
+
+---
+<!-- migrated from apps/design/src/data/designs/ollama/DESIGN.md -->

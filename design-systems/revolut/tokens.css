@@ -1,0 +1,156 @@
+/**
+ * revolut — Design Tokens
+ * Auto-generated from apps/design/src/data/designs/revolut/DESIGN.md
+ * Source of truth: upstream YAML frontmatter. Do not edit by hand.
+ * Regenerate via `node scripts/migrate-from-apps-design.mjs --apply`.
+ */
+
+:root {
+  /* Colors */
+  --color-primary: #191c1f;
+  --color-secondary: #00a87e;
+  --color-secondary-foreground: #191c1f;
+  --color-tertiary: #e23b4a;
+  --color-neutral: #8d969e;
+  --color-background: #f4f4f4;
+  --color-foreground: #191c1f;
+  --color-surface: #f4f4f4;
+  --color-surface-foreground: #191c1f;
+  --color-card: #f4f4f4;
+  --color-card-foreground: #191c1f;
+  --color-popover: #f4f4f4;
+  --color-popover-foreground: #191c1f;
+  --color-muted-foreground: #8d969e;
+  --color-accent: #e23b4a;
+  --color-destructive: #e23b4a;
+  --color-border: #ffffff;
+  --color-input: #f4f4f4;
+  --color-ring: #e23b4a;
+  --color-success: #00a87e;
+  --color-info: #191c1f;
+  --color-chart-1: #e23b4a;
+  --color-chart-2: #191c1f;
+  --color-chart-3: #e23b4a;
+  --color-chart-4: #8d969e;
+  --color-chart-5: #8d969e;
+  --color-surface-container-low: #f4f4f4;
+  --color-surface-container: #f4f4f4;
+  --color-surface-container-high: #ffffff;
+  --color-surface-container-highest: #ffffff;
+  --color-surface-bright: #e23b4a;
+  --color-surface-dim: #8d969e;
+  --color-surface-inverse: #191c1f;
+  --color-surface-inverse-foreground: #f4f4f4;
+  --color-primary-deep: #191c1f;
+  --color-primary-soft: #191c1f;
+  --color-paper: #f4f4f4;
+  --color-paper-deep: #ffffff;
+  --color-ink: #191c1f;
+  --color-ink-soft: #191c1f;
+  --color-ink-muted: #8d969e;
+  --color-revolut-dark: #191c1f;
+  --color-pure-white: #ffffff;
+  --color-light-surface: #f4f4f4;
+  --color-revolut-blue: #494fdf;
+  --color-action-blue: #4f55f1;
+  --color-blue-text: #376cd5;
+  --color-danger-red: #e23b4a;
+  --color-deep-pink: #e61e49;
+  --color-warning-orange: #ec7e00;
+  --color-yellow: #b09000;
+
+  /* Dark colors */
+  --color-dark-background: #0b0b0b;
+  --color-dark-foreground: #e6e3e0;
+  --color-dark-primary: #191c1f;
+  --color-dark-card: #131313;
+  --color-dark-card-foreground: #e6e3e0;
+  --color-dark-muted: #1d1d1d;
+  --color-dark-muted-foreground: #a6a3a0;
+  --color-dark-border: #e6e3e01a;
+
+  /* Fonts */
+  --font-display: 'Aeonik Pro', Arial, sans-serif;
+  --font-body: 'Aeonik Pro', Arial, sans-serif;
+  --font-eyebrow: 'Aeonik Pro', Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-sans: 'Aeonik Pro', Arial, sans-serif;
+
+  /* Typography */
+  --type-h1-fontfamily: Inter, ui-sans-serif, system-ui, sans-serif;
+  --type-h1-fontsize: 48px;
+  --type-h1-fontweight: 600;
+  --type-h1-lineheight: 1.1;
+  --type-h1-letterspacing: -0.04em;
+  --type-h2-fontfamily: Inter, ui-sans-serif, system-ui, sans-serif;
+  --type-h2-fontsize: 36px;
+  --type-h2-fontweight: 600;
+  --type-h2-lineheight: 1.15;
+  --type-h2-letterspacing: -0.03em;
+  --type-h3-fontfamily: Inter, ui-sans-serif, system-ui, sans-serif;
+  --type-h3-fontsize: 24px;
+  --type-h3-fontweight: 600;
+  --type-h3-lineheight: 1.25;
+  --type-h3-letterspacing: -0.02em;
+  --type-body-fontfamily: Inter, ui-sans-serif, system-ui, sans-serif;
+  --type-body-fontsize: 16px;
+  --type-body-fontweight: 400;
+  --type-body-lineheight: 1.5;
+  --type-body-letterspacing: 0em;
+  --type-label-fontfamily: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --type-label-fontsize: 12px;
+  --type-label-fontweight: 600;
+  --type-label-lineheight: 1.25;
+  --type-label-letterspacing: 0.08em;
+  --type-mono-fontfamily: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --type-mono-fontsize: 13px;
+  --type-mono-fontweight: 500;
+  --type-mono-lineheight: 1.45;
+  --type-mono-letterspacing: 0em;
+
+  /* Spacing */
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-14: 56px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-xs: 10px;
+  --space-sm: 14px;
+  --space-md: 24px;
+  --space-lg: 26px;
+  --space-xl: 32px;
+  --space-2xl: 34px;
+  --space-3xl: 48px;
+  --space-4xl: 56px;
+  --space-2-5: 10px;
+  --space-3-5: 14px;
+
+  /* Radius */
+  --radius-none: 0px;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-rui-button-shadow-color: rgb(var(--rui-color-channel-blue) / 0.45);
+  --shadow-website-shadow-level-5: 0 14px 28px 0 rgba(25,28,31,0.04),0 8px 16px 0 rgba(25,28,31,0.04),0 -1px 0 0 rgba(25,28,31,0.04);
+
+  /* Shadows inset */
+  --shadow-inset-hairline: 0 0 0 0.125rem rgb(var(--rui-color-channel-blue) / 0.5) inset,0 0 0 0.225rem var(--rui-color-background) inset;
+
+  /* Motion */
+  --motion-duration-faster: 150ms;
+  --motion-duration-fast: 200ms;
+  --motion-duration-normal: 300ms;
+  --motion-duration-gentle: 350ms;
+  --motion-duration-slow: 600ms;
+  --motion-ease-decelerate-mid: cubic-bezier(0.35,0.00,0.00,1.00);
+
+  /* Elevation */
+  --elev-flat: none;
+  --elev-raised: 0 0 0 0.125rem rgb(var(--rui-color-channel-blue) / 0.5) inset,0 0 0 0.225rem var(--rui-color-background) inset;
+  --elev-floating: var(--rui-shadow-focus);
+}

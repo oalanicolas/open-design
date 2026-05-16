@@ -1,7 +1,30 @@
-# Design System Inspired by Warp
+# Warp
 
-> Category: Developer Tools
-> Modern terminal. Dark IDE-like interface, block-based command UI.
+> Category: Dev Tools
+>
+> Warp is the platform for agentic development — a modern terminal and cloud agent platform used by 700K+ developers at leading enterprises.
+
+## Palette
+
+- **primary:** `#353534`
+- **secondary:** `#868584`
+- **tertiary:** `#353534`
+- **neutral:** `#868584`
+- **surface:** `#faf9f6`
+- **text:** `#353534`
+- **text-muted:** `#868584`
+- **border:** `#ffffff`
+- **accent:** `#353534`
+- **success:** `#353534`
+- **error:** `#868584`
+- **warm-parchment:** `#faf9f6`
+- **earth-gray:** `#353534`
+- **stone-gray:** `#868584`
+- **ash-gray:** `#afaeac`
+- **purple-tint-gray:** `#666469`
+- **muted-purple:** `#666469`
+
+# Design System Inspired by Warp
 
 ## 1. Visual Theme & Atmosphere
 
@@ -254,3 +277,6 @@ When refining existing screens generated with this design system:
 3. Check that Matter Regular (400) is the default weight — Medium (500) only for emphasis
 4. Confirm uppercase labels have wide letter-spacing (1.4px–2.4px) — tight uppercase feels wrong here
 5. The overall tone should feel warm and calm, like a well-designed magazine — not aggressive or tech-flashy
+
+---
+<!-- migrated from apps/design/src/data/designs/warp/DESIGN.md -->

@@ -1,0 +1,126 @@
+/**
+ * claude — Design Tokens
+ * Auto-generated from apps/design/src/data/designs/claude/DESIGN.md
+ * Source of truth: upstream YAML frontmatter. Do not edit by hand.
+ * Regenerate via `node scripts/migrate-from-apps-design.mjs --apply`.
+ */
+
+:root {
+  /* Colors */
+  --color-primary: #cc785c;
+  --color-primary-active: #a9583e;
+  --color-primary-disabled: #e6dfd8;
+  --color-ink: #141413;
+  --color-body: #3d3d3a;
+  --color-body-strong: #252523;
+  --color-muted: #6c6a64;
+  --color-muted-soft: #8e8b82;
+  --color-hairline: #e6dfd8;
+  --color-hairline-soft: #ebe6df;
+  --color-canvas: #faf9f5;
+  --color-surface-soft: #f5f0e8;
+  --color-surface-card: #efe9de;
+  --color-surface-cream-strong: #e8e0d2;
+  --color-surface-dark: #181715;
+  --color-surface-dark-elevated: #252320;
+  --color-surface-dark-soft: #1f1e1b;
+  --color-on-primary: #ffffff;
+  --color-on-dark: #faf9f5;
+  --color-on-dark-soft: #a09d96;
+  --color-accent-teal: #5db8a6;
+  --color-accent-amber: #e8a55a;
+  --color-success: #5db872;
+  --color-warning: #d4a017;
+  --color-error: #c64545;
+
+  /* Typography */
+  --type-display-xl-fontfamily: Copernicus, Tiempos Headline, serif;
+  --type-display-xl-fontsize: 64px;
+  --type-display-xl-fontweight: 400;
+  --type-display-xl-lineheight: 1.05;
+  --type-display-xl-letterspacing: -1.5px;
+  --type-display-lg-fontfamily: Copernicus, Tiempos Headline, serif;
+  --type-display-lg-fontsize: 48px;
+  --type-display-lg-fontweight: 400;
+  --type-display-lg-lineheight: 1.1;
+  --type-display-lg-letterspacing: -1px;
+  --type-display-md-fontfamily: Copernicus, Tiempos Headline, serif;
+  --type-display-md-fontsize: 36px;
+  --type-display-md-fontweight: 400;
+  --type-display-md-lineheight: 1.15;
+  --type-display-md-letterspacing: -0.5px;
+  --type-display-sm-fontfamily: Copernicus, Tiempos Headline, serif;
+  --type-display-sm-fontsize: 28px;
+  --type-display-sm-fontweight: 400;
+  --type-display-sm-lineheight: 1.2;
+  --type-display-sm-letterspacing: -0.3px;
+  --type-title-lg-fontfamily: StyreneB, Inter, sans-serif;
+  --type-title-lg-fontsize: 22px;
+  --type-title-lg-fontweight: 500;
+  --type-title-lg-lineheight: 1.3;
+  --type-title-lg-letterspacing: 0;
+  --type-title-md-fontfamily: StyreneB, Inter, sans-serif;
+  --type-title-md-fontsize: 18px;
+  --type-title-md-fontweight: 500;
+  --type-title-md-lineheight: 1.4;
+  --type-title-md-letterspacing: 0;
+  --type-title-sm-fontfamily: StyreneB, Inter, sans-serif;
+  --type-title-sm-fontsize: 16px;
+  --type-title-sm-fontweight: 500;
+  --type-title-sm-lineheight: 1.4;
+  --type-title-sm-letterspacing: 0;
+  --type-body-md-fontfamily: StyreneB, Inter, sans-serif;
+  --type-body-md-fontsize: 16px;
+  --type-body-md-fontweight: 400;
+  --type-body-md-lineheight: 1.55;
+  --type-body-md-letterspacing: 0;
+  --type-body-sm-fontfamily: StyreneB, Inter, sans-serif;
+  --type-body-sm-fontsize: 14px;
+  --type-body-sm-fontweight: 400;
+  --type-body-sm-lineheight: 1.55;
+  --type-body-sm-letterspacing: 0;
+  --type-caption-fontfamily: StyreneB, Inter, sans-serif;
+  --type-caption-fontsize: 13px;
+  --type-caption-fontweight: 500;
+  --type-caption-lineheight: 1.4;
+  --type-caption-letterspacing: 0;
+  --type-caption-uppercase-fontfamily: StyreneB, Inter, sans-serif;
+  --type-caption-uppercase-fontsize: 12px;
+  --type-caption-uppercase-fontweight: 500;
+  --type-caption-uppercase-lineheight: 1.4;
+  --type-caption-uppercase-letterspacing: 1.5px;
+  --type-code-fontfamily: JetBrains Mono, ui-monospace, monospace;
+  --type-code-fontsize: 14px;
+  --type-code-fontweight: 400;
+  --type-code-lineheight: 1.6;
+  --type-code-letterspacing: 0;
+  --type-button-fontfamily: StyreneB, Inter, sans-serif;
+  --type-button-fontsize: 14px;
+  --type-button-fontweight: 500;
+  --type-button-lineheight: 1;
+  --type-button-letterspacing: 0;
+  --type-nav-link-fontfamily: StyreneB, Inter, sans-serif;
+  --type-nav-link-fontsize: 14px;
+  --type-nav-link-fontweight: 500;
+  --type-nav-link-lineheight: 1.4;
+  --type-nav-link-letterspacing: 0;
+
+  /* Spacing */
+  --space-xxs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-xxl: 48px;
+  --space-section: 96px;
+
+  /* Radius */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-pill: 9999px;
+  --radius-full: 9999px;
+}

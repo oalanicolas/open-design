@@ -1,7 +1,31 @@
-# Design System Inspired by MiniMax
+# MiniMax
 
-> Category: AI & LLM
-> AI model provider. Bold dark interface with neon accents.
+> Category: Design System
+>
+> Building AGI with our mission Intelligence with Everyone.
+
+## Palette
+
+- **primary:** `#181e25`
+- **secondary:** `#1456f0`
+- **tertiary:** `#ea5ec1`
+- **neutral:** `#8e8e93`
+- **surface:** `#ffffff`
+- **text:** `#181e25`
+- **text-muted:** `#8e8e93`
+- **border:** `#f0f0f0`
+- **accent:** `#ea5ec1`
+- **success:** `#ea5ec1`
+- **error:** `#ea5ec1`
+- **brand-blue:** `#1456f0`
+- **sky-blue:** `#3daeff`
+- **brand-pink:** `#ea5ec1`
+- **primary-200:** `#bfdbfe`
+- **primary-light:** `#60a5fa`
+- **primary-500:** `#3b82f6`
+- **primary-600:** `#2563eb`
+
+# Design System Inspired by MiniMax
 
 ## 1. Visual Theme & Atmosphere
 
@@ -258,3 +282,6 @@ What makes MiniMax distinctive is its pill-button geometry (9999px radius) for n
 4. DM Sans handles 70% of text — Outfit is display-only, Poppins is mid-tier only
 5. Keep weights moderate (500–600 for headings) — the brand tone is confident but approachable
 6. Large radius cards (20–24px) for products, smaller radius (8–13px) for UI elements
+
+---
+<!-- migrated from apps/design/src/data/designs/minimax/DESIGN.md -->

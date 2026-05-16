@@ -1,0 +1,151 @@
+/**
+ * intercom — Design Tokens
+ * Auto-generated from apps/design/src/data/designs/intercom/DESIGN.md
+ * Source of truth: upstream YAML frontmatter. Do not edit by hand.
+ * Regenerate via `node scripts/migrate-from-apps-design.mjs --apply`.
+ */
+
+:root {
+  /* Colors */
+  --color-primary: #111111;
+  --color-secondary: #fe4c02;
+  --color-secondary-foreground: #111111;
+  --color-tertiary: #ff5600;
+  --color-neutral: #dedbd6;
+  --color-background: #faf9f6;
+  --color-foreground: #111111;
+  --color-surface: #faf9f6;
+  --color-surface-foreground: #111111;
+  --color-card: #faf9f6;
+  --color-card-foreground: #111111;
+  --color-popover: #faf9f6;
+  --color-popover-foreground: #111111;
+  --color-muted-foreground: #dedbd6;
+  --color-accent: #ff5600;
+  --color-destructive: #ff5600;
+  --color-border: #dedbd6;
+  --color-input: #faf9f6;
+  --color-ring: #ff5600;
+  --color-success: #0bdf50;
+  --color-info: #111111;
+  --color-chart-1: #ff5600;
+  --color-chart-2: #111111;
+  --color-chart-3: #ff5600;
+  --color-chart-4: #dedbd6;
+  --color-chart-5: #dedbd6;
+  --color-surface-container-low: #faf9f6;
+  --color-surface-container: #faf9f6;
+  --color-surface-container-high: #dedbd6;
+  --color-surface-container-highest: #dedbd6;
+  --color-surface-bright: #ff5600;
+  --color-surface-dim: #dedbd6;
+  --color-surface-inverse: #111111;
+  --color-surface-inverse-foreground: #faf9f6;
+  --color-primary-deep: #111111;
+  --color-primary-soft: #111111;
+  --color-paper: #faf9f6;
+  --color-paper-deep: #dedbd6;
+  --color-ink: #111111;
+  --color-ink-soft: #111111;
+  --color-ink-muted: #dedbd6;
+  --color-off-black: #111111;
+  --color-pure-white: #ffffff;
+  --color-warm-cream: #faf9f6;
+  --color-fin-orange: #ff5600;
+  --color-report-orange: #fe4c02;
+  --color-report-blue: #65b5ff;
+  --color-report-green: #0bdf50;
+  --color-report-red: #c41c1c;
+  --color-report-pink: #ff2067;
+  --color-report-lime: #b3e01c;
+
+  /* Dark colors */
+  --color-dark-background: #050609;
+  --color-dark-foreground: #eeeeee;
+  --color-dark-primary: #111111;
+  --color-dark-card: #0d0e11;
+  --color-dark-card-foreground: #eeeeee;
+  --color-dark-muted: #17181b;
+  --color-dark-muted-foreground: #aeaeae;
+  --color-dark-border: #eeeeee1a;
+
+  /* Fonts */
+  --font-display: 'MediumLL', Arial, sans-serif;
+  --font-body: 'MediumLL', Arial, sans-serif;
+  --font-eyebrow: 'MediumLL', Arial, sans-serif;
+  --font-mono: 'DmMono', 'DmMono Fallback', 'SaansMono', 'SaansMono Fallback', ui-monospace, monospace;
+  --font-sans: 'MediumLL', Arial, sans-serif;
+
+  /* Typography */
+  --type-h1-fontfamily: Saans;
+  --type-h1-fontsize: 48px;
+  --type-h1-fontweight: 600;
+  --type-h1-lineheight: 1.1;
+  --type-h1-letterspacing: -0.04em;
+  --type-h2-fontfamily: Saans;
+  --type-h2-fontsize: 36px;
+  --type-h2-fontweight: 600;
+  --type-h2-lineheight: 1.15;
+  --type-h2-letterspacing: -0.03em;
+  --type-h3-fontfamily: Saans;
+  --type-h3-fontsize: 24px;
+  --type-h3-fontweight: 600;
+  --type-h3-lineheight: 1.25;
+  --type-h3-letterspacing: -0.02em;
+  --type-body-fontfamily: Saans;
+  --type-body-fontsize: 16px;
+  --type-body-fontweight: 400;
+  --type-body-lineheight: 1.5;
+  --type-body-letterspacing: 0em;
+  --type-label-fontfamily: SaansMono;
+  --type-label-fontsize: 12px;
+  --type-label-fontweight: 600;
+  --type-label-lineheight: 1.25;
+  --type-label-letterspacing: 0.08em;
+  --type-mono-fontfamily: SaansMono;
+  --type-mono-fontsize: 13px;
+  --type-mono-fontweight: 500;
+  --type-mono-lineheight: 1.45;
+  --type-mono-letterspacing: 0em;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-4: 1em;
+  --space-5: 20px;
+  --space-xs: 1px;
+  --space-sm: 4px;
+  --space-md: 5px;
+  --space-lg: 6px;
+  --space-xl: 10px;
+  --space-2xl: 11px;
+  --space-3xl: 14px;
+  --space-4xl: 15px;
+  --space-1-5: 6px;
+  --space-2-5: 10px;
+  --space-3-5: 14px;
+
+  /* Radius */
+  --radius-none: 0px;
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 12px;
+  --radius-xl: 18px;
+  --radius-full: 9999px;
+  --radius-button: 0;
+  --radius-input: 0;
+
+  /* Shadows */
+  --shadow-nav-light-menu: 0px 4px 37px 0px #00000040;
+
+  /* Motion */
+  --motion-duration-ultra-fast: 75ms;
+  --motion-ease-decelerate-mid: cubic-bezier(.4,0,.2,1);
+  --motion-ease-easy-ease: cubic-bezier(.455,.03,.515,.955);
+
+  /* Elevation */
+  --elev-flat: none;
+  --elev-raised: var(--tw-inset-shadow),var(--tw-inset-ring-shadow),var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow);
+  --elev-floating: var(--tw-inset-shadow),var(--tw-inset-ring-shadow),var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow)!important;
+  --elev-overlay: 0 0 0 var(--PhoneInputCountryFlag-borderWidth) var(--PhoneInputCountryFlag-borderColor),inset 0 0 0 var(--PhoneInputCountryFlag-borderWidth) var(--PhoneInputCountryFlag-borderColor);
+  --elev-modal: 0 0 0 var(--PhoneInputCountryFlag-borderWidth) var(--PhoneInputCountryFlag-borderColor--focus),inset 0 0 0 var(--PhoneInputCountryFlag-borderWidth) var(--PhoneInputCountryFlag-borderColor--focus);
+}

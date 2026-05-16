@@ -1,7 +1,31 @@
-# Design System Inspired by VoltAgent
+# VoltAgent - Open Source TypeScript AI Agent Framework
 
 > Category: AI & LLM
-> AI agent framework. Void-black canvas, emerald accent, terminal-native.
+>
+> VoltAgent is an observability-first TypeScript AI Agent framework.
+
+## Palette
+
+- **primary:** `#3d3a39`
+- **secondary:** `#8b949e`
+- **tertiary:** `#00d992`
+- **neutral:** `#b8b3b0`
+- **surface:** `#f2f2f2`
+- **text:** `#3d3a39`
+- **text-muted:** `#b8b3b0`
+- **border:** `#ffffff`
+- **accent:** `#00d992`
+- **success:** `#00d992`
+- **error:** `#ffba00`
+- **emerald-signal-green:** `#00d992`
+- **voltagent-mint:** `#2fd6a1`
+- **tailwind-emerald:** `#10b981`
+- **soft-purple:** `#818cf8`
+- **cobalt-primary:** `#306cce`
+- **deep-cobalt:** `#2554a0`
+- **ring-blue:** `#3b82f6`
+
+# Design System Inspired by VoltAgent
 
 ## 1. Visual Theme & Atmosphere
 
@@ -324,3 +348,6 @@ When refining existing screens generated with this design system:
 5. For glow effects, specify "Emerald Signal Green (#00d992) as a drop-shadow with 2–8px blur radius"
 6. Always specify which font — system-ui for headings, Inter for body/UI, SFMono-Regular for code
 7. Keep animations slow and subtle — marquee scrolls at 25–80s, glow pulses gently
+
+---
+<!-- migrated from apps/design/src/data/designs/voltagent/DESIGN.md -->

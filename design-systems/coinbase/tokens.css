@@ -1,0 +1,135 @@
+/**
+ * coinbase — Design Tokens
+ * Auto-generated from apps/design/src/data/designs/coinbase/DESIGN.md
+ * Source of truth: upstream YAML frontmatter. Do not edit by hand.
+ * Regenerate via `node scripts/migrate-from-apps-design.mjs --apply`.
+ */
+
+:root {
+  /* Colors */
+  --color-primary: #0052ff;
+  --color-primary-active: #003ecc;
+  --color-primary-disabled: #a8b8cc;
+  --color-ink: #0a0b0d;
+  --color-body: #5b616e;
+  --color-body-strong: #0a0b0d;
+  --color-muted: #7c828a;
+  --color-muted-soft: #a8acb3;
+  --color-hairline: #dee1e6;
+  --color-hairline-soft: #eef0f3;
+  --color-canvas: #ffffff;
+  --color-surface-soft: #f7f7f7;
+  --color-surface-card: #ffffff;
+  --color-surface-strong: #eef0f3;
+  --color-surface-dark: #0a0b0d;
+  --color-surface-dark-elevated: #16181c;
+  --color-on-primary: #ffffff;
+  --color-on-dark: #ffffff;
+  --color-on-dark-soft: #a8acb3;
+  --color-semantic-up: #05b169;
+  --color-semantic-down: #cf202f;
+  --color-accent-yellow: #f4b000;
+
+  /* Typography */
+  --type-display-mega-fontfamily: 'Coinbase Display', -apple-system, system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --type-display-mega-fontsize: 80px;
+  --type-display-mega-fontweight: 400;
+  --type-display-mega-lineheight: 1;
+  --type-display-mega-letterspacing: -2px;
+  --type-display-xl-fontfamily: 'Coinbase Display', sans-serif;
+  --type-display-xl-fontsize: 64px;
+  --type-display-xl-fontweight: 400;
+  --type-display-xl-lineheight: 1;
+  --type-display-xl-letterspacing: -1.6px;
+  --type-display-lg-fontfamily: 'Coinbase Display', sans-serif;
+  --type-display-lg-fontsize: 52px;
+  --type-display-lg-fontweight: 400;
+  --type-display-lg-lineheight: 1;
+  --type-display-lg-letterspacing: -1.3px;
+  --type-display-md-fontfamily: 'Coinbase Display', sans-serif;
+  --type-display-md-fontsize: 44px;
+  --type-display-md-fontweight: 400;
+  --type-display-md-lineheight: 1.09;
+  --type-display-md-letterspacing: -1px;
+  --type-display-sm-fontfamily: 'Coinbase Sans', sans-serif;
+  --type-display-sm-fontsize: 36px;
+  --type-display-sm-fontweight: 400;
+  --type-display-sm-lineheight: 1.11;
+  --type-display-sm-letterspacing: -0.5px;
+  --type-title-lg-fontfamily: 'Coinbase Sans', sans-serif;
+  --type-title-lg-fontsize: 32px;
+  --type-title-lg-fontweight: 400;
+  --type-title-lg-lineheight: 1.13;
+  --type-title-lg-letterspacing: -0.4px;
+  --type-title-md-fontfamily: 'Coinbase Sans', sans-serif;
+  --type-title-md-fontsize: 18px;
+  --type-title-md-fontweight: 600;
+  --type-title-md-lineheight: 1.33;
+  --type-title-md-letterspacing: 0;
+  --type-title-sm-fontfamily: 'Coinbase Sans', sans-serif;
+  --type-title-sm-fontsize: 16px;
+  --type-title-sm-fontweight: 600;
+  --type-title-sm-lineheight: 1.25;
+  --type-title-sm-letterspacing: 0;
+  --type-body-md-fontfamily: 'Coinbase Sans', sans-serif;
+  --type-body-md-fontsize: 16px;
+  --type-body-md-fontweight: 400;
+  --type-body-md-lineheight: 1.5;
+  --type-body-md-letterspacing: 0;
+  --type-body-strong-fontfamily: 'Coinbase Sans', sans-serif;
+  --type-body-strong-fontsize: 16px;
+  --type-body-strong-fontweight: 700;
+  --type-body-strong-lineheight: 1.5;
+  --type-body-strong-letterspacing: 0;
+  --type-body-sm-fontfamily: 'Coinbase Sans', sans-serif;
+  --type-body-sm-fontsize: 14px;
+  --type-body-sm-fontweight: 400;
+  --type-body-sm-lineheight: 1.5;
+  --type-body-sm-letterspacing: 0;
+  --type-caption-fontfamily: 'Coinbase Sans', sans-serif;
+  --type-caption-fontsize: 13px;
+  --type-caption-fontweight: 400;
+  --type-caption-lineheight: 1.5;
+  --type-caption-letterspacing: 0;
+  --type-caption-strong-fontfamily: 'Coinbase Sans', sans-serif;
+  --type-caption-strong-fontsize: 12px;
+  --type-caption-strong-fontweight: 600;
+  --type-caption-strong-lineheight: 1.5;
+  --type-caption-strong-letterspacing: 0;
+  --type-number-display-fontfamily: 'Coinbase Mono', 'Coinbase Sans', monospace;
+  --type-number-display-fontsize: 18px;
+  --type-number-display-fontweight: 500;
+  --type-number-display-lineheight: 1.4;
+  --type-number-display-letterspacing: 0;
+  --type-button-fontfamily: 'Coinbase Sans', sans-serif;
+  --type-button-fontsize: 16px;
+  --type-button-fontweight: 600;
+  --type-button-lineheight: 1.15;
+  --type-button-letterspacing: 0;
+  --type-nav-link-fontfamily: 'Coinbase Sans', sans-serif;
+  --type-nav-link-fontsize: 14px;
+  --type-nav-link-fontweight: 500;
+  --type-nav-link-lineheight: 1.4;
+  --type-nav-link-letterspacing: 0;
+
+  /* Spacing */
+  --space-xxs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-base: 16px;
+  --space-md: 20px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-xxl: 48px;
+  --space-section: 96px;
+
+  /* Radius */
+  --radius-none: 0px;
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-pill: 100px;
+  --radius-full: 9999px;
+}

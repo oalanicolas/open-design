@@ -1,0 +1,106 @@
+/**
+ * redpine — Design Tokens
+ * Auto-generated from apps/design/src/data/designs/redpine/DESIGN.md
+ * Source of truth: upstream YAML frontmatter. Do not edit by hand.
+ * Regenerate via `node scripts/migrate-from-apps-design.mjs --apply`.
+ */
+
+:root {
+  /* Colors */
+  --color-primary: #ab2832;
+  --color-secondary: #f4f1f1;
+  --color-tertiary: #6e1a20;
+  --color-neutral: #bfb6b6;
+  --color-surface: #faf8f8;
+  --color-text: #11090a;
+  --color-text-muted: #5a4f52;
+  --color-border: #e8e3e3;
+  --color-error: #ab2832;
+  --color-success: #2e6f55;
+  --color-warning: #a66a1f;
+  --color-info: #2a4e6e;
+  --color-accent: #e8e3e3;
+  --color-white: #ffffff;
+  --color-snow: #faf8f8;
+  --color-paper: #f4f1f1;
+  --color-bone: #e8e3e3;
+  --color-mauve: #bfb6b6;
+  --color-mauve-2: #c9c1c1;
+  --color-mauve-3: #d6cfcf;
+  --color-stone: #8f8688;
+  --color-graphite: #5a4f52;
+  --color-char: #3c3134;
+  --color-ink: #11090a;
+  --color-ink-2: #1c1315;
+  --color-ink-3: #2b2023;
+  --color-red: #ab2832;
+  --color-red-soft: #c55860;
+  --color-red-wash: #f5e5e6;
+  --color-heritage-red: #750014;
+
+  /* Typography */
+  --type-h1-fontfamily: "neue-haas-grotesk-display", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --type-h1-fontsize: 7.2vw;
+  --type-h1-fontweight: 700;
+  --type-h1-lineheight: 0.96;
+  --type-h1-letterspacing: -0.022em;
+  --type-h2-fontfamily: "neue-haas-grotesk-display", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --type-h2-fontsize: 5.4vw;
+  --type-h2-fontweight: 700;
+  --type-h2-lineheight: 1.08;
+  --type-h2-letterspacing: -0.022em;
+  --type-h3-fontfamily: "neue-haas-grotesk-display", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --type-h3-fontsize: 2rem;
+  --type-h3-fontweight: 600;
+  --type-h3-lineheight: 1.08;
+  --type-h3-letterspacing: -0.015em;
+  --type-h4-fontfamily: "neue-haas-grotesk-display", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --type-h4-fontsize: 1.9rem;
+  --type-h4-fontweight: 600;
+  --type-h4-lineheight: 1.2;
+  --type-h4-letterspacing: -0.015em;
+  --type-body-lg-fontfamily: "neue-haas-grotesk-text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --type-body-lg-fontsize: 1.9rem;
+  --type-body-lg-fontweight: 400;
+  --type-body-lg-lineheight: 1.5;
+  --type-body-lg-letterspacing: -0.005em;
+  --type-body-md-fontfamily: "neue-haas-grotesk-text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --type-body-md-fontsize: 1.6rem;
+  --type-body-md-fontweight: 400;
+  --type-body-md-lineheight: 1.5;
+  --type-body-md-letterspacing: -0.005em;
+  --type-body-sm-fontfamily: "neue-haas-grotesk-text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --type-body-sm-fontsize: 1.4rem;
+  --type-body-sm-fontweight: 400;
+  --type-body-sm-lineheight: 1.5;
+  --type-body-sm-letterspacing: -0.005em;
+  --type-label-fontfamily: "neue-haas-grotesk-text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --type-label-fontsize: 1.2rem;
+  --type-label-fontweight: 600;
+  --type-label-lineheight: 1.2;
+  --type-label-letterspacing: 0.12em;
+  --type-caption-fontfamily: "neue-haas-grotesk-text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --type-caption-fontsize: 1.3rem;
+  --type-caption-fontweight: 400;
+  --type-caption-lineheight: 1.5;
+  --type-caption-letterspacing: -0.005em;
+  --type-mono-fontfamily: SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  --type-mono-fontsize: 1.4rem;
+  --type-mono-fontweight: 400;
+  --type-mono-lineheight: 1.5;
+  --type-mono-letterspacing: 0em;
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+
+  /* Radius */
+  --radius-none: 0px;
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 8px;
+  --radius-full: 999px;
+}

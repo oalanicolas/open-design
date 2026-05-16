@@ -1,0 +1,146 @@
+/**
+ * itau — Design Tokens
+ * Auto-generated from apps/design/src/data/designs/itau/DESIGN.md
+ * Source of truth: upstream YAML frontmatter. Do not edit by hand.
+ * Regenerate via `node scripts/migrate-from-apps-design.mjs --apply`.
+ */
+
+:root {
+  /* Colors */
+  --color-primary: #ff6200;
+  --color-secondary: #000066;
+  --color-tertiary: #e55800;
+  --color-neutral: #3b3b3b;
+  --color-surface: #ffffff;
+  --color-text: #000000;
+  --color-text-muted: #4c4c4c;
+  --color-border: #adb8b3;
+  --color-error: #cc0000;
+  --color-success: #0b5b38;
+  --color-information: #001fbd;
+  --color-alert: #ffcc00;
+  --color-feedback-neutral: #4c4c4c;
+  --color-brand-secondary: #000066;
+  --color-link: #000066;
+  --color-link-hover: #000d3c;
+  --color-text-highlight: #ff6200;
+  --color-surface-soft: #f1f2f4;
+  --color-surface-medium: #e3e5e8;
+  --color-border-soft: #cfd1d3;
+  --color-border-strong: #5d636f;
+  --color-disabled-bg: #cfd1d3;
+  --color-disabled-text: #999999;
+  --color-on-brand: #ffffff;
+  --color-chart-orange: #ff6200;
+  --color-chart-navy: #002766;
+  --color-chart-gray: #6e6e6e;
+  --color-chart-blue: #0131ff;
+  --color-chart-yellow: #ffba00;
+  --color-chart-magenta: #bd0071;
+  --color-chart-green: #008717;
+
+  /* Typography */
+  --type-display-hero-fontfamily: Itau Display, Helvetica, Arial, sans-serif;
+  --type-display-hero-fontsize: 4rem;
+  --type-display-hero-fontweight: 700;
+  --type-display-hero-lineheight: 6.25rem;
+  --type-display-hero-letterspacing: 0em;
+  --type-display-large-fontfamily: Itau Display, Helvetica, Arial, sans-serif;
+  --type-display-large-fontsize: 3rem;
+  --type-display-large-fontweight: 700;
+  --type-display-large-lineheight: 5rem;
+  --type-display-large-letterspacing: 0em;
+  --type-display-fontfamily: Itau Display, Helvetica, Arial, sans-serif;
+  --type-display-fontsize: 2.5rem;
+  --type-display-fontweight: 700;
+  --type-display-lineheight: 4rem;
+  --type-display-letterspacing: 0em;
+  --type-section-heading-fontfamily: Itau Display, Helvetica, Arial, sans-serif;
+  --type-section-heading-fontsize: 2rem;
+  --type-section-heading-fontweight: 700;
+  --type-section-heading-lineheight: 3rem;
+  --type-section-heading-letterspacing: 0em;
+  --type-subheading-large-fontfamily: Itau Display, Helvetica, Arial, sans-serif;
+  --type-subheading-large-fontsize: 1.5rem;
+  --type-subheading-large-fontweight: 700;
+  --type-subheading-large-lineheight: 2rem;
+  --type-subheading-large-letterspacing: 0em;
+  --type-subheading-fontfamily: Itau Display, Helvetica, Arial, sans-serif;
+  --type-subheading-fontsize: 1.25rem;
+  --type-subheading-fontweight: 700;
+  --type-subheading-lineheight: 1.75rem;
+  --type-subheading-letterspacing: 0em;
+  --type-body-large-fontfamily: Itau Text, Helvetica, Arial, sans-serif;
+  --type-body-large-fontsize: 1.125rem;
+  --type-body-large-fontweight: 400;
+  --type-body-large-lineheight: 1.625rem;
+  --type-body-large-letterspacing: 0em;
+  --type-body-fontfamily: Itau Text, Helvetica, Arial, sans-serif;
+  --type-body-fontsize: 1rem;
+  --type-body-fontweight: 400;
+  --type-body-lineheight: 1.5rem;
+  --type-body-letterspacing: 0em;
+  --type-body-small-fontfamily: Itau Text, Helvetica, Arial, sans-serif;
+  --type-body-small-fontsize: 0.875rem;
+  --type-body-small-fontweight: 400;
+  --type-body-small-lineheight: 1.25rem;
+  --type-body-small-letterspacing: 0em;
+  --type-button-fontfamily: Itau Text, Helvetica, Arial, sans-serif;
+  --type-button-fontsize: 1rem;
+  --type-button-fontweight: 700;
+  --type-button-lineheight: 1.5rem;
+  --type-button-letterspacing: 0em;
+  --type-button-small-fontfamily: Itau Text, Helvetica, Arial, sans-serif;
+  --type-button-small-fontsize: 0.875rem;
+  --type-button-small-fontweight: 700;
+  --type-button-small-lineheight: 1.25rem;
+  --type-button-small-letterspacing: 0em;
+  --type-link-fontfamily: Itau Text, Helvetica, Arial, sans-serif;
+  --type-link-fontsize: 1rem;
+  --type-link-fontweight: 700;
+  --type-link-lineheight: 1.5rem;
+  --type-link-letterspacing: 0em;
+  --type-caption-fontfamily: Itau Text, Helvetica, Arial, sans-serif;
+  --type-caption-fontsize: 0.75rem;
+  --type-caption-fontweight: 400;
+  --type-caption-lineheight: 1.125rem;
+  --type-caption-letterspacing: 0em;
+  --type-caption-bold-fontfamily: Itau Text, Helvetica, Arial, sans-serif;
+  --type-caption-bold-fontsize: 0.75rem;
+  --type-caption-bold-fontweight: 700;
+  --type-caption-bold-lineheight: 1.125rem;
+  --type-caption-bold-letterspacing: 0em;
+  --type-label-fontfamily: Itau Text, Helvetica, Arial, sans-serif;
+  --type-label-fontsize: 1rem;
+  --type-label-fontweight: 400;
+  --type-label-lineheight: 1.5rem;
+  --type-label-letterspacing: 0em;
+  --type-overline-fontfamily: Itau Text, Helvetica, Arial, sans-serif;
+  --type-overline-fontsize: 1rem;
+  --type-overline-fontweight: 400;
+  --type-overline-lineheight: 1.5rem;
+  --type-overline-letterspacing: 0em;
+  --type-icon-fontfamily: Itau Icon;
+  --type-icon-fontsize: 1.5rem;
+  --type-icon-fontweight: 400;
+  --type-icon-lineheight: 1.5rem;
+  --type-icon-letterspacing: 0em;
+
+  /* Spacing */
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-xxl: 48px;
+
+  /* Radius */
+  --radius-none: 0px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-xxl: 24px;
+  --radius-full: 9999px;
+}

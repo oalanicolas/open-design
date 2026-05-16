@@ -1,7 +1,31 @@
-# Design System Inspired by Pinterest
+# Pinterest
 
-> Category: Media & Consumer
-> Visual discovery. Red accent, masonry grid, image-first.
+> Category: Social
+>
+> Discover recipes, home ideas, style inspiration and other ideas to try.
+
+## Palette
+
+- **primary:** `#211922`
+- **secondary:** `#435ee5`
+- **tertiary:** `#e60023`
+- **neutral:** `#e5e5e0`
+- **surface:** `#ffffff`
+- **text:** `#211922`
+- **text-muted:** `#e5e5e0`
+- **border:** `#e5e5e0`
+- **accent:** `#e60023`
+- **success:** `#103c25`
+- **error:** `#e60023`
+- **pinterest-red:** `#e60023`
+- **green-700:** `#103c25`
+- **green-700-hover:** `#0b2819`
+- **plum-black:** `#211922`
+- **black:** `#000000`
+- **olive-gray:** `#62625b`
+- **warm-silver:** `#91918c`
+
+# Design System Inspired by Pinterest
 
 ## 1. Visual Theme & Atmosphere
 
@@ -231,3 +255,6 @@ What distinguishes Pinterest is its generous border-radius system (12px–40px, 
 4. Pin Sans is the only font — compact at 12px for UI, 70px for display
 5. Photography carries the design — the UI stays warm and minimal
 6. Plum black (#211922) for text — warmer than pure black
+
+---
+<!-- migrated from apps/design/src/data/designs/pinterest/DESIGN.md -->

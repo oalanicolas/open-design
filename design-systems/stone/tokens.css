@@ -1,0 +1,171 @@
+/**
+ * stone — Design Tokens
+ * Auto-generated from apps/design/src/data/designs/stone/DESIGN.md
+ * Source of truth: upstream YAML frontmatter. Do not edit by hand.
+ * Regenerate via `node scripts/migrate-from-apps-design.mjs --apply`.
+ */
+
+:root {
+  /* Colors */
+  --color-primary: #4c4e54;
+  --color-secondary: #20252a;
+  --color-secondary-foreground: #20252a;
+  --color-tertiary: #0fcc7d;
+  --color-neutral: #4c4e54;
+  --color-background: #ffffff;
+  --color-foreground: #20252a;
+  --color-surface: #ffffff;
+  --color-surface-foreground: #20252a;
+  --color-card: #ffffff;
+  --color-card-foreground: #20252a;
+  --color-popover: #ffffff;
+  --color-popover-foreground: #20252a;
+  --color-muted-foreground: #667781;
+  --color-accent: #4c4e54;
+  --color-destructive: #d96758;
+  --color-border: #d5dee8;
+  --color-input: #ffffff;
+  --color-ring: #4c4e54;
+  --color-success: #00a868;
+  --color-info: #4c4e54;
+  --color-chart-1: #4c4e54;
+  --color-chart-2: #4c4e54;
+  --color-chart-3: #0fcc7d;
+  --color-chart-4: #4c4e54;
+  --color-chart-5: #4c4e54;
+  --color-surface-container-low: #ffffff;
+  --color-surface-container: #ffffff;
+  --color-surface-container-high: #d5dee8;
+  --color-surface-container-highest: #d5dee8;
+  --color-surface-bright: #4c4e54;
+  --color-surface-dim: #4c4e54;
+  --color-surface-inverse: #20252a;
+  --color-surface-inverse-foreground: #ffffff;
+  --color-primary-deep: #4c4e54;
+  --color-primary-soft: #4c4e54;
+  --color-paper: #ffffff;
+  --color-paper-deep: #d5dee8;
+  --color-ink: #20252a;
+  --color-ink-soft: #20252a;
+  --color-ink-muted: #667781;
+  --color-brand-50: #e8fef3;
+  --color-brand-100: #cefde5;
+  --color-brand-200: #86fdc1;
+  --color-brand-300: #42ec9a;
+  --color-brand-400: #0fcc7d;
+  --color-brand-500: #00a868;
+  --color-brand-600: #008e5a;
+  --color-brand-700: #00734d;
+  --color-brand-800: #005c41;
+  --color-brand-900: #004033;
+  --color-surface-alt: #f4f6f8;
+  --color-surface-card: #eff4f8;
+  --color-accent-lime: #d2f961;
+  --color-accent-mint: #6dffb9;
+
+  /* Dark colors */
+  --color-dark-background: #000000;
+  --color-dark-foreground: #dfdad5;
+  --color-dark-primary: #4c4e54;
+  --color-dark-card: #080808;
+  --color-dark-card-foreground: #dfdad5;
+  --color-dark-muted: #121212;
+  --color-dark-muted-foreground: #9f9a95;
+  --color-dark-border: #dfdad51a;
+
+  /* Fonts */
+  --font-display: 'Sharon Serif', Georgia, serif;
+  --font-body: 'Sharon Serif', Georgia, serif;
+  --font-eyebrow: 'Inter', Arial, sans-serif;
+  --font-sans: 'Inter', Arial, sans-serif;
+  --font-serif: 'Sharon Serif', Georgia, serif;
+
+  /* Typography */
+  --type-h1-fontfamily: Sharon Display, Inter, sans-serif;
+  --type-h1-fontsize: 2.5rem;
+  --type-h1-fontweight: 700;
+  --type-h1-lineheight: 3rem;
+  --type-h1-letterspacing: -0.01em;
+  --type-h2-fontfamily: Sharon Display, Inter, sans-serif;
+  --type-h2-fontsize: 2rem;
+  --type-h2-fontweight: 700;
+  --type-h2-lineheight: 2.375rem;
+  --type-h2-letterspacing: -0.005em;
+  --type-h3-fontfamily: Sharon Display, Inter, sans-serif;
+  --type-h3-fontsize: 1.5rem;
+  --type-h3-fontweight: 600;
+  --type-h3-lineheight: 2rem;
+  --type-h3-letterspacing: 0em;
+  --type-h4-fontfamily: Inter, sans-serif;
+  --type-h4-fontsize: 1.25rem;
+  --type-h4-fontweight: 600;
+  --type-h4-lineheight: 1.75rem;
+  --type-h4-letterspacing: 0em;
+  --type-body-lg-fontfamily: Inter, sans-serif;
+  --type-body-lg-fontsize: 1.125rem;
+  --type-body-lg-fontweight: 400;
+  --type-body-lg-lineheight: 1.625rem;
+  --type-body-lg-letterspacing: 0em;
+  --type-body-md-fontfamily: Inter, sans-serif;
+  --type-body-md-fontsize: 1rem;
+  --type-body-md-fontweight: 400;
+  --type-body-md-lineheight: 1.5rem;
+  --type-body-md-letterspacing: 0em;
+  --type-body-sm-fontfamily: Inter, sans-serif;
+  --type-body-sm-fontsize: 0.875rem;
+  --type-body-sm-fontweight: 400;
+  --type-body-sm-lineheight: 1.25rem;
+  --type-body-sm-letterspacing: 0em;
+  --type-label-fontfamily: Inter, sans-serif;
+  --type-label-fontsize: 0.75rem;
+  --type-label-fontweight: 500;
+  --type-label-lineheight: 1rem;
+  --type-label-letterspacing: 0.04em;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 1.25rem;
+  --space-6: 24px;
+  --space-8: 2rem;
+  --space-9: 36px;
+  --space-10: 2.5rem;
+  --space-20: 5rem;
+  --space-xs: 4px;
+  --space-sm: 5px;
+  --space-md: 8px;
+  --space-lg: 12px;
+  --space-xl: 15px;
+  --space-2xl: 16px;
+  --space-3xl: 1.25rem;
+  --space-4xl: 24px;
+
+  /* Radius */
+  --radius-none: 0px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+  --radius-button: 2px;
+  --radius-input: 9999px;
+
+  /* Shadows */
+  --shadow-xs: inset 0 -3px 0 var(--prefSelectorBgColor,#1ca8dd);
+  --shadow-sm: 0px 8px 50px 0px rgba(66, 74, 83, 0.30);
+
+  /* Shadows inset */
+  --shadow-inset-hairline: inset 0 -3px 0 var(--prefSelectorBgColor,#1ca8dd);
+
+  /* Motion */
+  --motion-duration-slower: 1000ms;
+  --motion-ease-linear: linear;
+  --motion-ease-decelerate-mid: cubic-bezier(.4,0,.2,1);
+  --motion-ease-easy-ease: cubic-bezier(.4,0,.6,1);
+
+  /* Elevation */
+  --elev-raised: inset 0 -3px 0 var(--prefSelectorBgColor,#1ca8dd);
+  --elev-modal: 0px 8px 50px 0px rgba(66, 74, 83, 0.30);
+}

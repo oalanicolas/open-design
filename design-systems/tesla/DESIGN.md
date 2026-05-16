@@ -1,7 +1,31 @@
-# Design System Inspired by Tesla
+# Tesla
 
 > Category: Automotive
-> Electric automotive. Radical subtraction, full-viewport photography, near-zero UI.
+>
+> agent-ready. Primary CTA #3e6ae1, Radius 4px.
+
+## Palette
+
+- **primary:** `#3e6ae1`
+- **secondary:** `#8e8e8e`
+- **tertiary:** `#3e6ae1`
+- **neutral:** `#8e8e8e`
+- **surface:** `#ffffff`
+- **text:** `#3e6ae1`
+- **text-muted:** `#8e8e8e`
+- **border:** `#f4f4f4`
+- **accent:** `#3e6ae1`
+- **success:** `#3e6ae1`
+- **error:** `#8e8e8e`
+- **electric-blue:** `#3e6ae1`
+- **pure-white:** `#ffffff`
+- **promo-blue:** `#3e6ae1`
+- **white-canvas:** `#ffffff`
+- **light-ash:** `#f4f4f4`
+- **carbon-dark:** `#171a20`
+- **graphite:** `#393c41`
+
+# Design System Inspired by Tesla
 
 ## 1. Visual Theme & Atmosphere
 
@@ -287,3 +311,6 @@ When refining existing screens generated with this design system:
 3. Use natural language descriptions, not CSS values — "barely rounded corners" not "border-radius: 4px"
 4. Describe the desired "feel" alongside specific measurements — "gallery-like silence between sections" communicates the whitespace philosophy better than "margin-bottom: 100vh"
 5. Always verify that photography is doing the emotional heavy-lifting — if the UI itself feels "designed," it's too much
+
+---
+<!-- migrated from apps/design/src/data/designs/tesla/DESIGN.md -->

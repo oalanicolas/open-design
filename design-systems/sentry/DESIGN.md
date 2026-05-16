@@ -1,7 +1,31 @@
-# Design System Inspired by Sentry
+# Sentry
 
-> Category: Backend & Data
-> Error monitoring. Dark dashboard, data-dense, pink-purple accent.
+> Category: Dev Tools
+>
+> Application performance monitoring for developers & software teams to see errors clearer, solve issues faster & continue learning continu...
+
+## Palette
+
+- **primary:** `#6a5fc1`
+- **secondary:** `#1f1633`
+- **tertiary:** `#6a5fc1`
+- **neutral:** `#cfcfdb`
+- **surface:** `#ffffff`
+- **text:** `#6a5fc1`
+- **text-muted:** `#cfcfdb`
+- **border:** `#e5e7eb`
+- **accent:** `#6a5fc1`
+- **success:** `#c2ef4e`
+- **error:** `#ffb287`
+- **deep-purple:** `#1f1633`
+- **darker-purple:** `#150f23`
+- **border-purple:** `#362d59`
+- **sentry-purple:** `#6a5fc1`
+- **muted-purple:** `#79628c`
+- **deep-violet:** `#422082`
+- **lime-green:** `#c2ef4e`
+
+# Design System Inspired by Sentry
 
 ## 1. Visual Theme & Atmosphere
 
@@ -263,3 +287,6 @@ What makes Sentry distinctive is its embrace of the "dark IDE" aesthetic without
 4. Lime green (#c2ef4e) is the "pop" color — use once per section maximum
 5. Frosted glass for overlaid panels, solid purple for primary surfaces
 6. Rubik handles 90% of typography — Dammit Sans is hero-only
+
+---
+<!-- migrated from apps/design/src/data/designs/sentry/DESIGN.md -->

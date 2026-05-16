@@ -1,7 +1,31 @@
-# Design System Inspired by Vodafone
+# Vodafone
 
-> Category: Media & Consumer
-> Global telecom brand. Monumental uppercase display, Vodafone Red chapter bands.
+> Category: Telecom
+>
+> Technology communications company connecting people, businesses, communities, and digital futures.
+
+## Palette
+
+- **primary:** `#e60000`
+- **secondary:** `#3860be`
+- **tertiary:** `#e60000`
+- **neutral:** `#7e7e7e`
+- **surface:** `#ffffff`
+- **text:** `#e60000`
+- **text-muted:** `#7e7e7e`
+- **border:** `#f2f2f2`
+- **accent:** `#e60000`
+- **success:** `#e60000`
+- **error:** `#e60000`
+- **vodafone-red:** `#e60000`
+- **pure-white:** `#ffffff`
+- **signal-blue:** `#3860be`
+- **deep-brand-red-shade:** `#ac1811`
+- **canvas-white:** `#ffffff`
+- **light-neutral:** `#f2f2f2`
+- **charcoal-institutional-panel:** `#25282b`
+
+# Design System Inspired by Vodafone
 
 ## 1. Visual Theme & Atmosphere
 
@@ -424,3 +448,6 @@ When refining existing screens generated with this design system:
 - The Vodafone corporate typeface is proprietary and cannot be reproduced exactly in open systems; Inter with tightened tracking at display sizes is the closest open substitute
 - Animation and transition timings are intentionally not documented — the site uses them sparingly and the values are not extractable from static analysis
 - The share ticker's exact number styling (separators, currency glyph) is documented from the investor-page screenshot; other regional variants may display differently
+
+---
+<!-- migrated from apps/design/src/data/designs/vodafone/DESIGN.md -->

@@ -1,0 +1,77 @@
+/**
+ * mintlify — Design Tokens
+ * Auto-generated from apps/design/src/data/designs/mintlify/DESIGN.md
+ * Source of truth: upstream YAML frontmatter. Do not edit by hand.
+ * Regenerate via `node scripts/migrate-from-apps-design.mjs --apply`.
+ */
+
+:root {
+  /* Colors */
+  --color-primary: #0d0d0d;
+  --color-secondary: #0fa76e;
+  --color-tertiary: #18e299;
+  --color-neutral: #888888;
+  --color-surface: #ffffff;
+  --color-text: #0d0d0d;
+  --color-text-muted: #888888;
+  --color-border: #fafafa;
+  --color-accent: #18e299;
+  --color-success: #18e299;
+  --color-error: #c37d0d;
+  --color-near-black: #0d0d0d;
+  --color-pure-white: #ffffff;
+  --color-brand-green: #18e299;
+  --color-brand-green-light: #d4fae8;
+  --color-brand-green-deep: #0fa76e;
+  --color-warm-amber: #c37d0d;
+  --color-soft-blue: #3772cf;
+  --color-error-red: #d45656;
+  --color-gray-900: #0d0d0d;
+  --color-gray-700: #333333;
+
+  /* Typography */
+  --type-h1-fontfamily: Inter;
+  --type-h1-fontsize: 48px;
+  --type-h1-fontweight: 600;
+  --type-h1-lineheight: 1.1;
+  --type-h1-letterspacing: -0.04em;
+  --type-h2-fontfamily: Inter;
+  --type-h2-fontsize: 36px;
+  --type-h2-fontweight: 600;
+  --type-h2-lineheight: 1.15;
+  --type-h2-letterspacing: -0.03em;
+  --type-h3-fontfamily: Inter;
+  --type-h3-fontsize: 24px;
+  --type-h3-fontweight: 600;
+  --type-h3-lineheight: 1.25;
+  --type-h3-letterspacing: -0.02em;
+  --type-body-fontfamily: Inter;
+  --type-body-fontsize: 16px;
+  --type-body-fontweight: 400;
+  --type-body-lineheight: 1.5;
+  --type-body-letterspacing: 0em;
+  --type-label-fontfamily: Geist Mono;
+  --type-label-fontsize: 12px;
+  --type-label-fontweight: 600;
+  --type-label-lineheight: 1.25;
+  --type-label-letterspacing: 0.08em;
+  --type-mono-fontfamily: Geist Mono;
+  --type-mono-fontsize: 13px;
+  --type-mono-fontweight: 500;
+  --type-mono-lineheight: 1.45;
+  --type-mono-letterspacing: 0em;
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+
+  /* Radius */
+  --radius-none: 0px;
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-full: 9999px;
+}

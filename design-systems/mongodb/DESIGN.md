@@ -1,7 +1,31 @@
-# Design System Inspired by MongoDB
+# MongoDB
 
-> Category: Backend & Data
-> Document database. Green leaf branding, developer documentation focus.
+> Category: Backend
+>
+> Get your ideas to market faster with a flexible, AI-ready database.
+
+## Palette
+
+- **primary:** `#001e2b`
+- **secondary:** `#00ed64`
+- **tertiary:** `#001e2b`
+- **neutral:** `#b8c4c2`
+- **surface:** `#ffffff`
+- **text:** `#001e2b`
+- **text-muted:** `#b8c4c2`
+- **border:** `#e8edeb`
+- **accent:** `#001e2b`
+- **success:** `#00ed64`
+- **error:** `#00ed64`
+- **forest-black:** `#001e2b`
+- **mongodb-green:** `#00ed64`
+- **dark-green:** `#00684a`
+- **action-blue:** `#006cfa`
+- **hover-blue:** `#3860be`
+- **teal-active:** `#1eaedb`
+- **deep-teal:** `#1c2d38`
+
+# Design System Inspired by MongoDB
 
 ## 1. Visual Theme & Atmosphere
 
@@ -267,3 +291,6 @@ What makes MongoDB distinctive is its dual-mode design: a dark hero/feature sect
 4. Weight 300 body text creates the airy reading experience — don't default to 400
 5. Source Code Pro uppercase with wide tracking for technical labels — the database voice
 6. Teal-tinted shadows keep everything in the MongoDB color world
+
+---
+<!-- migrated from apps/design/src/data/designs/mongodb/DESIGN.md -->

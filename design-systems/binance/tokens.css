@@ -1,0 +1,130 @@
+/**
+ * binance — Design Tokens
+ * Auto-generated from apps/design/src/data/designs/binance/DESIGN.md
+ * Source of truth: upstream YAML frontmatter. Do not edit by hand.
+ * Regenerate via `node scripts/migrate-from-apps-design.mjs --apply`.
+ */
+
+:root {
+  /* Colors */
+  --color-primary: #fcd535;
+  --color-primary-active: #f0b90b;
+  --color-primary-disabled: #3a3a1f;
+  --color-ink: #181a20;
+  --color-body: #eaecef;
+  --color-body-on-light: #181a20;
+  --color-muted: #707a8a;
+  --color-muted-strong: #929aa5;
+  --color-hairline-on-light: #eaecef;
+  --color-hairline-on-dark: #2b3139;
+  --color-border-strong: #cdd1d6;
+  --color-canvas-light: #ffffff;
+  --color-canvas-dark: #0b0e11;
+  --color-surface-card-dark: #1e2329;
+  --color-surface-elevated-dark: #2b3139;
+  --color-surface-soft-light: #fafafa;
+  --color-surface-strong-light: #f5f5f5;
+  --color-on-primary: #181a20;
+  --color-on-dark: #ffffff;
+  --color-trading-up: #0ecb81;
+  --color-trading-down: #f6465d;
+  --color-accent-turquoise: #2dbdb6;
+  --color-info: #3b82f6;
+  --color-info-ring: #3b82f6;
+
+  /* Typography */
+  --type-hero-display-fontfamily: BinanceNova, -apple-system, BlinkMacSystemFont, sans-serif;
+  --type-hero-display-fontsize: 64px;
+  --type-hero-display-fontweight: 700;
+  --type-hero-display-lineheight: 1.1;
+  --type-hero-display-letterspacing: -1px;
+  --type-display-lg-fontfamily: BinanceNova, sans-serif;
+  --type-display-lg-fontsize: 48px;
+  --type-display-lg-fontweight: 700;
+  --type-display-lg-lineheight: 1.1;
+  --type-display-lg-letterspacing: -0.5px;
+  --type-display-md-fontfamily: BinanceNova, sans-serif;
+  --type-display-md-fontsize: 40px;
+  --type-display-md-fontweight: 600;
+  --type-display-md-lineheight: 1.15;
+  --type-display-md-letterspacing: -0.3px;
+  --type-display-sm-fontfamily: BinanceNova, sans-serif;
+  --type-display-sm-fontsize: 32px;
+  --type-display-sm-fontweight: 600;
+  --type-display-sm-lineheight: 1.2;
+  --type-display-sm-letterspacing: 0;
+  --type-title-lg-fontfamily: BinanceNova, sans-serif;
+  --type-title-lg-fontsize: 24px;
+  --type-title-lg-fontweight: 600;
+  --type-title-lg-lineheight: 1.3;
+  --type-title-lg-letterspacing: 0;
+  --type-title-md-fontfamily: BinanceNova, sans-serif;
+  --type-title-md-fontsize: 20px;
+  --type-title-md-fontweight: 600;
+  --type-title-md-lineheight: 1.35;
+  --type-title-md-letterspacing: 0;
+  --type-title-sm-fontfamily: BinanceNova, sans-serif;
+  --type-title-sm-fontsize: 16px;
+  --type-title-sm-fontweight: 600;
+  --type-title-sm-lineheight: 1.4;
+  --type-title-sm-letterspacing: 0;
+  --type-number-display-fontfamily: BinancePlex, BinanceNova, sans-serif;
+  --type-number-display-fontsize: 40px;
+  --type-number-display-fontweight: 700;
+  --type-number-display-lineheight: 1.1;
+  --type-number-display-letterspacing: -0.3px;
+  --type-number-md-fontfamily: BinancePlex, BinanceNova, sans-serif;
+  --type-number-md-fontsize: 16px;
+  --type-number-md-fontweight: 500;
+  --type-number-md-lineheight: 1.4;
+  --type-number-md-letterspacing: 0;
+  --type-number-sm-fontfamily: BinancePlex, BinanceNova, sans-serif;
+  --type-number-sm-fontsize: 14px;
+  --type-number-sm-fontweight: 500;
+  --type-number-sm-lineheight: 1.4;
+  --type-number-sm-letterspacing: 0;
+  --type-body-md-fontfamily: BinanceNova, sans-serif;
+  --type-body-md-fontsize: 14px;
+  --type-body-md-fontweight: 400;
+  --type-body-md-lineheight: 1.5;
+  --type-body-md-letterspacing: 0;
+  --type-body-sm-fontfamily: BinanceNova, sans-serif;
+  --type-body-sm-fontsize: 13px;
+  --type-body-sm-fontweight: 400;
+  --type-body-sm-lineheight: 1.5;
+  --type-body-sm-letterspacing: 0;
+  --type-caption-fontfamily: BinanceNova, sans-serif;
+  --type-caption-fontsize: 12px;
+  --type-caption-fontweight: 500;
+  --type-caption-lineheight: 1.4;
+  --type-caption-letterspacing: 0;
+  --type-button-fontfamily: BinanceNova, sans-serif;
+  --type-button-fontsize: 14px;
+  --type-button-fontweight: 600;
+  --type-button-lineheight: 1;
+  --type-button-letterspacing: 0;
+  --type-nav-link-fontfamily: BinanceNova, sans-serif;
+  --type-nav-link-fontsize: 14px;
+  --type-nav-link-fontweight: 500;
+  --type-nav-link-lineheight: 1.4;
+  --type-nav-link-letterspacing: 0;
+
+  /* Spacing */
+  --space-xxs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-xxl: 48px;
+  --space-section: 80px;
+
+  /* Radius */
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-pill: 9999px;
+  --radius-full: 9999px;
+}

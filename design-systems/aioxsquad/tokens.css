@@ -1,0 +1,92 @@
+/**
+ * aioxsquad — Design Tokens
+ * Auto-generated from apps/design/src/data/designs/aioxsquad/DESIGN.md
+ * Source of truth: upstream YAML frontmatter. Do not edit by hand.
+ * Regenerate via `node scripts/migrate-from-apps-design.mjs --apply`.
+ */
+
+:root {
+  /* Colors */
+  --color-primary: #d1ff00;
+  --color-secondary: #23241d;
+  --color-tertiary: #0099ff;
+  --color-neutral: #0f0f11;
+  --color-surface: #0f0f11;
+  --color-text: #f5f4e7;
+  --color-text-muted: #f5f4e7;
+  --color-border: #9c9c9c;
+  --color-error: #ef4444;
+  --color-success: #0099ff;
+  --color-lime: #d1ff00;
+  --color-dark: #050505;
+  --color-cream: #f5f4e7;
+  --color-cream-warm: #fdfbf2;
+  --color-dim: #f5f4e7;
+  --color-meta: #b0b0b0;
+  --color-charcoal: #5c5c5c;
+  --color-flare: #d96a3f;
+  --color-warning: #f5b340;
+  --color-blue: #0099ff;
+  --color-ink: #231d05;
+
+  /* Typography */
+  --type-h1-fontfamily: TASAOrbiterDisplay, system-ui, sans-serif;
+  --type-h1-fontsize: 4.5rem;
+  --type-h1-fontweight: 800;
+  --type-h1-lineheight: 1;
+  --type-h1-letterspacing: -0.05em;
+  --type-h2-fontfamily: TASAOrbiterDisplay, system-ui, sans-serif;
+  --type-h2-fontsize: 3rem;
+  --type-h2-fontweight: 800;
+  --type-h2-lineheight: 1;
+  --type-h2-letterspacing: -0.05em;
+  --type-h3-fontfamily: GeistSans, system-ui, sans-serif;
+  --type-h3-fontsize: 1.875rem;
+  --type-h3-fontweight: 600;
+  --type-h3-lineheight: 1.2;
+  --type-h3-letterspacing: 0em;
+  --type-h4-fontfamily: GeistSans, system-ui, sans-serif;
+  --type-h4-fontsize: 1.25rem;
+  --type-h4-fontweight: 600;
+  --type-h4-lineheight: 1.4;
+  --type-h4-letterspacing: 0em;
+  --type-body-lg-fontfamily: GeistSans, system-ui, sans-serif;
+  --type-body-lg-fontsize: 1.125rem;
+  --type-body-lg-fontweight: 400;
+  --type-body-lg-lineheight: 1.55;
+  --type-body-lg-letterspacing: 0em;
+  --type-body-md-fontfamily: GeistSans, system-ui, sans-serif;
+  --type-body-md-fontsize: 1rem;
+  --type-body-md-fontweight: 400;
+  --type-body-md-lineheight: 1.5;
+  --type-body-md-letterspacing: 0em;
+  --type-body-sm-fontfamily: GeistSans, system-ui, sans-serif;
+  --type-body-sm-fontsize: 0.875rem;
+  --type-body-sm-fontweight: 400;
+  --type-body-sm-lineheight: 1.43;
+  --type-body-sm-letterspacing: 0em;
+  --type-label-fontfamily: GeistMono, ui-monospace, monospace;
+  --type-label-fontsize: 0.75rem;
+  --type-label-fontweight: 500;
+  --type-label-lineheight: 1.33;
+  --type-label-letterspacing: 0.08em;
+  --type-mono-fontfamily: GeistMono, ui-monospace, SFMono-Regular, Roboto Mono, monospace;
+  --type-mono-fontsize: 0.875rem;
+  --type-mono-fontweight: 500;
+  --type-mono-lineheight: 1.43;
+  --type-mono-letterspacing: 0em;
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 48px;
+
+  /* Radius */
+  --radius-none: 0px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+}
